@@ -101,7 +101,7 @@ export default function App() {
           </section>
           <Show when={view() === 'Sources'} fallback={<>
             <div class="section-heading"><h2>{view() === 'Saved jobs' ? 'Selected possibilities' : 'Experience wanted'}</h2><span class="section-aside">{visible().length} entries &middot; fit & posting freshness</span></div>
-            <p class="section-description">{view() === 'Saved jobs' ? 'The roles you kept for a second reading.' : 'The next section of the r&eacute;sum&eacute; is still open.'}</p>
+            <p class="section-description">{view() === 'Saved jobs' ? 'The roles you kept for a second reading.' : 'The next section of the r\u00e9sum\u00e9 is still open.'}</p>
             <div class="filters" role="search" aria-label="Filter job entries">
               <label class="search">Find in document<input aria-label="Search jobs" placeholder="Role, company, or skill" value={search()} onInput={e => setSearch(e.currentTarget.value)}/></label>
               <label class="select">Discipline<select aria-label="Role type" value={role()} onChange={e => setRole(e.currentTarget.value)}><For each={['All roles', ...Array.from(new Set(data().jobs.map(j => j.role)))]}>{r => <option>{r}</option>}</For></select></label>
