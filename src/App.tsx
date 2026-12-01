@@ -83,12 +83,12 @@ export default function App() {
         <div class="document-meta"><span>Jobsearch toolbox / Working copy</span><a href="https://github.com/jmpherso/jmpherso.github.io">Project files</a></div>
         <header class="document-heading">
           <h1>JERRY MACPHERSON</h1>
-          <p class="contact-line">SOFTWARE ENGINEER � CHICAGO, IL � US REMOTE</p>
+          <p class="contact-line">SOFTWARE ENGINEER · CHICAGO, IL · US REMOTE</p>
           <p class="document-subtitle">References available. Opportunities wanted.</p>
         </header>
         <section class="objective" aria-label="Search objective"><h2>Objective</h2><p>Interesting engineering work, a collaborative team, and room to grow. Strong-fit roles with the freshest verified posting times lead.</p></section>
-        <Show when={loadError()}><div class="alert" role="alert">We couldn�t load the daily update. {loadError()} <button onClick={() => refetch()}>Try again</button></div></Show>
-        <Show when={feed.loading && !feed()}><div class="empty" role="status">Retrieving the latest working copy�</div></Show>
+        <Show when={loadError()}><div class="alert" role="alert">We couldn’t load the daily update. {loadError()} <button onClick={() => refetch()}>Try again</button></div></Show>
+        <Show when={feed.loading && !feed()}><div class="empty" role="status">Retrieving the latest working copy…</div></Show>
         <Show when={feed()}>{data => <>
           <Show when={stale()}><div class="alert">The last discovery run is over 36 hours old. Entries retain their original verification dates.</div></Show>
           <Show when={data().jobs.length < data().target_count}><div class="alert">{data().jobs.length} qualifying roles are available toward the ~{data().target_count} target. More will appear as relevant listings are verified.</div></Show>
@@ -100,16 +100,16 @@ export default function App() {
             <span>Discovered {day(data().discovery_at)}</span>
           </section>
           <Show when={view() === 'Sources'} fallback={<>
-            <div class="section-heading"><h2>{view() === 'Saved jobs' ? 'Selected possibilities' : 'Experience wanted'}</h2><span class="section-aside">{visible().length} entries � fit & posting freshness</span></div>
-            <p class="section-description">{view() === 'Saved jobs' ? 'The roles you kept for a second reading.' : 'The next section of the r�sum� is still open.'}</p>
+            <div class="section-heading"><h2>{view() === 'Saved jobs' ? 'Selected possibilities' : 'Experience wanted'}</h2><span class="section-aside">{visible().length} entries · fit & posting freshness</span></div>
+            <p class="section-description">{view() === 'Saved jobs' ? 'The roles you kept for a second reading.' : 'The next section of the résumé is still open.'}</p>
             <div class="filters" role="search" aria-label="Filter job entries">
               <label class="search">Find in document<input aria-label="Search jobs" placeholder="Role, company, or skill" value={search()} onInput={e => setSearch(e.currentTarget.value)}/></label>
               <label class="select">Discipline<select aria-label="Role type" value={role()} onChange={e => setRole(e.currentTarget.value)}><For each={['All roles', ...Array.from(new Set(data().jobs.map(j => j.role)))]}>{r => <option>{r}</option>}</For></select></label>
               <label class="select">Location<select aria-label="Work location" value={workplace()} onChange={e => setWorkplace(e.currentTarget.value)}><For each={['All locations', 'Remote', 'Chicago hybrid', 'Clarify']}>{r => <option>{r}</option>}</For></select></label>
               <label class="select">Recency<select aria-label="Freshness" value={freshness()} onChange={e => setFreshness(e.currentTarget.value)}><For each={['All dates', 'Published within 24h', 'Published within 72h', 'Posting time unknown', 'New to search']}>{r => <option>{r}</option>}</For></select></label>
             </div>
-            <p class="filter-note">Best-fit roles with the newest verified posting times lead. �New to search� is not a posting date; missing original times stay unconfirmed.</p>
-            <Show when={visible().length} fallback={<div class="empty"><h3>{view() === 'Saved jobs' ? 'Nothing under consideration. Yet.' : 'No entries match these criteria.'}</h3><p>{view() === 'Saved jobs' ? 'Use �Keep for review� on a role to add it here. Saves stay in this browser.' : 'Try another role, company, or location.'}</p><button onClick={() => { clear(); if (view() === 'Saved jobs') setView('Discover'); }}>Return to the shortlist</button></div>}>
+            <p class="filter-note">Best-fit roles with the newest verified posting times lead. “New to search” is not a posting date; missing original times stay unconfirmed.</p>
+            <Show when={visible().length} fallback={<div class="empty"><h3>{view() === 'Saved jobs' ? 'Nothing under consideration. Yet.' : 'No entries match these criteria.'}</h3><p>{view() === 'Saved jobs' ? 'Use “Keep for review” on a role to add it here. Saves stay in this browser.' : 'Try another role, company, or location.'}</p><button onClick={() => { clear(); if (view() === 'Saved jobs') setView('Discover'); }}>Return to the shortlist</button></div>}>
               <div class="jobs"><For each={visible()}>{job => <article class="job-entry">
                 <header>
                   <div class="entry-heading"><div class="company">{job.company}</div><span class="entry-date">Verified {day(job.employer_verified_at)}</span></div>
@@ -121,7 +121,7 @@ export default function App() {
                 <details><summary>Read qualifications & fine print <span aria-hidden="true">+</span></summary><div class="details-grid">
                   <div><h4>Supported experience</h4><ul><For each={job.evidence}>{x => <li>{x}</li>}</For></ul><Show when={job.transferable.length}><h4>Transferable experience</h4><ul><For each={job.transferable}>{x => <li>{x}</li>}</For></ul></Show></div>
                   <div><h4>Gaps & open questions</h4><ul><For each={job.gaps}>{x => <li>{x}</li>}</For></ul><Show when={!job.gaps.length}><p>No additional gaps recorded; review requirements.</p></Show><h4>Responsibility & compensation</h4><ul><For each={job.responsibilities}>{x => <li>{x}</li>}</For></ul><p>{job.salary_scope}</p></div>
-                  <div class="provenance"><h4>Record of verification</h4><p>Published: {day(job.published_at)} � Source updated: {day(job.source_updated_at)} � First seen: {day(job.first_seen)} � Employer verified: {day(job.employer_verified_at)}</p><Show when={job.requisition_id}><p>Requisition: {job.requisition_id}</p></Show><For each={job.sources}>{s => <a href={safeUrl(s.url)} target="_blank" rel="noopener noreferrer">{s.name}</a>}</For></div>
+                  <div class="provenance"><h4>Record of verification</h4><p>Published: {day(job.published_at)} · Source updated: {day(job.source_updated_at)} · First seen: {day(job.first_seen)} · Employer verified: {day(job.employer_verified_at)}</p><Show when={job.requisition_id}><p>Requisition: {job.requisition_id}</p></Show><For each={job.sources}>{s => <a href={safeUrl(s.url)} target="_blank" rel="noopener noreferrer">{s.name}</a>}</For></div>
                 </div></details>
                 <footer class="entry-actions"><button class="save" classList={{ saved: saved().includes(job.id) }} aria-pressed={saved().includes(job.id)} aria-label={`${saved().includes(job.id) ? 'Unsave' : 'Save'} ${job.company} ${job.title}`} onClick={() => toggle(job.id)}>{saved().includes(job.id) ? 'Kept for review' : 'Keep for review'}</button><a class="apply" href={safeUrl(job.application_url)} target="_blank" rel="noopener noreferrer">View application</a></footer>
               </article>}</For></div>
@@ -130,15 +130,15 @@ export default function App() {
           </>}>
             <div class="section-heading"><h2>Sources & references</h2><span class="section-aside">{data().sources.length} public feed records</span></div>
             <p class="section-description">Counts are discovery leads, before fit review and deduplication. A successful feed is not exhaustive coverage.</p>
-            <div class="source-list"><For each={data().sources}>{s => <div class="source-row"><div><strong>{s.name}</strong><small>Checked {day(s.checked_at)}{s.baseline ? ' � Initial baseline' : ''}</small><Show when={s.error}><p class="source-error">{s.error}</p></Show></div><span>{s.count} leads</span><span classList={{ 'health-error': !!s.error }}>{s.error ? 'Failed' : 'Available'}</span></div>}</For></div>
+            <div class="source-list"><For each={data().sources}>{s => <div class="source-row"><div><strong>{s.name}</strong><small>Checked {day(s.checked_at)}{s.baseline ? ' · Initial baseline' : ''}</small><Show when={s.error}><p class="source-error">{s.error}</p></Show></div><span>{s.count} leads</span><span classList={{ 'health-error': !!s.error }}>{s.error ? 'Failed' : 'Available'}</span></div>}</For></div>
             <div class="section-heading"><h2>Research notes</h2></div><p class="section-description">Public board and community reviews. Counts include only unique employer-verified matches.</p>
             <div class="source-list"><For each={data().board_reviews || []}>{s => <div class="source-row"><div><strong>{s.name}</strong><small>Reviewed {day(s.checked_on)}</small><Show when={s.access_problem}><p class="source-error">{s.access_problem}</p></Show></div><span>{s.verified_matches} matches</span><span classList={{ 'health-error': !!s.access_problem }}>{s.access_problem ? 'Limited access' : 'Reviewed'}</span></div>}</For></div>
             <div class="section-heading"><h2>Further reading</h2><span class="section-aside">Public discovery directory</span></div><p class="section-description">Directory links do not imply an enabled integration. Account and paid features are not included.</p><div class="boards"><For each={data().boards}>{b => <a href={safeUrl(b.url)} target="_blank" rel="noopener noreferrer">{b.name}<small>{b.access.replaceAll('_', ' ')}</small></a>}</For></div>
           </Show>
-          <footer class="page-footer"><span>Prepared {day(data().generated_at)} � Daily discovery, 9 AM Chicago</span><a href={`${import.meta.env.BASE_URL}data/latest.json`}>Supporting document: JSON</a></footer>
+          <footer class="page-footer"><span>Prepared {day(data().generated_at)} · Daily discovery, 9 AM Chicago</span><a href={`${import.meta.env.BASE_URL}data/latest.json`}>Supporting document: JSON</a></footer>
         </>}</Show>
       </div>
     </main>
-    <footer class="desk-footer"><span>A working document. Subject to a good offer.</span><button class="text-button" onClick={() => refetch()} disabled={feed.loading}>{feed.loading ? 'Retrieving update�' : 'Retrieve latest edition'}</button></footer>
+    <footer class="desk-footer"><span>A working document. Subject to a good offer.</span><button class="text-button" onClick={() => refetch()} disabled={feed.loading}>{feed.loading ? 'Retrieving update…' : 'Retrieve latest edition'}</button></footer>
   </div>;
 }
