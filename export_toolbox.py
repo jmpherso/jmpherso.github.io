@@ -145,9 +145,9 @@ def public_job(job, today, now):
     salary = job.get('base_salary_usd')
     salary_text = 'Salary needs clarification'
     if isinstance(salary, list) and len(salary) == 2 and all(isinstance(n, (int, float)) for n in salary):
-        salary_text = f'${salary[0]:,.0f}�${salary[1]:,.0f}'
+        salary_text = f'${salary[0]:,.0f}–${salary[1]:,.0f}'
     elif isinstance(salary, dict) and isinstance(salary.get('min'), (int, float)) and isinstance(salary.get('max'), (int, float)):
-        salary_text = f"${salary['min']:,.0f}�${salary['max']:,.0f}"
+        salary_text = f"${salary['min']:,.0f}–${salary['max']:,.0f}"
     return {
         'id': hashlib.sha256('|'.join(identity(job)).encode()).hexdigest()[:16],
         'company': job.get('company', ''), 'title': title, 'role': role,
