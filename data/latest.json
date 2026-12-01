@@ -15,7 +15,7 @@
       "requisition_id": "d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
       "arrangement": "United States remote; Illinois not excluded.",
       "workplace": "Remote",
-      "salary": "$130,000�$200,000",
+      "salary": "$130,000–$200,000",
       "salary_scope": "Employer annual US base range across multiple career levels; narrowed by level, qualifications and location. Equity separate.",
       "evidence": [
         "Production React/TypeScript and API/database work at Ender directly support frontend interfaces and platform features.",
@@ -67,7 +67,7 @@
       "arrangement": "United States remote; Illinois not excluded.",
       "workplace": "Remote",
       "salary": "Salary needs clarification",
-      "salary_scope": "Employer states OTE $115,000�$225,000 plus equity. Base/variable split and individual offer unknown.",
+      "salary_scope": "Employer states OTE $115,000–$225,000 plus equity. Base/variable split and individual offer unknown.",
       "evidence": [
         "Ender API request tracing/debugging, reproducing bugs and capturing complete reports closely match API troubleshooting and escalations.",
         "QA/product collaboration and confirmed LLM customer-chat/document integration relate to AI-first support workflows.",
@@ -77,7 +77,7 @@
       "gaps": [
         "This is a customer-facing support/GTM role, with billing questions and a high-volume ticket queue; less product implementation than core software roles.",
         "Direct customer support queue ownership not established; clarify daily mix of coding versus support.",
-        "Published115�225k is OTE, not base; base and variable split unknown."
+        "Published115–225k is OTE, not base; base and variable split unknown."
       ],
       "responsibilities": [
         "Own inbound PAYGO queue, triage production problems, flag sales opportunities and improve docs/agent workflows.",
@@ -114,7 +114,7 @@
       "requisition_id": null,
       "arrangement": "Remote; explicitly open to US, EU and UK. Full-time; asynchronous remote team.",
       "workplace": "Remote",
-      "salary": "$75,000�$100,000",
+      "salary": "$75,000–$100,000",
       "salary_scope": "Published annual salary range; state adjustments unspecified.",
       "evidence": [
         "Production React/TypeScript product features at Ender",
@@ -167,14 +167,14 @@
       "employer_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
       "application_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
       "requisition_id": null,
-      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am�5pm Arizona time.",
+      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am–5pm Arizona time.",
       "workplace": "Remote",
-      "salary": "$90,000�$140,000",
+      "salary": "$90,000–$140,000",
       "salary_scope": "Published US annual range; $90k minimum is the relevant lower end.",
       "evidence": [
         "Production React/TypeScript product features and reusable UI architecture at Ender.",
         "Java services, REST APIs and database integrations provide transferable backend/API experience.",
-        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer�s Ivy AI assistant.",
+        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer’s Ivy AI assistant.",
         "API tracing/debugging, automated testing and CI/CD improvements support maintaining and improving an established SaaS platform."
       ],
       "transferable": [
@@ -282,7 +282,7 @@
       "arrangement": "United States remote; Illinois explicitly eligible.",
       "workplace": "Remote",
       "salary": "Salary needs clarification",
-      "salary_scope": "Employer compensation $75,000�$100,000; annual/base basis not explicitly separated. Illinois included; individual amount depends on experience/location.",
+      "salary_scope": "Employer compensation $75,000–$100,000; annual/base basis not explicitly separated. Illinois included; individual amount depends on experience/location.",
       "evidence": [
         "Ender automated tests, CI/CD and QA/product debugging connect to UI/API tests and failure investigation.",
         "Relational test-data generator and API diagnostics support repeatable test scenarios and useful failure reports."
@@ -384,10 +384,10 @@
       "requisition_id": "8415376",
       "arrangement": "US remote; company on-sites/events. On-call approximately one week every five to six weeks after onboarding.",
       "workplace": "Remote",
-      "salary": "$110,000�$140,000",
+      "salary": "$110,000–$140,000",
       "salary_scope": "Published US base range; offer depends on experience and location.",
       "evidence": [
-        "2�5 years requested; Ender tenure began February 2024",
+        "2–5 years requested; Ender tenure began February 2024",
         "Java services, REST APIs and database integrations",
         "User-confirmed LLM integrations in customer chat and document processing",
         "API tracing/debugging, testing, CI/CD and production issue diagnosis"
@@ -440,7 +440,7 @@
       "requisition_id": "7749755003",
       "arrangement": "Remote US; occasional in-person work may apply; onboarding invitation",
       "workplace": "Remote",
-      "salary": "$146,000�$206,000",
+      "salary": "$146,000–$206,000",
       "salary_scope": "All US states other than CA/WA/NY/NJ/CT, includes Illinois",
       "evidence": [
         "Ender React/TypeScript workflows, Java services, REST/database integrations",
@@ -487,8 +487,8 @@
       "requisition_id": "8040751003",
       "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$146,000�$206,000",
-      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165�225k range does not apply",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
       "evidence": [
         "Ender Java services and REST/database integration match backend fundamentals and similar-language criterion",
         "API tracing/debugging, tests and code reviews match reliability and scoped delivery duties",
@@ -533,8 +533,8 @@
       "requisition_id": "8016866003",
       "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$146,000�$206,000",
-      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165�225k range does not apply",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
       "evidence": [
         "Approximately2years9months at Ender exceeds1.5year requirement",
         "Production React features directly match shipping declarative web UI",
@@ -579,8 +579,8 @@
       "requisition_id": "8181183003",
       "arrangement": "RemoteUS; no Illinois exclusion, all-other-USstates range. Occasional officework possible; allnewhires invited to in-person onboarding. Exact travel frequency unknown.",
       "workplace": "Remote",
-      "salary": "$115,000�$165,000",
-      "salary_scope": "All other US states includingIllinois. CA/WA/NY/NJ/CT130�180k does not apply.",
+      "salary": "$115,000–$165,000",
+      "salary_scope": "All other US states includingIllinois. CA/WA/NY/NJ/CT130–180k does not apply.",
       "evidence": [
         "Ender CI/CD improvements, automated tests and reducing redundantprocessing connect directly to DeveloperProductivity/ContinuousDelivery charter",
         "API tracing/debugging and relational test-data tooling demonstrate practical tools for otherengineers",
@@ -627,7 +627,7 @@
       "requisition_id": "8200470003",
       "arrangement": "FullyremoteUS, workauthorizationrequired. NoIllinoisexclusion. Certaincontracts may requirecitizenship/backgroundinvestigation/clearance; exactrole clearancelevel notspecified. Noofficecadence/travelstated.",
       "workplace": "Remote",
-      "salary": "$100,000�$130,000",
+      "salary": "$100,000–$130,000",
       "salary_scope": "Employer UnitedStates wage range; actualoffer depends jobcategory/location/skilllevel",
       "evidence": [
         "ProductionReact/TypeScript reusableUI architecture connects directly to sharedVAcomponent/form libraries",
@@ -679,7 +679,7 @@
       "requisition_id": "4742669005",
       "arrangement": "Office Location or Remote - USA. Illinois not excluded; exact state eligibility and any remote travel/office expectations not detailed.",
       "workplace": "Remote",
-      "salary": "$109,000�$121,000",
+      "salary": "$109,000–$121,000",
       "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
       "evidence": [
         "2-3 year requirement matches confirmed February 2024 Ender start, approximately 2 years 9 months.",
@@ -724,7 +724,7 @@
       "requisition_id": "8213812003",
       "arrangement": "Fully remote US. No Illinois exclusion stated; state employment eligibility and operational cadence to confirm.",
       "workplace": "Remote",
-      "salary": "$100,000�$130,000",
+      "salary": "$100,000–$130,000",
       "salary_scope": "Employer United States wage range; exact base/wage basis and location-specific offer to confirm.",
       "evidence": [
         "Ender Java services, REST APIs and database integration directly match required backend integration work.",
@@ -772,7 +772,7 @@
       "requisition_id": "8216752003",
       "arrangement": "Fully remote United States, no Illinois exclusion stated.",
       "workplace": "Remote",
-      "salary": "$90,000�$120,000",
+      "salary": "$90,000–$120,000",
       "salary_scope": "Published US Wage Range; exact base basis and individual offer to confirm.",
       "evidence": [
         "Automated API and integration tests match Ender Java services and testing work.",
@@ -862,7 +862,7 @@
       "requisition_id": "8097667",
       "arrangement": "Remote USA, teleworking from registered US locations. No Illinois exclusion stated; confirm registration and any in-person cadence.",
       "workplace": "Remote",
-      "salary": "$125,000�$175,000",
+      "salary": "$125,000–$175,000",
       "salary_scope": "US advertised range; specific location affects offer, no Illinois-specific range supplied",
       "evidence": [
         "Ender production Java/TypeScript, REST APIs and relational integrations",
@@ -913,7 +913,7 @@
       "requisition_id": "5395576008",
       "arrangement": "United States remote; Illinois not excluded. Company-requested travel covered; regular in-person bonding, frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$110,000�$160,000",
+      "salary": "$110,000–$160,000",
       "salary_scope": "Published US annual base salary; bonus/equity separate.",
       "evidence": [
         "Ender React/TypeScript product work, Java backend services and database integrations support full-stack feature and API delivery.",
@@ -963,10 +963,10 @@
       "requisition_id": "6101145004",
       "arrangement": "Remote within US/Canada; no Illinois exclusion or required weekly office cadence stated",
       "workplace": "Remote",
-      "salary": "$122,400�$158,400",
+      "salary": "$122,400–$158,400",
       "salary_scope": "US employees any location, includes Illinois",
       "evidence": [
-        "Ender backend/full-stack work meets 1�4 years scope",
+        "Ender backend/full-stack work meets 1–4 years scope",
         "Production React/TypeScript and Java API development",
         "QA/product collaboration and internal tools built around user problems; AI-assisted workflow"
       ],
@@ -1006,8 +1006,8 @@
       "requisition_id": "8262968",
       "arrangement": "Chicago hybrid; engineering office days unspecified. Other Braze departments mention 3 days but cannot transfer that cadence to this role.",
       "workplace": "Chicago hybrid",
-      "salary": "$104,400�$176,040",
-      "salary_scope": "US base range; Chicago posting. OTE 116000�195600 is separate.",
+      "salary": "$104,400–$176,040",
+      "salary_scope": "US base range; Chicago posting. OTE 116000–195600 is separate.",
       "evidence": [
         "Ender full-stack web development since February 2024 meets 2+ year requirement",
         "React/TypeScript interfaces, SQL/database integrations and automated tests",
@@ -1050,7 +1050,7 @@
       "requisition_id": "8412232",
       "arrangement": "Remote USA; telework from registered US locations, no Illinois exclusion stated. Confirm state registration during application.",
       "workplace": "Remote",
-      "salary": "$125,000�$175,000",
+      "salary": "$125,000–$175,000",
       "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
       "evidence": [
         "2-4years and TypeScript/React directly align with Ender tenure/production stack.",
@@ -1096,7 +1096,7 @@
       "requisition_id": "5292899007",
       "arrangement": "Chicago hybrid Tuesday-Thursday in office; three days weekly.",
       "workplace": "Chicago hybrid",
-      "salary": "$120,000�$160,000",
+      "salary": "$120,000–$160,000",
       "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
       "evidence": [
         "Production React/TypeScript customer-facing features and API integration match.",
@@ -1140,7 +1140,7 @@
       "requisition_id": "5454109008",
       "arrangement": "Remote US; excludes California and New York metro. Illinois not excluded. In-person identity verification required; no sponsorship.",
       "workplace": "Remote",
-      "salary": "$122,000�$160,000",
+      "salary": "$122,000–$160,000",
       "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
       "evidence": [
         "Java production services, TypeScript frontend work, API integration, tests and CI/CD match the polyglot full-stack foundation.",
@@ -1893,7 +1893,7 @@
       "name": "Built In Chicago",
       "url": "https://www.builtinchicago.org/jobs",
       "checked_on": "2026-12-01",
-      "finding": "Vivid Seats Software Engineer II (Web) employer page was live; Chicago hybrid Tue�Thu and $110k�$130k, but asks for 4+ years and mentoring/leadership, so not added as a realistic match.",
+      "finding": "Vivid Seats Software Engineer II (Web) employer page was live; Chicago hybrid Tue–Thu and $110k–$130k, but asks for 4+ years and mentoring/leadership, so not added as a realistic match.",
       "access_problem": null,
       "verified_matches": 0
     },
