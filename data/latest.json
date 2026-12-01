@@ -1879,8 +1879,8 @@
       "name": "Hacker News Who is hiring",
       "url": "https://news.ycombinator.com/item?id=50338728",
       "checked_on": "2026-12-01",
-      "finding": "Current November thread and previous monthly thread checked; no new eligible employer comment since prior review.",
-      "access_problem": "No new HN comments after latest reviewed activity; public thread checked.",
+      "finding": "Current November thread and previous monthly thread checked; no new eligible employer comment since the last reviewed activity.",
+      "access_problem": null,
       "verified_matches": 0
     },
     {
