@@ -1,10 +1,109 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T15:11:15.584363+00:00",
+  "generated_at": "2026-12-01T21:05:13.892605+00:00",
   "discovery_at": "2026-12-01T15:02:01.707242+00:00",
   "target_count": 25,
-  "selection_note": "Rolling shortlist from employer verifications in the last 14 days. Prioritizes realistic junior/mid-level scope and supported work; salary never boosts rank. New to search does not mean newly posted. Availability can change after verification.",
+  "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
+    {
+      "id": "4051dae5bb81c4be",
+      "company": "Runpod",
+      "title": "Software Engineer (Full-Stack) - Multiple Levels",
+      "role": "Full-stack",
+      "employer_url": "https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
+      "application_url": "https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62/application",
+      "requisition_id": "d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
+      "arrangement": "United States remote; Illinois not excluded.",
+      "workplace": "Remote",
+      "salary": "$130,000�$200,000",
+      "salary_scope": "Employer annual US base range across multiple career levels; narrowed by level, qualifications and location. Equity separate.",
+      "evidence": [
+        "Production React/TypeScript and API/database work at Ender directly support frontend interfaces and platform features.",
+        "API tracing tool, test-data generator, testing and CI/CD connect to debugging, SDK usability and code quality.",
+        "Works alongside experienced engineers with mentorship and learning; TypeScript satisfies the Go and/or TypeScript wording."
+      ],
+      "transferable": [
+        "Java services, API integrations and testing foundations transfer to unfamiliar backend/test frameworks; professional Python proficiency is not established."
+      ],
+      "gaps": [
+        "Backend Express/FastAPI/Pydantic production depth and Python implementation proficiency not established; Java backend is transferable rather than equivalent experience.",
+        "Cloud/distributed/Docker exposure preferred, actual production depth unconfirmed.",
+        "Multi-level salary range will narrow after leveling; do not assume top of range."
+      ],
+      "responsibilities": [
+        "Contribute features, APIs, SDK improvements and bug fixes with experienced-engineer support.",
+        "No fixed years requirement, formal mentoring of others, on-call cadence or travel requirement stated in posting. Company careers mentions offsites/gatherings.",
+        "Background check required; US work authorization satisfied."
+      ],
+      "first_seen": "2026-11-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Built In",
+          "url": "https://builtin.com/job/software-engineer-full-stack-multiple-levels/12486535"
+        },
+        {
+          "name": "Runpod official careers",
+          "url": "https://www.runpod.io/careers"
+        }
+      ]
+    },
+    {
+      "id": "69488a3e2e6354b3",
+      "company": "Exa",
+      "title": "Support Engineer, PAYGO",
+      "role": "Software engineering",
+      "employer_url": "https://jobs.ashbyhq.com/exa/f4dd7ae8-cf72-4634-b708-742601b9061c",
+      "application_url": "https://jobs.ashbyhq.com/exa/f4dd7ae8-cf72-4634-b708-742601b9061c/application",
+      "requisition_id": "f4dd7ae8-cf72-4634-b708-742601b9061c",
+      "arrangement": "United States remote; Illinois not excluded.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Employer states OTE $115,000�$225,000 plus equity. Base/variable split and individual offer unknown.",
+      "evidence": [
+        "Ender API request tracing/debugging, reproducing bugs and capturing complete reports closely match API troubleshooting and escalations.",
+        "QA/product collaboration and confirmed LLM customer-chat/document integration relate to AI-first support workflows.",
+        "Programming experience and early-career candidates welcomed; no fixed tenure threshold."
+      ],
+      "transferable": [],
+      "gaps": [
+        "This is a customer-facing support/GTM role, with billing questions and a high-volume ticket queue; less product implementation than core software roles.",
+        "Direct customer support queue ownership not established; clarify daily mix of coding versus support.",
+        "Published115�225k is OTE, not base; base and variable split unknown."
+      ],
+      "responsibilities": [
+        "Own inbound PAYGO queue, triage production problems, flag sales opportunities and improve docs/agent workflows.",
+        "Potential FDE/solutions-architect growth; hours, support shifts, on-call and travel unspecified."
+      ],
+      "first_seen": "2026-11-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo"
+        },
+        {
+          "name": "Exa employer Ashby",
+          "url": "https://jobs.ashbyhq.com/exa/f4dd7ae8-cf72-4634-b708-742601b9061c"
+        }
+      ]
+    },
     {
       "id": "8a40e35d2cc0296a",
       "company": "Kindl AI",
@@ -15,7 +114,7 @@
       "requisition_id": null,
       "arrangement": "Remote; explicitly open to US, EU and UK. Full-time; asynchronous remote team.",
       "workplace": "Remote",
-      "salary": "$75,000–$100,000",
+      "salary": "$75,000�$100,000",
       "salary_scope": "Published annual salary range; state adjustments unspecified.",
       "evidence": [
         "Production React/TypeScript product features at Ender",
@@ -40,6 +139,10 @@
       "source_updated_at": null,
       "employer_verified_at": "2026-11-29",
       "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
@@ -57,49 +160,273 @@
       ]
     },
     {
-      "id": "9cfff531d6f3f174",
-      "company": "Smartsheet",
-      "title": "Software Engineer II - Full Stack (Remote Eligible)",
-      "role": "Full-stack",
-      "employer_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667",
-      "application_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667",
-      "requisition_id": "8097667",
-      "arrangement": "Remote USA, teleworking from registered US locations. No Illinois exclusion stated; confirm registration and any in-person cadence.",
+      "id": "6dcce77b7d2efc69",
+      "company": "Toolkit LLC",
+      "title": "Full-stack web application developer",
+      "role": "Developer tools",
+      "employer_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
+      "application_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
+      "requisition_id": null,
+      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am�5pm Arizona time.",
       "workplace": "Remote",
-      "salary": "$125,000–$175,000",
-      "salary_scope": "US advertised range; specific location affects offer, no Illinois-specific range supplied",
+      "salary": "$90,000�$140,000",
+      "salary_scope": "Published US annual range; $90k minimum is the relevant lower end.",
       "evidence": [
-        "Ender production Java/TypeScript, REST APIs and relational integrations",
-        "Testing, debugging and CI/CD improvements",
-        "AI-assisted engineering in original resume"
+        "Production React/TypeScript product features and reusable UI architecture at Ender.",
+        "Java services, REST APIs and database integrations provide transferable backend/API experience.",
+        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer�s Ivy AI assistant.",
+        "API tracing/debugging, automated testing and CI/CD improvements support maintaining and improving an established SaaS platform."
       ],
       "transferable": [
-        "Java service work relevant to Kotlin/Java backend team; Kotlin itself not established"
+        "React experience aligns with one of the accepted modern frontend frameworks.",
+        "Java services and REST API work transfer to backend service development, but do not establish Node.js experience.",
+        "Ender LLM integration maps to product AI feature work; exact architecture/contribution depth remains unspecified."
       ],
       "gaps": [
-        "Explicit 2+ years cloud experience not established",
-        "Highly scalable/highly available distributed application depth unconfirmed",
-        "Requires 6+ months professional AI use; original resume establishes use but duration not confirmed"
+        "Node.js backend services are explicitly required and not established in the candidate profile.",
+        "Vue 3, Firestore and PostgreSQL are employer stack technologies; experience is not confirmed (stack-specific experience described as a plus)."
       ],
       "responsibilities": [
-        "Mentor junior engineers and coach AI-tool use",
-        "More ownership and architectural discussion than purely junior role",
-        "On-call not specified"
+        "Maintain and expand an established suite; improve performance/usability, fix issues, integrate shared functionality and add AI capabilities.",
+        "Cross-functional collaboration with affiliated environmental law and air-modeling teams."
       ],
-      "first_seen": "2026-10-30",
-      "published_at": "2026-07-30T16:58:29-04:00",
-      "source_updated_at": "2026-10-29T08:48:46-05:00",
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "first_seen": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-30",
       "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
-          "name": "Public web discovery",
-          "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667?gh_src=remote-work.app"
+          "name": "Toolkit official careers posting",
+          "url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer"
         },
         {
-          "name": "Jobicy",
-          "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible"
+          "name": "r/typescript November monthly hiring comment",
+          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+        },
+        {
+          "name": "r/typescript November monthly hiring thread; employer careers page",
+          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+        }
+      ]
+    },
+    {
+      "id": "3692528eb97cefea",
+      "company": "Simpli",
+      "title": "Full-Stack Engineer",
+      "role": "Full-stack",
+      "employer_url": "https://www.usesimpli.com/careers/full-stack-engineer",
+      "application_url": "https://www.usesimpli.com/careers/full-stack-engineer",
+      "requisition_id": null,
+      "arrangement": "Employer lists New York, NY / Remote. Illinois eligibility and office cadence are not stated; clarify.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Not published; clarify base salary and total compensation.",
+      "evidence": [
+        "Production TypeScript/React product features and Java/REST/database services",
+        "End-to-end product work and integration debugging",
+        "User-confirmed LLM integrations at Ender for customer chat and document processing match AI/LLM bonus",
+        "Testing, CI/CD and cross-functional work with product/QA"
+      ],
+      "transferable": [
+        "Java API/database work to TypeScript serverless APIs and Postgres",
+        "API tracing and bug diagnosis to production support"
+      ],
+      "gaps": [
+        "Postgres specifically is unconfirmed.",
+        "Serverless, Next.js and production Node.js depth are unconfirmed.",
+        "Illinois eligibility and compensation are not stated."
+      ],
+      "responsibilities": [
+        "Small team; owns features end to end from schema/APIs through UI.",
+        "High autonomy, founder access and architecture influence; more ownership than a typical junior role."
+      ],
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-29",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Wellfound",
+          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
+        },
+        {
+          "name": "Official employer application page",
+          "url": "https://www.usesimpli.com/careers/full-stack-engineer"
+        },
+        {
+          "name": "Wellfound",
+          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
+        }
+      ]
+    },
+    {
+      "id": "b9be288041fb6a88",
+      "company": "Vultr",
+      "title": "Test Automation Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://jobs.ashbyhq.com/Vultr/b86215dc-54b8-4917-8b8c-3c09343dd4c5",
+      "application_url": "https://jobs.ashbyhq.com/Vultr/b86215dc-54b8-4917-8b8c-3c09343dd4c5/application",
+      "requisition_id": "b86215dc-54b8-4917-8b8c-3c09343dd4c5",
+      "arrangement": "United States remote; Illinois explicitly eligible.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Employer compensation $75,000�$100,000; annual/base basis not explicitly separated. Illinois included; individual amount depends on experience/location.",
+      "evidence": [
+        "Ender automated tests, CI/CD and QA/product debugging connect to UI/API tests and failure investigation.",
+        "Relational test-data generator and API diagnostics support repeatable test scenarios and useful failure reports."
+      ],
+      "transferable": [
+        "Java services, API integrations and testing foundations transfer to unfamiliar backend/test frameworks; professional Python proficiency is not established."
+      ],
+      "gaps": [
+        "Python Selenium/Playwright automation, GitLab CI and Grafana proficiency required; exact hands-on depth unconfirmed.",
+        "Cloud infrastructure and demonstrated AI-augmented test creation require concrete examples.",
+        "Compensation bottom is below approximate85k junior preference; base basis and actual responsibilities need clarification."
+      ],
+      "responsibilities": [
+        "Reports to SRE manager; visible independent testing responsibilities and knowledge sharing/mentorship.",
+        "No numeric tenure requirement or explicit on-call cadence stated."
+      ],
+      "first_seen": "2026-11-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "NoDesk",
+          "url": "https://nodesk.co/remote-jobs/vultr-test-automation-engineer/"
+        },
+        {
+          "name": "Vultr employer Ashby",
+          "url": "https://jobs.ashbyhq.com/Vultr/b86215dc-54b8-4917-8b8c-3c09343dd4c5"
+        }
+      ]
+    },
+    {
+      "id": "b4124c4b4fd09b72",
+      "company": "Supabase",
+      "title": "Engineering Productivity Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/",
+      "application_url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/",
+      "requisition_id": "da282b12-4c4a-4eb1-b983-58543ed58ec5",
+      "arrangement": "Remote, Global per official careers listing; company states fully remote with no offices and annual off-sites.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Not published; clarify.",
+      "evidence": [
+        "At Ender, created a test-data generation tool and contributed to automated testing and CI/CD.",
+        "Built API tracing/debug tooling that helped QA/product capture information needed for bug reports.",
+        "Production React/TypeScript and Java experience; user-confirmed LLM integrations support customer chat and document processing, though not AI coding-agent tooling."
+      ],
+      "transferable": [
+        "Existing CI/test infrastructure work transfers to developer-productivity and test-infrastructure problems.",
+        "API tracing and debugging tool work transfers to internal engineering tools."
+      ],
+      "gaps": [
+        "No confirmed experience with organization-wide developer productivity ownership, build systems, monorepos, or AI-assisted coding infrastructure.",
+        "Specific languages and tools in the role beyond confirmed React/TypeScript/Java should be validated.",
+        "Compensation is not published; confirm level/scope and salary."
+      ],
+      "responsibilities": [
+        "Role is an engineering-wide internal tooling position with high autonomy and broad impact; higher responsibility than a scoped junior product role."
+      ],
+      "first_seen": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-01",
+      "new_to_search": true,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Supabase official careers page",
+          "url": "https://supabase.com/careers"
+        },
+        {
+          "name": "Supabase official Ashby posting",
+          "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/"
+        },
+        {
+          "name": "Supabase official careers page",
+          "url": "https://supabase.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "6a0fa9c27ab4a9d1",
+      "company": "Pindrop",
+      "title": "Software Engineer II (BotStopper)",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
+      "application_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
+      "requisition_id": "8415376",
+      "arrangement": "US remote; company on-sites/events. On-call approximately one week every five to six weeks after onboarding.",
+      "workplace": "Remote",
+      "salary": "$110,000�$140,000",
+      "salary_scope": "Published US base range; offer depends on experience and location.",
+      "evidence": [
+        "2�5 years requested; Ender tenure began February 2024",
+        "Java services, REST APIs and database integrations",
+        "User-confirmed LLM integrations in customer chat and document processing",
+        "API tracing/debugging, testing, CI/CD and production issue diagnosis"
+      ],
+      "transferable": [
+        "Java production services to comparable backend-language requirement",
+        "LLM product integration to conversational-AI integrations"
+      ],
+      "gaps": [
+        "Deep Go/Python or comparable backend proficiency, concurrency and algorithms must be demonstrated.",
+        "Linux, Docker/Kubernetes, cloud-native operations, and production messaging/database platform specifics are unconfirmed.",
+        "No production ML inference, voice or telephony integration established."
+      ],
+      "responsibilities": [
+        "End-to-end production ownership and operational support.",
+        "On-call approximately one week every five to six weeks after about three months."
+      ],
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-29",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "a16z portfolio jobs (discovery; lists Nov 24)",
+          "url": "https://jobs.a16z.com/jobs/pindrop-security/8415376--software-engineer-ii-botstopper"
+        },
+        {
+          "name": "Pindrop official Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376"
+        },
+        {
+          "name": "a16z portfolio jobs",
+          "url": "https://jobs.a16z.com/jobs/pindrop-security/8415376--software-engineer-ii-botstopper"
         }
       ]
     },
@@ -113,7 +440,7 @@
       "requisition_id": "7749755003",
       "arrangement": "Remote US; occasional in-person work may apply; onboarding invitation",
       "workplace": "Remote",
-      "salary": "$146,000–$206,000",
+      "salary": "$146,000�$206,000",
       "salary_scope": "All US states other than CA/WA/NY/NJ/CT, includes Illinois",
       "evidence": [
         "Ender React/TypeScript workflows, Java services, REST/database integrations",
@@ -138,6 +465,10 @@
       "source_updated_at": "2026-11-03T10:14:43-05:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 4367.4,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
@@ -156,8 +487,8 @@
       "requisition_id": "8040751003",
       "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$146,000–$206,000",
-      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
+      "salary": "$146,000�$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165�225k range does not apply",
       "evidence": [
         "Ender Java services and REST/database integration match backend fundamentals and similar-language criterion",
         "API tracing/debugging, tests and code reviews match reliability and scoped delivery duties",
@@ -180,6 +511,10 @@
       "source_updated_at": "2026-10-30T16:15:12-05:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 847.6,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
@@ -198,8 +533,8 @@
       "requisition_id": "8016866003",
       "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$146,000–$206,000",
-      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
+      "salary": "$146,000�$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165�225k range does not apply",
       "evidence": [
         "Approximately2years9months at Ender exceeds1.5year requirement",
         "Production React features directly match shipping declarative web UI",
@@ -222,6 +557,10 @@
       "source_updated_at": "2026-10-30T16:15:12-05:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1273.7,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
@@ -240,8 +579,8 @@
       "requisition_id": "8181183003",
       "arrangement": "RemoteUS; no Illinois exclusion, all-other-USstates range. Occasional officework possible; allnewhires invited to in-person onboarding. Exact travel frequency unknown.",
       "workplace": "Remote",
-      "salary": "$115,000–$165,000",
-      "salary_scope": "All other US states includingIllinois. CA/WA/NY/NJ/CT130–180k does not apply.",
+      "salary": "$115,000�$165,000",
+      "salary_scope": "All other US states includingIllinois. CA/WA/NY/NJ/CT130�180k does not apply.",
       "evidence": [
         "Ender CI/CD improvements, automated tests and reducing redundantprocessing connect directly to DeveloperProductivity/ContinuousDelivery charter",
         "API tracing/debugging and relational test-data tooling demonstrate practical tools for otherengineers",
@@ -266,276 +605,15 @@
       "source_updated_at": "2026-11-12T17:15:54-06:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 453.8,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
           "name": "Affirm direct Greenhouse",
           "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003"
-        }
-      ]
-    },
-    {
-      "id": "478f6517cca41d77",
-      "company": "GHX",
-      "title": "Software Engineer II - Java, Spring, AWS, CI/CD",
-      "role": "Software engineering",
-      "employer_url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005",
-      "application_url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005",
-      "requisition_id": "4742669005",
-      "arrangement": "Office Location or Remote - USA. Illinois not excluded; exact state eligibility and any remote travel/office expectations not detailed.",
-      "workplace": "Remote",
-      "salary": "$109,000–$121,000",
-      "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
-      "evidence": [
-        "2-3 year requirement matches confirmed February 2024 Ender start, approximately 2 years 9 months.",
-        "Production Java APIs, relational data modeling, diagnostic tooling, automated tests and CI/CD support moderate-scope backend delivery.",
-        "QA/product collaboration and API tracing provide concrete examples of improving document/bug investigation workflows."
-      ],
-      "transferable": [],
-      "gaps": [
-        "Spring, Maven, JUnit 5, Mockito and professional AWS depth need confirmation.",
-        "Rules engines, event-driven pub/sub, EventBus and MongoDB work are not established. LLM document processing is not evidence of rules-engine experience.",
-        "Illinois employment eligibility and any in-person expectations need confirmation."
-      ],
-      "responsibilities": [
-        "Well-defined moderate features under senior-engineer guidance; limited-scope independent tasks.",
-        "Document-event rules, notification routing, feature flags, monolith decoupling and Java migrations.",
-        "No formal management, mentoring others, on-call or travel stated."
-      ],
-      "first_seen": "2026-11-19",
-      "published_at": "2026-10-16T19:59:06-04:00",
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Public web search - direct employer",
-          "url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005"
-        }
-      ]
-    },
-    {
-      "id": "d1691d65fc0abdd4",
-      "company": "Rula",
-      "title": "Software Engineer II",
-      "role": "Software engineering",
-      "employer_url": "https://jobs.ashbyhq.com/rula/93215a80-a855-4b86-8e5c-e4ee29d64bdf",
-      "application_url": "https://jobs.ashbyhq.com/rula/93215a80-a855-4b86-8e5c-e4ee29d64bdf",
-      "requisition_id": "93215a80-a855-4b86-8e5c-e4ee29d64bdf",
-      "arrangement": "100% remote United States, currently not hiring Hawaii. Illinois is not excluded; no regular office requirement stated. Quarterly team gatherings possible.",
-      "workplace": "Remote",
-      "salary": "$140,000–$171,000",
-      "salary_scope": "Employer compensation panel explicitly says base salary with no bonus, plus equity; pay transparent across US.",
-      "evidence": [
-        "Ender production Java APIs, relational data modeling and integration debugging support backend service work.",
-        "API tracing, automated testing and CI/CD work are relevant to service reliability and quality guardrails.",
-        "AI-assisted engineering use is established; limited LLM product integration is additional context, not evidence of distributed architecture ownership.",
-        "Saved submitted resume lists Carleton University Bachelor of Engineering, Aerospace Engineering (2011), meeting employer degree in CS or another engineering discipline. Source: resume-quality/airbnb-submitted-audit/resume-pypdf.txt."
-      ],
-      "transferable": [
-        "Java production backend fundamentals transfer to Node.js; professional Node.js depth is not established."
-      ],
-      "gaps": [
-        "Actual employer minimum is 3+ years, versus approximately 2 years 9 months at Ender; Built In 1.5+ claim is not authoritative.",
-        "High-throughput distributed patient-data platform, fault tolerance and multi-tenant scale experience need evidence.",
-        "Node.js and Kafka are preferred, not established production skills. On-call experience preferred; actual rotation and support load unclear."
-      ],
-      "responsibilities": [
-        "Patient Services core backend data systems; technical-strategy contributions and post-launch maintenance.",
-        "High reliability/accuracy and scale; not a purely junior maintenance position.",
-        "No formal management or mentoring others stated; on-call experience preferred."
-      ],
-      "first_seen": "2026-11-20",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Built In Chicago engineering",
-          "url": "https://www.builtinchicago.org/jobs/remote/dev-engineering"
-        },
-        {
-          "name": "Wellfound",
-          "url": "https://wellfound.com/company/rula/jobs"
-        }
-      ]
-    },
-    {
-      "id": "172f73b14a5c9012",
-      "company": "Crafty",
-      "title": "Software Engineer II",
-      "role": "Software engineering",
-      "employer_url": "https://ats.rippling.com/crafty/jobs/dff5bfd3-320b-480b-a9f9-356b5a31fa29",
-      "application_url": "https://ats.rippling.com/crafty/jobs/dff5bfd3-320b-480b-a9f9-356b5a31fa29",
-      "requisition_id": "dff5bfd3-320b-480b-a9f9-356b5a31fa29",
-      "arrangement": "Chicago hybrid: three office days per week, must live in or relocate to Chicago. Specific weekdays not stated.",
-      "workplace": "Chicago hybrid",
-      "salary": "Salary needs clarification",
-      "salary_scope": "Employer targets $135,000–$155,000 annually; base/total split and final Chicago offer to confirm. Posting retains [market] placeholder.",
-      "evidence": [
-        "2–4 years professional full-stack development matches Ender tenure since February 2024.",
-        "Ender React/TypeScript features, Java/API/database integrations and root-cause debugging match full-stack fundamentals and medium-sized feature work.",
-        "Testing, CI/CD work and QA/product collaboration connect to quality, code review and pod delivery.",
-        "Senior engineer support, feedback and gradual ownership fit preferred collaborative mid-level growth."
-      ],
-      "transferable": [
-        "Java backend and React frontend experience transfer to Rails/Vue; exact-stack familiarity is a plus and employer welcomes ramping."
-      ],
-      "gaps": [
-        "Production Ruby/Rails and Vue are not established. Relational DB experience supports transfer; actual Postgres depth unconfirmed.",
-        "Specific Claude Code workflow level and production scalability depth need evidence.",
-        "Annual target compensation is stated, but exact base basis and [market] placeholder need clarification."
-      ],
-      "responsibilities": [
-        "Own medium-sized projects, scope/timelines/tradeoffs with senior support; no explicit management or mentoring others.",
-        "Three days onsite in Chicago; on-call and travel not stated.",
-        "Explicit quantified performance targets: quarterly feature completion, change-failure rate, AI-tooling rubric and 75%+ coverage on new features. Assess expectations in interview rather than infer achieved metrics."
-      ],
-      "first_seen": "2026-11-26",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-26T15:07:27.683992+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "EchoJobs",
-          "url": "https://echojobs.io/job/crafty-software-engineer-ii-jc4k4"
-        },
-        {
-          "name": "Crafty official Rippling board",
-          "url": "https://ats.rippling.com/crafty/jobs"
-        }
-      ]
-    },
-    {
-      "id": "a694f0807dc0ed50",
-      "company": "Toast",
-      "title": "Software Engineer II, Backend",
-      "role": "Backend",
-      "employer_url": "https://careers.toasttab.com/jobs/software-engineer-ii-backend-remote-united-states?gh_jid=8334794",
-      "application_url": "https://careers.toasttab.com/jobs/software-engineer-ii-backend-remote-united-states?gh_jid=8334794",
-      "requisition_id": "R15475",
-      "arrangement": "Remote United States; must work East Coast hours. Illinois not excluded, but exact state hiring eligibility needs confirmation. U.S. policy expects office attendance twice weekly within 25 miles of a Toast office or twice monthly within 25-50 miles. Listed U.S. offices are NYC, Boston, Omaha and San Francisco; no Chicago office listed. Confirm ZIP-specific treatment.",
-      "workplace": "Remote",
-      "salary": "$115,000–$184,000",
-      "salary_scope": "Zone B includes Chicago as an example city; exact home ZIP zone and hiring eligibility must be confirmed by recruiter.",
-      "evidence": [
-        "Production Java services, REST APIs and relational database integrations at Ender since February 2024.",
-        "API tracing and persisted diagnostics support integration debugging and production investigation.",
-        "Automated tests, CI/CD improvements, product collaboration and code reviews match feature delivery and quality duties."
-      ],
-      "transferable": [
-        "Java backend experience is relevant to Kotlin; employer explicitly mentions Java and willingness to learn Kotlin in nice-to-haves. This does not establish Kotlin proficiency."
-      ],
-      "gaps": [
-        "Requirements ask for 2+ years building Kotlin backend services and Kotlin frameworks, while nice-to-haves allow Java and learning Kotlin. Confirm whether Java experience satisfies the actual screen.",
-        "Production containerization, microservices architecture, DynamoDB and API lifecycle/versioning depth are not established.",
-        "Illinois hiring, exact geographic pay zone and any office/travel requirements need confirmation.",
-        "East Coast working hours required; confirm willingness if proceeding."
-      ],
-      "responsibilities": [
-        "Payments infrastructure is business-critical.",
-        "Own feature delivery, automated tests and rollout monitoring.",
-        "Works with experienced engineers on design and code review; no management duty stated.",
-        "Formal on-call, mentoring and travel not specified."
-      ],
-      "first_seen": "2026-11-17",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-17T15:01:02.893878+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Built In Chicago",
-          "url": "https://www.builtinchicago.org/job/software-engineer-ii-backend/12049303"
-        }
-      ]
-    },
-    {
-      "id": "714ac5e0f57e3843",
-      "company": "Braze",
-      "title": "Software Engineer II, User Targeting",
-      "role": "Software engineering",
-      "employer_url": "https://job-boards.greenhouse.io/braze/jobs/8262968",
-      "application_url": "https://job-boards.greenhouse.io/braze/jobs/8262968",
-      "requisition_id": "8262968",
-      "arrangement": "Chicago hybrid; engineering office days unspecified. Other Braze departments mention 3 days but cannot transfer that cadence to this role.",
-      "workplace": "Chicago hybrid",
-      "salary": "$104,400–$176,040",
-      "salary_scope": "US base range; Chicago posting. OTE 116000–195600 is separate.",
-      "evidence": [
-        "Ender full-stack web development since February 2024 meets 2+ year requirement",
-        "React/TypeScript interfaces, SQL/database integrations and automated tests",
-        "Product/QA collaboration and debugging"
-      ],
-      "transferable": [],
-      "gaps": [
-        "Ruby/Rails, MongoDB and ClickHouse not established; listed as bonus technologies",
-        "High-throughput/billion-user scale not established"
-      ],
-      "responsibilities": [
-        "Medium-sized project ownership with limited oversight",
-        "On-call rotation",
-        "High-scale query performance/cost responsibility"
-      ],
-      "first_seen": "2026-10-31",
-      "published_at": "2026-10-16T14:47:28-04:00",
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "TypeScript Jobs",
-          "url": "https://typescriptjobs.net/jobs/software-engineer-ii-user-targeting-at-braze"
-        }
-      ]
-    },
-    {
-      "id": "d2dadc71c73a534e",
-      "company": "Metabase",
-      "title": "Software Engineer (Frontend)",
-      "role": "Frontend",
-      "employer_url": "https://jobs.lever.co/metabase/8f02d3fa-edf4-4433-a6d1-4f9e517ac8f9",
-      "application_url": "https://jobs.lever.co/metabase/8f02d3fa-edf4-4433-a6d1-4f9e517ac8f9",
-      "requisition_id": "8f02d3fa-edf4-4433-a6d1-4f9e517ac8f9",
-      "arrangement": "Global remote; US employees explicitly supported, Illinois not excluded. Asynchronous work, reasonable workdays; no routine office attendance stated.",
-      "workplace": "Remote",
-      "salary": "$110,000–$210,000",
-      "salary_scope": "US range, varies by level/location/qualifications; no Illinois-specific split",
-      "evidence": [
-        "Production React/TypeScript product UI and reusable components at Ender",
-        "Automated tests and developer tooling; tracing/debugging tool supports QA/product",
-        "Java/SQL integration and data tooling support product/data manipulation work"
-      ],
-      "transferable": [],
-      "gaps": [
-        "React+Redux or equivalent and large complex JavaScript project experience expected; precise Redux depth unconfirmed",
-        "Data visualization, open-source contributions and Clojure are optional and not established"
-      ],
-      "responsibilities": [
-        "Product-facing frontend ownership and clear written technical proposals",
-        "No explicit on-call, travel or mentoring requirement; confirm in interview"
-      ],
-      "first_seen": "2026-10-30",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Accel portfolio jobs",
-          "url": "https://jobs.accel.com/companies/remote/jobs/96842057-software-engineer-frontend"
-        },
-        {
-          "name": "Employer careers",
-          "url": "https://www.metabase.com/jobs"
         }
       ]
     },
@@ -549,7 +627,7 @@
       "requisition_id": "8200470003",
       "arrangement": "FullyremoteUS, workauthorizationrequired. NoIllinoisexclusion. Certaincontracts may requirecitizenship/backgroundinvestigation/clearance; exactrole clearancelevel notspecified. Noofficecadence/travelstated.",
       "workplace": "Remote",
-      "salary": "$100,000–$130,000",
+      "salary": "$100,000�$130,000",
       "salary_scope": "Employer UnitedStates wage range; actualoffer depends jobcategory/location/skilllevel",
       "evidence": [
         "ProductionReact/TypeScript reusableUI architecture connects directly to sharedVAcomponent/form libraries",
@@ -575,6 +653,10 @@
       "source_updated_at": "2026-11-10T09:55:17-06:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 509.2,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
@@ -588,96 +670,47 @@
       ]
     },
     {
-      "id": "6f11ee31589861af",
-      "company": "Talkiatry",
-      "title": "Software Engineer DOLCE",
+      "id": "478f6517cca41d77",
+      "company": "GHX",
+      "title": "Software Engineer II - Java, Spring, AWS, CI/CD",
       "role": "Software engineering",
-      "employer_url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
-      "application_url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application",
-      "requisition_id": "4343b2d6-b89f-4534-b208-515963523015",
-      "arrangement": "Full-time remote; a16z employer portfolio listing specifies United States. Exact employer posting says Remote with no state exclusions. Illinois eligibility and any travel/office obligations need confirmation.",
+      "employer_url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005",
+      "application_url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005",
+      "requisition_id": "4742669005",
+      "arrangement": "Office Location or Remote - USA. Illinois not excluded; exact state eligibility and any remote travel/office expectations not detailed.",
       "workplace": "Remote",
-      "salary": "$130,000–$145,000",
-      "salary_scope": "Employer compensation range, US remote. Annual cadence corroborated by Built In; employer page does not spell out period or Illinois adjustment.",
+      "salary": "$109,000�$121,000",
+      "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
       "evidence": [
-        "1–3+ years requested; Ender February 2024–Present fits the experience range",
-        "Production React/TypeScript features and reusable UI match frontend/internal tools",
-        "Java REST services and database integrations transfer to patient-data synchronization and third-party integrations",
-        "API tracing tool solved QA/product bug-reporting problems; directly relevant to useful internal tooling",
-        "Testing, CI/CD, code/design reviews and cross-functional product work"
+        "2-3 year requirement matches confirmed February 2024 Ender start, approximately 2 years 9 months.",
+        "Production Java APIs, relational data modeling, diagnostic tooling, automated tests and CI/CD support moderate-scope backend delivery.",
+        "QA/product collaboration and API tracing provide concrete examples of improving document/bug investigation workflows."
       ],
-      "transferable": [
-        "Java production backend experience transfers to TypeScript services; original Node/Express skills are listed but professional backend depth is unconfirmed"
-      ],
+      "transferable": [],
       "gaps": [
-        "Explicit TypeScript backend services experience in Node.js/Express required; production evidence currently Java",
-        "AWS and NestJS depth unconfirmed; NestJS is nice to have",
-        "Healthcare/regulated industry experience is nice to have, not established",
-        "Illinois hiring eligibility and compensation localization not explicit"
+        "Spring, Maven, JUnit 5, Mockito and professional AWS depth need confirmation.",
+        "Rules engines, event-driven pub/sub, EventBus and MongoDB work are not established. LLM document processing is not evidence of rules-engine experience.",
+        "Illinois employment eligibility and any in-person expectations need confirmation."
       ],
       "responsibilities": [
-        "Defines technical specifications and architecture, co-owns systems supporting patient care",
-        "Mentoring teammates explicitly requested despite 1–3+ years band",
-        "Testing and postmortems; formal on-call rotation not stated, clarify"
+        "Well-defined moderate features under senior-engineer guidance; limited-scope independent tasks.",
+        "Document-event rules, notification routing, feature flags, monolith decoupling and Java migrations.",
+        "No formal management, mentoring others, on-call or travel stated."
       ],
-      "first_seen": "2026-11-14",
-      "published_at": null,
+      "first_seen": "2026-11-19",
+      "published_at": "2026-10-16T19:59:06-04:00",
       "source_updated_at": null,
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1101.1,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
-          "name": "TypeScript Jobs",
-          "url": "https://typescriptjobs.net/jobs/software-engineer-dolce-at-talkiatry"
-        },
-        {
-          "name": "a16z portfolio jobs",
-          "url": "https://jobs.a16z.com/jobs/talkiatry"
-        }
-      ]
-    },
-    {
-      "id": "2f8ffb11f6ce59bb",
-      "company": "Bayesian Health",
-      "title": "Software Engineer, Application Integration",
-      "role": "Developer tools",
-      "employer_url": "https://jobs.ashbyhq.com/bayesianhealth/f3d96335-cfb0-4bc5-9109-5925516da5d1",
-      "application_url": "https://jobicy.com/jobs/153596-software-engineer-application-integration",
-      "requisition_id": "f3d96335-cfb0-4bc5-9109-5925516da5d1",
-      "arrangement": "Remote - US Only. Illinois not excluded; exact state eligibility, travel and any customer-site expectations unspecified.",
-      "workplace": "Remote",
-      "salary": "Salary needs clarification",
-      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
-      "evidence": [
-        "Ender React/TypeScript, Java REST/database integrations and QA/product collaboration match full-stack integration work.",
-        "API tracing tool built to capture diagnostics for QA/product bug reports is a concrete match for tracing integration issues from interface through API/data.",
-        "Relational test-data generator, automated tests and CI/CD work support integration testing and useful automation.",
-        "Some Ender LLM product integration in customer chat/document processing is relevant context for LLM-assisted integration tooling; details remain limited."
-      ],
-      "transferable": [
-        "General API integration and tracing transfer to clinical workflows; EHR/SMART on FHIR/CDS Hooks/Epic experience is not established."
-      ],
-      "gaps": [
-        "3+ years required versus approximately 2 years 9 months confirmed.",
-        "Production cloud depth, exact end-to-end testing experience and enterprise customer go-live ownership need clarification.",
-        "Salary, Illinois employment eligibility, travel and support/on-call load not specified."
-      ],
-      "responsibilities": [
-        "Own the technical workstream with health-system customers; implementation lead handles relationship/project management.",
-        "Urgent clinician-facing diagnosis and go-live technical point of contact; substantial correctness and support responsibility.",
-        "On-call/support rotation experience preferred. No management or mentoring others stated."
-      ],
-      "first_seen": "2026-11-20",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Jobicy",
-          "url": "https://jobicy.com/jobs/153596-software-engineer-application-integration"
+          "name": "Public web search - direct employer",
+          "url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005"
         }
       ]
     },
@@ -691,7 +724,7 @@
       "requisition_id": "8213812003",
       "arrangement": "Fully remote US. No Illinois exclusion stated; state employment eligibility and operational cadence to confirm.",
       "workplace": "Remote",
-      "salary": "$100,000–$130,000",
+      "salary": "$100,000�$130,000",
       "salary_scope": "Employer United States wage range; exact base/wage basis and location-specific offer to confirm.",
       "evidence": [
         "Ender Java services, REST APIs and database integration directly match required backend integration work.",
@@ -717,53 +750,15 @@
       "source_updated_at": "2026-11-21T19:53:59-05:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 236.2,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
           "name": "Oddball direct Greenhouse",
           "url": "https://job-boards.greenhouse.io/oddball/jobs/8213812003"
-        }
-      ]
-    },
-    {
-      "id": "fccd57034e21503e",
-      "company": "Smartsheet",
-      "title": "Software Engineer II, AI Experience (Remote Eligible)",
-      "role": "Software engineering",
-      "employer_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
-      "application_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
-      "requisition_id": "8412232",
-      "arrangement": "Remote USA; telework from registered US locations, no Illinois exclusion stated. Confirm state registration during application.",
-      "workplace": "Remote",
-      "salary": "$125,000–$175,000",
-      "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
-      "evidence": [
-        "2-4years and TypeScript/React directly align with Ender tenure/production stack.",
-        "User-facing full-stack features, APIs, diagnostics/tracing and QA/product collaboration connect directly.",
-        "Confirmed LLM chat/document integration is relevant but duration and methods are unknown."
-      ],
-      "transferable": [
-        "Production Java backend/API experience transfers to other backend languages; Python/Node professional proficiency is not established."
-      ],
-      "gaps": [
-        "Requires1+yearproductionLLM features; duration and individual implementation specifics unconfirmed.",
-        "Eval scorers/golden datasets, MCP/tools/skills and agent failure design required but not evidenced.",
-        "Databricks/equivalent and production agent observability depth unknown."
-      ],
-      "responsibilities": [
-        "Own significant feature from design to production; ambiguous asks and quality/cost/security decisions.",
-        "On-call first90days; shared production incidents, no explicit management/mentoring."
-      ],
-      "first_seen": "2026-11-24",
-      "published_at": "2026-11-23T14:38:33-05:00",
-      "source_updated_at": "2026-11-23T14:38:33-05:00",
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Smartsheet direct Greenhouse",
-          "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232"
         }
       ]
     },
@@ -777,7 +772,7 @@
       "requisition_id": "8216752003",
       "arrangement": "Fully remote United States, no Illinois exclusion stated.",
       "workplace": "Remote",
-      "salary": "$90,000–$120,000",
+      "salary": "$90,000�$120,000",
       "salary_scope": "Published US Wage Range; exact base basis and individual offer to confirm.",
       "evidence": [
         "Automated API and integration tests match Ender Java services and testing work.",
@@ -801,240 +796,15 @@
       "source_updated_at": "2026-11-24T22:59:41-05:00",
       "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 161.1,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
           "name": "Oddball direct Greenhouse",
           "url": "https://job-boards.greenhouse.io/oddball/jobs/8216752003"
-        }
-      ]
-    },
-    {
-      "id": "4051dae5bb81c4be",
-      "company": "Runpod",
-      "title": "Software Engineer (Full-Stack) - Multiple Levels",
-      "role": "Full-stack",
-      "employer_url": "https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
-      "application_url": "https://jobs.ashbyhq.com/runpod/d7c53f7a-ce66-4ecb-91f6-75b1565d4d62/application",
-      "requisition_id": "d7c53f7a-ce66-4ecb-91f6-75b1565d4d62",
-      "arrangement": "United States remote; Illinois not excluded.",
-      "workplace": "Remote",
-      "salary": "$130,000–$200,000",
-      "salary_scope": "Employer annual US base range across multiple career levels; narrowed by level, qualifications and location. Equity separate.",
-      "evidence": [
-        "Production React/TypeScript and API/database work at Ender directly support frontend interfaces and platform features.",
-        "API tracing tool, test-data generator, testing and CI/CD connect to debugging, SDK usability and code quality.",
-        "Works alongside experienced engineers with mentorship and learning; TypeScript satisfies the Go and/or TypeScript wording."
-      ],
-      "transferable": [
-        "Java services, API integrations and testing foundations transfer to unfamiliar backend/test frameworks; professional Python proficiency is not established."
-      ],
-      "gaps": [
-        "Backend Express/FastAPI/Pydantic production depth and Python implementation proficiency not established; Java backend is transferable rather than equivalent experience.",
-        "Cloud/distributed/Docker exposure preferred, actual production depth unconfirmed.",
-        "Multi-level salary range will narrow after leveling; do not assume top of range."
-      ],
-      "responsibilities": [
-        "Contribute features, APIs, SDK improvements and bug fixes with experienced-engineer support.",
-        "No fixed years requirement, formal mentoring of others, on-call cadence or travel requirement stated in posting. Company careers mentions offsites/gatherings.",
-        "Background check required; US work authorization satisfied."
-      ],
-      "first_seen": "2026-11-28",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Built In",
-          "url": "https://builtin.com/job/software-engineer-full-stack-multiple-levels/12486535"
-        },
-        {
-          "name": "Runpod official careers",
-          "url": "https://www.runpod.io/careers"
-        }
-      ]
-    },
-    {
-      "id": "69488a3e2e6354b3",
-      "company": "Exa",
-      "title": "Support Engineer, PAYGO",
-      "role": "Software engineering",
-      "employer_url": "https://jobs.ashbyhq.com/exa/f4dd7ae8-cf72-4634-b708-742601b9061c",
-      "application_url": "https://jobs.ashbyhq.com/exa/f4dd7ae8-cf72-4634-b708-742601b9061c/application",
-      "requisition_id": "f4dd7ae8-cf72-4634-b708-742601b9061c",
-      "arrangement": "United States remote; Illinois not excluded.",
-      "workplace": "Remote",
-      "salary": "Salary needs clarification",
-      "salary_scope": "Employer states OTE $115,000–$225,000 plus equity. Base/variable split and individual offer unknown.",
-      "evidence": [
-        "Ender API request tracing/debugging, reproducing bugs and capturing complete reports closely match API troubleshooting and escalations.",
-        "QA/product collaboration and confirmed LLM customer-chat/document integration relate to AI-first support workflows.",
-        "Programming experience and early-career candidates welcomed; no fixed tenure threshold."
-      ],
-      "transferable": [],
-      "gaps": [
-        "This is a customer-facing support/GTM role, with billing questions and a high-volume ticket queue; less product implementation than core software roles.",
-        "Direct customer support queue ownership not established; clarify daily mix of coding versus support.",
-        "Published115–225k is OTE, not base; base and variable split unknown."
-      ],
-      "responsibilities": [
-        "Own inbound PAYGO queue, triage production problems, flag sales opportunities and improve docs/agent workflows.",
-        "Potential FDE/solutions-architect growth; hours, support shifts, on-call and travel unspecified."
-      ],
-      "first_seen": "2026-11-28",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "We Work Remotely",
-          "url": "https://weworkremotely.com/remote-jobs/exa-support-engineer-paygo"
-        },
-        {
-          "name": "Exa employer Ashby",
-          "url": "https://jobs.ashbyhq.com/exa/f4dd7ae8-cf72-4634-b708-742601b9061c"
-        }
-      ]
-    },
-    {
-      "id": "7caaa658405e667f",
-      "company": "BetterHelp",
-      "title": "Full Stack Software Engineer",
-      "role": "Full-stack",
-      "employer_url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5395576008",
-      "application_url": "https://jobicy.com/jobs/164392-full-stack-software-engineer-4",
-      "requisition_id": "5395576008",
-      "arrangement": "United States remote; Illinois not excluded. Company-requested travel covered; regular in-person bonding, frequency unspecified.",
-      "workplace": "Remote",
-      "salary": "$110,000–$160,000",
-      "salary_scope": "Published US annual base salary; bonus/equity separate.",
-      "evidence": [
-        "Ender React/TypeScript product work, Java backend services and database integrations support full-stack feature and API delivery.",
-        "API tracing/debug tool and relational test-data generator demonstrate practical debugging and database-backed engineering.",
-        "Code reviews, QA/product collaboration, testing and CI/CD match the stated engineering practices."
-      ],
-      "transferable": [
-        "Java services and relational data experience transfer to PHP/Laravel backend; React is directly relevant."
-      ],
-      "gaps": [
-        "Requires 3+ years of professional web development and 3+ years SQL; Ender began February2024, about 2 years9 months today. SQL schema/complex-query depth needs confirmation.",
-        "Production PHP/Laravel, Next.js and Redis not established; employer explicitly does not require every stack technology.",
-        "Prepare a concrete frontend/backend/database project example; do not invent SQL tenure or project outcomes."
-      ],
-      "responsibilities": [
-        "Own design through deployment, monitoring and continued improvement; significant product scope.",
-        "Mentoring is a bonus; on-call cadence not stated. Company-requested travel and regular bonding experiences, cadence unknown."
-      ],
-      "first_seen": "2026-11-27",
-      "published_at": "2026-08-26T11:24:47-04:00",
-      "source_updated_at": "2026-11-10T13:05:47-05:00",
-      "employer_verified_at": "2026-11-27T15:06:43.463620+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Jobicy",
-          "url": "https://jobicy.com/jobs/164392-full-stack-software-engineer-4"
-        },
-        {
-          "name": "BetterHelp employer Greenhouse",
-          "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5395576008"
-        }
-      ]
-    },
-    {
-      "id": "fa05447773822903",
-      "company": "iManage",
-      "title": "Software Engineer (Test Automation)",
-      "role": "Software engineering",
-      "employer_url": "https://imanagecom.applytojob.com/apply/xOphT6DDQw/Software-Engineer-Test-Automation",
-      "application_url": "https://imanagecom.applytojob.com/apply/xOphT6DDQw/Software-Engineer-Test-Automation",
-      "requisition_id": "xOphT6DDQw",
-      "arrangement": "Chicago hybrid: office Tuesdays and Thursdays, two days weekly.",
-      "workplace": "Chicago hybrid",
-      "salary": "$80,000–$100,000",
-      "salary_scope": "Employer overall US annual base range; Chicago-specific offer to confirm. Lower end below approximate85kjunior preference.",
-      "evidence": [
-        "Ender tests, CI/CD work, integration debugging and QA collaboration connect to test infrastructure duties.",
-        "Relational test-data generator supports repeatable test scenarios.",
-        "Welcomes engineers new to test automation or with a couple of years; explicit supportive team and learning."
-      ],
-      "transferable": [
-        "Java/testing and CI experience transfers to Python-based Windows desktop automation."
-      ],
-      "gaps": [
-        "Working Python and basic PowerShell proficiency required, actual depth unconfirmed.",
-        "Windows desktop automation, AzureVM provisioning and WinAppDriver/Appium not established.",
-        "pytest/unittest familiarity or willingness to learn; two years dedicated testing versus mixed engineering work should be clarified.",
-        "Degree asks CS/related; aerospace engineering degree and software experience may need equivalence review."
-      ],
-      "responsibilities": [
-        "Windows desktop tests, AzureVM environments and GitHubActions; no explicit management or on-call.",
-        "Base bottom80k below approximate85kjunior preference."
-      ],
-      "first_seen": "2026-11-25",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-25T15:00:34.838681+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "EchoJobs",
-          "url": "https://echojobs.io/job/imanage-software-engineer-test-automation-qjrld"
-        }
-      ]
-    },
-    {
-      "id": "e50e019a5b903d90",
-      "company": "Relativity",
-      "title": "Software Engineer - Enrichment",
-      "role": "Software engineering",
-      "employer_url": "https://kcura.wd1.myworkdayjobs.com/en-US/external_career_site/job/Illinois/Software-Engineer_26-0512",
-      "application_url": "https://kcura.wd1.myworkdayjobs.com/en-US/external_career_site/job/Illinois/Software-Engineer_26-0512",
-      "requisition_id": "26-0512",
-      "arrangement": "Illinois explicitly listed; employer labels Hybrid/Remote. Exact remote option and required office days unspecified.",
-      "workplace": "Remote",
-      "salary": "Salary needs clarification",
-      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
-      "evidence": [
-        "Production Java object-oriented services and REST APIs meet explicitly accepted Java-or-similar language option.",
-        "React/TypeScript plus backend/database integrations support working across application layers.",
-        "Ender unit/end-to-end tests, CI/CD and debugging relate to quality/process improvement and team delivery.",
-        "User-confirmed document-processing LLM integration provides limited domain context; not proof of high-volume extraction or enterprise data engineering."
-      ],
-      "transferable": [
-        "Java is explicitly accepted; transition to C#/Azure environment would require learning.",
-        "Engineering degree and current software work support related-experience education alternative."
-      ],
-      "gaps": [
-        "Azure DevOps, Azure Functions/Service Bus and serverless experience not established; listed as preferred.",
-        "Massive-scale document processing/distributed systems not established.",
-        "Hybrid/Remote label does not establish fully remote eligibility or office cadence.",
-        "Salary offer may be below user preference at bottom of range; confirm offer and scope rather than reject full range."
-      ],
-      "responsibilities": [
-        "Reports to engineering manager; team delivery, pair programming and quality focus.",
-        "No fixed years minimum, formal management, mentoring obligation, travel or on-call stated."
-      ],
-      "first_seen": "2026-11-22",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-22T15:07:32.078643+00:00",
-      "new_to_search": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Built In Chicago entry-level",
-          "url": "https://www.builtinchicago.org/jobs/dev-engineering/entry-level"
-        },
-        {
-          "name": "Fresh Job primary-link discovery",
-          "url": "https://freshjob.today/jobs/3549901e3820cb79/"
         }
       ]
     },
@@ -1070,6 +840,10 @@
       "source_updated_at": null,
       "employer_verified_at": "2026-11-19T15:13:48.573304+00:00",
       "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 11521.8,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
@@ -1079,54 +853,374 @@
       ]
     },
     {
-      "id": "6dcce77b7d2efc69",
-      "company": "Toolkit LLC",
-      "title": "Full-stack web application developer",
-      "role": "Developer tools",
-      "employer_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
-      "application_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
-      "requisition_id": null,
-      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am–5pm Arizona time.",
+      "id": "9cfff531d6f3f174",
+      "company": "Smartsheet",
+      "title": "Software Engineer II - Full Stack (Remote Eligible)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667",
+      "application_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667",
+      "requisition_id": "8097667",
+      "arrangement": "Remote USA, teleworking from registered US locations. No Illinois exclusion stated; confirm registration and any in-person cadence.",
       "workplace": "Remote",
-      "salary": "$90,000–$140,000",
-      "salary_scope": "Published US annual range; $90k minimum is the relevant lower end.",
+      "salary": "$125,000�$175,000",
+      "salary_scope": "US advertised range; specific location affects offer, no Illinois-specific range supplied",
       "evidence": [
-        "Production React/TypeScript product features and reusable UI architecture at Ender.",
-        "Java services, REST APIs and database integrations provide transferable backend/API experience.",
-        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer’s Ivy AI assistant.",
-        "API tracing/debugging, automated testing and CI/CD improvements support maintaining and improving an established SaaS platform."
+        "Ender production Java/TypeScript, REST APIs and relational integrations",
+        "Testing, debugging and CI/CD improvements",
+        "AI-assisted engineering in original resume"
       ],
       "transferable": [
-        "React experience aligns with one of the accepted modern frontend frameworks.",
-        "Java services and REST API work transfer to backend service development, but do not establish Node.js experience.",
-        "Ender LLM integration maps to product AI feature work; exact architecture/contribution depth remains unspecified."
+        "Java service work relevant to Kotlin/Java backend team; Kotlin itself not established"
       ],
       "gaps": [
-        "Node.js backend services are explicitly required and not established in the candidate profile.",
-        "Vue 3, Firestore and PostgreSQL are employer stack technologies; experience is not confirmed (stack-specific experience described as a plus)."
+        "Explicit 2+ years cloud experience not established",
+        "Highly scalable/highly available distributed application depth unconfirmed",
+        "Requires 6+ months professional AI use; original resume establishes use but duration not confirmed"
       ],
       "responsibilities": [
-        "Maintain and expand an established suite; improve performance/usability, fix issues, integrate shared functionality and add AI capabilities.",
-        "Cross-functional collaboration with affiliated environmental law and air-modeling teams."
+        "Mentor junior engineers and coach AI-tool use",
+        "More ownership and architectural discussion than purely junior role",
+        "On-call not specified"
       ],
-      "first_seen": "2026-11-30",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-30",
+      "first_seen": "2026-10-30",
+      "published_at": "2026-07-30T16:58:29-04:00",
+      "source_updated_at": "2026-10-29T08:48:46-05:00",
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
       "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 2976.1,
+      "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
-          "name": "Toolkit official careers posting",
-          "url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer"
+          "name": "Public web discovery",
+          "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667?gh_src=remote-work.app"
         },
         {
-          "name": "r/typescript November monthly hiring comment",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible"
+        }
+      ]
+    },
+    {
+      "id": "7caaa658405e667f",
+      "company": "BetterHelp",
+      "title": "Full Stack Software Engineer",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5395576008",
+      "application_url": "https://jobicy.com/jobs/164392-full-stack-software-engineer-4",
+      "requisition_id": "5395576008",
+      "arrangement": "United States remote; Illinois not excluded. Company-requested travel covered; regular in-person bonding, frequency unspecified.",
+      "workplace": "Remote",
+      "salary": "$110,000�$160,000",
+      "salary_scope": "Published US annual base salary; bonus/equity separate.",
+      "evidence": [
+        "Ender React/TypeScript product work, Java backend services and database integrations support full-stack feature and API delivery.",
+        "API tracing/debug tool and relational test-data generator demonstrate practical debugging and database-backed engineering.",
+        "Code reviews, QA/product collaboration, testing and CI/CD match the stated engineering practices."
+      ],
+      "transferable": [
+        "Java services and relational data experience transfer to PHP/Laravel backend; React is directly relevant."
+      ],
+      "gaps": [
+        "Requires 3+ years of professional web development and 3+ years SQL; Ender began February2024, about 2 years9 months today. SQL schema/complex-query depth needs confirmation.",
+        "Production PHP/Laravel, Next.js and Redis not established; employer explicitly does not require every stack technology.",
+        "Prepare a concrete frontend/backend/database project example; do not invent SQL tenure or project outcomes."
+      ],
+      "responsibilities": [
+        "Own design through deployment, monitoring and continued improvement; significant product scope.",
+        "Mentoring is a bonus; on-call cadence not stated. Company-requested travel and regular bonding experiences, cadence unknown."
+      ],
+      "first_seen": "2026-11-27",
+      "published_at": "2026-08-26T11:24:47-04:00",
+      "source_updated_at": "2026-11-10T13:05:47-05:00",
+      "employer_verified_at": "2026-11-27T15:06:43.463620+00:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 2333.7,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/164392-full-stack-software-engineer-4"
         },
         {
-          "name": "r/typescript November monthly hiring thread; employer careers page",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+          "name": "BetterHelp employer Greenhouse",
+          "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5395576008"
+        }
+      ]
+    },
+    {
+      "id": "563d217b723da4d1",
+      "company": "Mercury",
+      "title": "Software Engineer - Product",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/mercury/jobs/6101145004",
+      "application_url": "https://job-boards.greenhouse.io/mercury/jobs/6101145004",
+      "requisition_id": "6101145004",
+      "arrangement": "Remote within US/Canada; no Illinois exclusion or required weekly office cadence stated",
+      "workplace": "Remote",
+      "salary": "$122,400�$158,400",
+      "salary_scope": "US employees any location, includes Illinois",
+      "evidence": [
+        "Ender backend/full-stack work meets 1�4 years scope",
+        "Production React/TypeScript and Java API development",
+        "QA/product collaboration and internal tools built around user problems; AI-assisted workflow"
+      ],
+      "transferable": [],
+      "gaps": [
+        "Haskell not established; employer explicitly welcomes willingness to learn",
+        "Redux professional depth not established"
+      ],
+      "responsibilities": [
+        "Autonomous small/medium project ownership; close designer/product collaboration",
+        "On-call/travel not specified"
+      ],
+      "first_seen": "2026-10-31",
+      "published_at": "2026-07-01T03:00:00-04:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 3686.1,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Mercury direct Greenhouse",
+          "url": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs?content=true"
+        }
+      ]
+    },
+    {
+      "id": "714ac5e0f57e3843",
+      "company": "Braze",
+      "title": "Software Engineer II, User Targeting",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/braze/jobs/8262968",
+      "application_url": "https://job-boards.greenhouse.io/braze/jobs/8262968",
+      "requisition_id": "8262968",
+      "arrangement": "Chicago hybrid; engineering office days unspecified. Other Braze departments mention 3 days but cannot transfer that cadence to this role.",
+      "workplace": "Chicago hybrid",
+      "salary": "$104,400�$176,040",
+      "salary_scope": "US base range; Chicago posting. OTE 116000�195600 is separate.",
+      "evidence": [
+        "Ender full-stack web development since February 2024 meets 2+ year requirement",
+        "React/TypeScript interfaces, SQL/database integrations and automated tests",
+        "Product/QA collaboration and debugging"
+      ],
+      "transferable": [],
+      "gaps": [
+        "Ruby/Rails, MongoDB and ClickHouse not established; listed as bonus technologies",
+        "High-throughput/billion-user scale not established"
+      ],
+      "responsibilities": [
+        "Medium-sized project ownership with limited oversight",
+        "On-call rotation",
+        "High-scale query performance/cost responsibility"
+      ],
+      "first_seen": "2026-10-31",
+      "published_at": "2026-10-16T14:47:28-04:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1106.3,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "TypeScript Jobs",
+          "url": "https://typescriptjobs.net/jobs/software-engineer-ii-user-targeting-at-braze"
+        }
+      ]
+    },
+    {
+      "id": "fccd57034e21503e",
+      "company": "Smartsheet",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
+      "application_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
+      "requisition_id": "8412232",
+      "arrangement": "Remote USA; telework from registered US locations, no Illinois exclusion stated. Confirm state registration during application.",
+      "workplace": "Remote",
+      "salary": "$125,000�$175,000",
+      "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
+      "evidence": [
+        "2-4years and TypeScript/React directly align with Ender tenure/production stack.",
+        "User-facing full-stack features, APIs, diagnostics/tracing and QA/product collaboration connect directly.",
+        "Confirmed LLM chat/document integration is relevant but duration and methods are unknown."
+      ],
+      "transferable": [
+        "Production Java backend/API experience transfers to other backend languages; Python/Node professional proficiency is not established."
+      ],
+      "gaps": [
+        "Requires1+yearproductionLLM features; duration and individual implementation specifics unconfirmed.",
+        "Eval scorers/golden datasets, MCP/tools/skills and agent failure design required but not evidenced.",
+        "Databricks/equivalent and production agent observability depth unknown."
+      ],
+      "responsibilities": [
+        "Own significant feature from design to production; ambiguous asks and quality/cost/security decisions.",
+        "On-call first90days; shared production incidents, no explicit management/mentoring."
+      ],
+      "first_seen": "2026-11-24",
+      "published_at": "2026-11-23T14:38:33-05:00",
+      "source_updated_at": "2026-11-23T14:38:33-05:00",
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 193.4,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Smartsheet direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232"
+        }
+      ]
+    },
+    {
+      "id": "a21f3272bd156044",
+      "company": "Rewards Network",
+      "title": "Front End Engineer (Hybrid)",
+      "role": "Frontend",
+      "employer_url": "https://job-boards.greenhouse.io/rewardsnetwork/jobs/5292899007",
+      "application_url": "https://job-boards.greenhouse.io/rewardsnetwork/jobs/5292899007",
+      "requisition_id": "5292899007",
+      "arrangement": "Chicago hybrid Tuesday-Thursday in office; three days weekly.",
+      "workplace": "Chicago hybrid",
+      "salary": "$120,000�$160,000",
+      "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
+      "evidence": [
+        "Production React/TypeScript customer-facing features and API integration match.",
+        "Testing/CI, debugging withQA/product and developer tooling map to practical duties.",
+        "Mid-level and senior bands; mentoring/technical direction explicitly senior only."
+      ],
+      "transferable": [],
+      "gaps": [
+        "4+years requested versus approximately2years9months professional experience.",
+        "AccessibilityWCAG2.1AA, design-system/monorepo and identity implementation depth unconfirmed.",
+        "Production ReactNative/Expo preferred, not required; limited hobby/early design exposure must not become shipping claim."
+      ],
+      "responsibilities": [
+        "Independent feature ownership, release support and production troubleshooting; no stated on-call schedule.",
+        "Target mid-level scope; senior band includes mentoring and direction."
+      ],
+      "first_seen": "2026-11-24",
+      "published_at": "2026-11-11T17:00:06-05:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 479.1,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "EchoJobs",
+          "url": "https://echojobs.io/job/rewards-network-front-end-engineer-hybrid-jbsmh"
+        }
+      ]
+    },
+    {
+      "id": "6223aa35567d6550",
+      "company": "Automox",
+      "title": "Software Engineer - Agent Team",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/automox/jobs/5454109008",
+      "application_url": "https://jobicy.com/jobs/163229-software-engineer-agent-team",
+      "requisition_id": "5454109008",
+      "arrangement": "Remote US; excludes California and New York metro. Illinois not excluded. In-person identity verification required; no sponsorship.",
+      "workplace": "Remote",
+      "salary": "$122,000�$160,000",
+      "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
+      "evidence": [
+        "Java production services, TypeScript frontend work, API integration, tests and CI/CD match the polyglot full-stack foundation.",
+        "Existing component and interface work transfers from React to Vue; Vue proficiency is not claimed."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Requires 3-5 years in high-availability SaaS; confirmed tenure is approximately 2 years 9 months.",
+        "Production AWS security/scaling, Kafka/MQTT/WebSockets, DynamoDB and Go/Vue depth are unconfirmed.",
+        "Build/run ownership and formal on-call load need clarification; Illinois employment eligibility should be confirmed."
+      ],
+      "responsibilities": [
+        "Full-stack service ownership, including operations; principal/architecture review support.",
+        "Protected 10% learning time and explicit technical-debt allocation.",
+        "Endpoint-management agents, not LLM agents; user LLM experience must not be conflated.",
+        "Local identity verification and background checks."
+      ],
+      "first_seen": "2026-11-19",
+      "published_at": "2026-10-21T17:52:40-04:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-19T15:13:48.573304+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 983.2,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/163229-software-engineer-agent-team"
+        }
+      ]
+    },
+    {
+      "id": "b9776052727107ba",
+      "company": "Edmentum",
+      "title": "Software Engineer I",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004",
+      "application_url": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004",
+      "requisition_id": "6255572004",
+      "arrangement": "Employer remote-first, posting location Bloomington MN. Form asks Twin Cities proximity and residence in50USstates. Illinois eligibility and any office requirement unresolved.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
+      "evidence": [
+        "Explicit Engineer I with senior guidance, mentorship, code reviews and learning fits preferred lower-responsibility scope.",
+        "Ender Java object-oriented services, React/TypeScript features, REST/database integrations and Git/Agile meet language-flexible portions.",
+        "Automated tests, CI/CD improvements, diagnostics and AI-assisted engineering directly relate to listed duties.",
+        "Original resume lists Angular9 as plain skill; no professional Angular implementation claim."
+      ],
+      "transferable": [
+        "Production Java transfers to C#/.NET; production C#/.NET not established.",
+        "React frontend work transfers to Angular; actual Angular depth unconfirmed."
+      ],
+      "gaps": [
+        "Posting explicitly says candidates must have.NET and Angular, but later accepts another object-oriented language and frontend framework; clarify which is binding.",
+        "Remote-first company does not establish Illinois eligibility for Bloomington-tagged role; required form asks local proximity.",
+        "0-2years target versus approximately2years9months industry tenure; willingness to accept a junior role is user-confirmed, employer flexibility unknown.",
+        "Salary bottom80k below approximate85kjunior preference; confirm offer. AWS depth unknown, listed as plus."
+      ],
+      "responsibilities": [
+        "Works within established architecture with senior guidance, escalates production issues; no formal mentoring others or management.",
+        "Deployments and production troubleshooting; on-call not explicitly stated."
+      ],
+      "first_seen": "2026-11-23",
+      "published_at": "2026-11-11T15:31:18-05:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 480.6,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Edtech.com software engineering rotation",
+          "url": "https://www.edtech.com/jobs/software-engineer-jobs"
         }
       ]
     }
@@ -1799,7 +1893,7 @@
       "name": "Built In Chicago",
       "url": "https://www.builtinchicago.org/jobs",
       "checked_on": "2026-12-01",
-      "finding": "Vivid Seats Software Engineer II (Web) employer page was live; Chicago hybrid Tue–Thu and $110k–$130k, but asks for 4+ years and mentoring/leadership, so not added as a realistic match.",
+      "finding": "Vivid Seats Software Engineer II (Web) employer page was live; Chicago hybrid Tue�Thu and $110k�$130k, but asks for 4+ years and mentoring/leadership, so not added as a realistic match.",
       "access_problem": null,
       "verified_matches": 0
     },
@@ -1910,4 +2004,3 @@
   ],
   "last_source_review_date": "2026-12-01"
 }
-
