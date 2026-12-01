@@ -83,7 +83,7 @@ export default function App() {
         <div class="document-meta"><span>Jobsearch toolbox / Working copy</span><a href="https://github.com/jmpherso/jmpherso.github.io">Project files</a></div>
         <header class="document-heading">
           <h1>JERRY MACPHERSON</h1>
-          <p class="contact-line">SOFTWARE ENGINEER · CHICAGO, IL · US REMOTE</p>
+          <p class="contact-line">SOFTWARE ENGINEER &middot; CHICAGO, IL &middot; US REMOTE</p>
           <p class="document-subtitle">References available. Opportunities wanted.</p>
         </header>
         <section class="objective" aria-label="Search objective"><h2>Objective</h2><p>Interesting engineering work, a collaborative team, and room to grow. Strong-fit roles with the freshest verified posting times lead.</p></section>
@@ -100,15 +100,15 @@ export default function App() {
             <span>Discovered {day(data().discovery_at)}</span>
           </section>
           <Show when={view() === 'Sources'} fallback={<>
-            <div class="section-heading"><h2>{view() === 'Saved jobs' ? 'Selected possibilities' : 'Experience wanted'}</h2><span class="section-aside">{visible().length} entries · fit & posting freshness</span></div>
-            <p class="section-description">{view() === 'Saved jobs' ? 'The roles you kept for a second reading.' : 'The next section of the résumé is still open.'}</p>
+            <div class="section-heading"><h2>{view() === 'Saved jobs' ? 'Selected possibilities' : 'Experience wanted'}</h2><span class="section-aside">{visible().length} entries &middot; fit & posting freshness</span></div>
+            <p class="section-description">{view() === 'Saved jobs' ? 'The roles you kept for a second reading.' : 'The next section of the r&eacute;sum&eacute; is still open.'}</p>
             <div class="filters" role="search" aria-label="Filter job entries">
               <label class="search">Find in document<input aria-label="Search jobs" placeholder="Role, company, or skill" value={search()} onInput={e => setSearch(e.currentTarget.value)}/></label>
               <label class="select">Discipline<select aria-label="Role type" value={role()} onChange={e => setRole(e.currentTarget.value)}><For each={['All roles', ...Array.from(new Set(data().jobs.map(j => j.role)))]}>{r => <option>{r}</option>}</For></select></label>
               <label class="select">Location<select aria-label="Work location" value={workplace()} onChange={e => setWorkplace(e.currentTarget.value)}><For each={['All locations', 'Remote', 'Chicago hybrid', 'Clarify']}>{r => <option>{r}</option>}</For></select></label>
               <label class="select">Recency<select aria-label="Freshness" value={freshness()} onChange={e => setFreshness(e.currentTarget.value)}><For each={['All dates', 'Published within 24h', 'Published within 72h', 'Posting time unknown', 'New to search']}>{r => <option>{r}</option>}</For></select></label>
             </div>
-            <p class="filter-note">Best-fit roles with the newest verified posting times lead. “New to search” is not a posting date; missing original times stay unconfirmed.</p>
+            <p class="filter-note">Best-fit roles with the newest verified posting times lead. &ldquo;New to search&rdquo; &ne; a posting date; missing original times stay unconfirmed.</p>
             <Show when={visible().length} fallback={<div class="empty"><h3>{view() === 'Saved jobs' ? 'Nothing under consideration. Yet.' : 'No entries match these criteria.'}</h3><p>{view() === 'Saved jobs' ? 'Use “Keep for review” on a role to add it here. Saves stay in this browser.' : 'Try another role, company, or location.'}</p><button onClick={() => { clear(); if (view() === 'Saved jobs') setView('Discover'); }}>Return to the shortlist</button></div>}>
               <div class="jobs"><For each={visible()}>{job => <article class="job-entry">
                 <header>
