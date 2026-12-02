@@ -1,10 +1,112 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:33:25.161959+00:00",
+  "generated_at": "2026-12-02T16:42:00.130688+00:00",
   "discovery_at": "2026-12-02T16:20:37.834904+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
+    {
+      "id": "20da7045d4efbba7",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "requisition_id": "8221921003",
+      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
+      "workplace": "Remote",
+      "salary": "$115,000�$165,000",
+      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
+      "evidence": [
+        "Production React/TypeScript product features and reusable UI architecture at Ender.",
+        "Production Java services, REST APIs and database integrations.",
+        "API tracing/debugging, relational test-data tooling, automated tests and CI/CD work.",
+        "User-confirmed LLM product integration for customer chat and document processing."
+      ],
+      "transferable": [
+        "Production Java API work transfers to backend service development; it does not establish Python or Kotlin experience.",
+        "Experience solving cross-component product problems maps to the role�s end-to-end feature expectations."
+      ],
+      "gaps": [
+        "Employer asks for API design/development at scale in languages such as Python or Kotlin; candidate�s confirmed production backend language is Java and scale depth needs assessment.",
+        "On-call is named as part of team ownership in the employer description; frequency is not stated."
+      ],
+      "responsibilities": [
+        "Engineer I duties are described as team-supported tasks and growth activities.",
+        "Posting mentions engineering ownership through on-call; cadence unspecified."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-01T20:53:33-05:00",
+      "source_updated_at": "2026-12-01T20:53:33-05:00",
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": true,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "within_24h",
+      "posting_age_hours": 14.8,
+      "fresh_24h": true,
+      "fresh_72h": true,
+      "sources": [
+        {
+          "name": "Affirm Greenhouse job posting",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+        },
+        {
+          "name": "Affirm Engineering job board",
+          "url": "https://job-boards.greenhouse.io/affirm?page=2"
+        }
+      ]
+    },
+    {
+      "id": "bcd25b5fb5f09c8f",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "requisition_id": "8207833003",
+      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
+      "workplace": "Remote",
+      "salary": "$146,000�$206,000",
+      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
+      "evidence": [
+        "Ender production React/TypeScript product work aligns with the posting�s React/Vue web application requirement.",
+        "User-confirmed LLM product integration at Ender supports customer chat and document processing; this is relevant to the AI-native prototyping work.",
+        "Production Java services, REST APIs, database integrations, tests, debugging and CI/CD provide substantial product and backend foundations.",
+        "Ender tenure since February 2024 exceeds the posting�s 1.5-year threshold."
+      ],
+      "transferable": [
+        "Java API work transfers to backend/API problem solving; it does not establish Python or Kotlin experience.",
+        "Cross-functional product work maps to collaboration with product, design and analytics."
+      ],
+      "gaps": [
+        "Employer asks for APIs at scale using Python or Kotlin; candidate�s confirmed backend language is Java and API scale is not quantified.",
+        "Experience with agentic coding workflows and automation is specifically requested; product LLM integration does not by itself confirm this."
+      ],
+      "responsibilities": [
+        "Small, highly empowered team with high autonomy and influence on technical approach and product direction.",
+        "Rapid experimentation and end-to-end ownership; supports metrics, production availability and on-call."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-01T13:28:15-05:00",
+      "source_updated_at": "2026-12-01T19:49:25-05:00",
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": true,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "within_24h",
+      "posting_age_hours": 22.2,
+      "fresh_24h": true,
+      "fresh_72h": true,
+      "sources": [
+        {
+          "name": "Affirm official Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+        },
+        {
+          "name": "Affirm Greenhouse engineering board",
+          "url": "https://job-boards.greenhouse.io/affirm?page=2"
+        }
+      ]
+    },
     {
       "id": "307e399feaf7ac7a",
       "company": "Kernal AI",
@@ -39,7 +141,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "24_to_72h",
-      "posting_age_hours": 24.1,
+      "posting_age_hours": 24.3,
       "fresh_24h": false,
       "fresh_72h": true,
       "sources": [
@@ -207,57 +309,6 @@
         {
           "name": "r/typescript November hiring thread",
           "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        }
-      ]
-    },
-    {
-      "id": "20da7045d4efbba7",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "role": "Full-stack",
-      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-      "requisition_id": "8221921003",
-      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
-      "workplace": "Remote",
-      "salary": "$115,000�$165,000",
-      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
-      "evidence": [
-        "Production React/TypeScript product features and reusable UI architecture at Ender.",
-        "Production Java services, REST APIs and database integrations.",
-        "API tracing/debugging, relational test-data tooling, automated tests and CI/CD work.",
-        "User-confirmed LLM product integration for customer chat and document processing."
-      ],
-      "transferable": [
-        "Production Java API work transfers to backend service development; it does not establish Python or Kotlin experience.",
-        "Experience solving cross-component product problems maps to the role�s end-to-end feature expectations."
-      ],
-      "gaps": [
-        "Employer asks for API design/development at scale in languages such as Python or Kotlin; candidate�s confirmed production backend language is Java and scale depth needs assessment.",
-        "On-call is named as part of team ownership in the employer description; frequency is not stated."
-      ],
-      "responsibilities": [
-        "Engineer I duties are described as team-supported tasks and growth activities.",
-        "Posting mentions engineering ownership through on-call; cadence unspecified."
-      ],
-      "first_seen": "2026-12-02",
-      "published_at": null,
-      "source_updated_at": "2026-12-01T20:53:33-05:00",
-      "employer_verified_at": "2026-12-02",
-      "new_to_search": true,
-      "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Affirm Greenhouse job posting",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
-        },
-        {
-          "name": "Affirm Engineering job board",
-          "url": "https://job-boards.greenhouse.io/affirm?page=2"
         }
       ]
     },
@@ -572,7 +623,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 473.3,
+      "posting_age_hours": 473.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -619,7 +670,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4386.8,
+      "posting_age_hours": 4387.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -665,7 +716,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 867.1,
+      "posting_age_hours": 867.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -711,7 +762,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1293.1,
+      "posting_age_hours": 1293.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -759,7 +810,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 528.6,
+      "posting_age_hours": 528.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -808,7 +859,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1120.6,
+      "posting_age_hours": 1120.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -856,7 +907,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 255.7,
+      "posting_age_hours": 255.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -902,7 +953,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 180.6,
+      "posting_age_hours": 180.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -946,7 +997,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 11541.3,
+      "posting_age_hours": 11541.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -993,7 +1044,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2995.6,
+      "posting_age_hours": 2995.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1043,7 +1094,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2353.1,
+      "posting_age_hours": 2353.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1093,7 +1144,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 212.9,
+      "posting_age_hours": 213.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1136,7 +1187,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3705.6,
+      "posting_age_hours": 3705.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1180,7 +1231,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1125.8,
+      "posting_age_hours": 1125.9,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1189,53 +1240,9 @@
           "url": "https://typescriptjobs.net/jobs/software-engineer-ii-user-targeting-at-braze"
         }
       ]
-    },
-    {
-      "id": "a21f3272bd156044",
-      "company": "Rewards Network",
-      "title": "Front End Engineer (Hybrid)",
-      "role": "Frontend",
-      "employer_url": "https://job-boards.greenhouse.io/rewardsnetwork/jobs/5292899007",
-      "application_url": "https://job-boards.greenhouse.io/rewardsnetwork/jobs/5292899007",
-      "requisition_id": "5292899007",
-      "arrangement": "Chicago hybrid Tuesday-Thursday in office; three days weekly.",
-      "workplace": "Chicago hybrid",
-      "salary": "$120,000�$160,000",
-      "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
-      "evidence": [
-        "Production React/TypeScript customer-facing features and API integration match.",
-        "Testing/CI, debugging withQA/product and developer tooling map to practical duties.",
-        "Mid-level and senior bands; mentoring/technical direction explicitly senior only."
-      ],
-      "transferable": [],
-      "gaps": [
-        "4+years requested versus approximately2years9months professional experience.",
-        "AccessibilityWCAG2.1AA, design-system/monorepo and identity implementation depth unconfirmed.",
-        "Production ReactNative/Expo preferred, not required; limited hobby/early design exposure must not become shipping claim."
-      ],
-      "responsibilities": [
-        "Independent feature ownership, release support and production troubleshooting; no stated on-call schedule.",
-        "Target mid-level scope; senior band includes mentoring and direction."
-      ],
-      "first_seen": "2026-11-24",
-      "published_at": "2026-11-11T17:00:06-05:00",
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-28T15:02:29.943701+00:00",
-      "new_to_search": false,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "over_72h",
-      "posting_age_hours": 498.6,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "EchoJobs",
-          "url": "https://echojobs.io/job/rewards-network-front-end-engineer-hybrid-jbsmh"
-        }
-      ]
     }
   ],
-  "qualifying_count": 51,
+  "qualifying_count": 52,
   "sources": [
     {
       "name": "We Work Remotely",
