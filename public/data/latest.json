@@ -1,10 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:42:00.130688+00:00",
-  "discovery_at": "2026-12-02T16:20:37.834904+00:00",
+  "generated_at": "2026-12-03T15:13:07.602179+00:00",
+  "discovery_at": "2026-12-03T14:57:12.547043+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
+    {
+      "id": "2b6a7d088b84d4c6",
+      "company": "Reddit",
+      "title": "Full-Stack Software Engineer, Signals",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "application_url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "requisition_id": "8415139",
+      "arrangement": "Remote - United States; Reddit lists Chicago as an optional office location.",
+      "workplace": "Remote",
+      "salary": "$190,800–$267,100",
+      "salary_scope": "Published U.S. base range; posting may span multiple levels.",
+      "evidence": [
+        "Production React/TypeScript web applications and product features at Ender.",
+        "Java APIs/services and relational database work map to the role’s APIs, services, data modeling and backend fundamentals.",
+        "Built an API tracing/debugging tool after QA/product struggled to create complete bug reports; directly relevant to integration diagnostics and troubleshooting.",
+        "Test-data tooling, testing and CI experience align with reliability, instrumentation and testing needs.",
+        "LLM customer chat and document-processing product integrations (confirmed by Jerry) are additional product engineering experience, not a core requirement here."
+      ],
+      "transferable": [],
+      "gaps": [
+        "The role spans UI, API design, authorization, backend reliability and data aggregation; Jerry’s evidence is strongest in frontend/product features, Java APIs and diagnostics, not ownership of every backend/security area.",
+        "The posting includes roadmap ownership, production support and peer mentorship; actual level and ongoing operational/mentoring load need clarification."
+      ],
+      "responsibilities": [
+        "End-to-end ownership of roadmap/features",
+        "Production support and operational learning",
+        "Peer mentorship",
+        "Remote U.S. role; optional Chicago office"
+      ],
+      "first_seen": "2026-12-03",
+      "published_at": "2026-12-02T18:45:26-06:00",
+      "source_updated_at": "2026-12-03T06:11:16-06:00",
+      "employer_verified_at": "2026-12-03T09:09:46.222314-06:00",
+      "new_to_search": true,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "within_24h",
+      "posting_age_hours": 14.5,
+      "fresh_24h": true,
+      "fresh_72h": true,
+      "sources": [
+        {
+          "name": "Official Reddit Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+        }
+      ]
+    },
     {
       "id": "20da7045d4efbba7",
       "company": "Affirm",
@@ -15,7 +62,7 @@
       "requisition_id": "8221921003",
       "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
       "workplace": "Remote",
-      "salary": "$115,000�$165,000",
+      "salary": "$115,000–$165,000",
       "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
       "evidence": [
         "Production React/TypeScript product features and reusable UI architecture at Ender.",
@@ -25,10 +72,10 @@
       ],
       "transferable": [
         "Production Java API work transfers to backend service development; it does not establish Python or Kotlin experience.",
-        "Experience solving cross-component product problems maps to the role�s end-to-end feature expectations."
+        "Experience solving cross-component product problems maps to the role’s end-to-end feature expectations."
       ],
       "gaps": [
-        "Employer asks for API design/development at scale in languages such as Python or Kotlin; candidate�s confirmed production backend language is Java and scale depth needs assessment.",
+        "Employer asks for API design/development at scale in languages such as Python or Kotlin; candidate’s confirmed production backend language is Java and scale depth needs assessment.",
         "On-call is named as part of team ownership in the employer description; frequency is not stated."
       ],
       "responsibilities": [
@@ -39,11 +86,11 @@
       "published_at": "2026-12-01T20:53:33-05:00",
       "source_updated_at": "2026-12-01T20:53:33-05:00",
       "employer_verified_at": "2026-12-02",
-      "new_to_search": true,
+      "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
-      "freshness_band": "within_24h",
-      "posting_age_hours": 14.8,
-      "fresh_24h": true,
+      "freshness_band": "24_to_72h",
+      "posting_age_hours": 37.3,
+      "fresh_24h": false,
       "fresh_72h": true,
       "sources": [
         {
@@ -52,57 +99,6 @@
         },
         {
           "name": "Affirm Engineering job board",
-          "url": "https://job-boards.greenhouse.io/affirm?page=2"
-        }
-      ]
-    },
-    {
-      "id": "bcd25b5fb5f09c8f",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-      "role": "Full-stack",
-      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
-      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
-      "requisition_id": "8207833003",
-      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
-      "workplace": "Remote",
-      "salary": "$146,000�$206,000",
-      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
-      "evidence": [
-        "Ender production React/TypeScript product work aligns with the posting�s React/Vue web application requirement.",
-        "User-confirmed LLM product integration at Ender supports customer chat and document processing; this is relevant to the AI-native prototyping work.",
-        "Production Java services, REST APIs, database integrations, tests, debugging and CI/CD provide substantial product and backend foundations.",
-        "Ender tenure since February 2024 exceeds the posting�s 1.5-year threshold."
-      ],
-      "transferable": [
-        "Java API work transfers to backend/API problem solving; it does not establish Python or Kotlin experience.",
-        "Cross-functional product work maps to collaboration with product, design and analytics."
-      ],
-      "gaps": [
-        "Employer asks for APIs at scale using Python or Kotlin; candidate�s confirmed backend language is Java and API scale is not quantified.",
-        "Experience with agentic coding workflows and automation is specifically requested; product LLM integration does not by itself confirm this."
-      ],
-      "responsibilities": [
-        "Small, highly empowered team with high autonomy and influence on technical approach and product direction.",
-        "Rapid experimentation and end-to-end ownership; supports metrics, production availability and on-call."
-      ],
-      "first_seen": "2026-12-02",
-      "published_at": "2026-12-01T13:28:15-05:00",
-      "source_updated_at": "2026-12-01T19:49:25-05:00",
-      "employer_verified_at": "2026-12-02",
-      "new_to_search": true,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "within_24h",
-      "posting_age_hours": 22.2,
-      "fresh_24h": true,
-      "fresh_72h": true,
-      "sources": [
-        {
-          "name": "Affirm official Greenhouse posting",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
-        },
-        {
-          "name": "Affirm Greenhouse engineering board",
           "url": "https://job-boards.greenhouse.io/affirm?page=2"
         }
       ]
@@ -120,7 +116,7 @@
       "salary": "Salary needs clarification",
       "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
       "evidence": [
-        "Candidate has 2 years 10 months of professional software engineering experience at Ender, meeting the post�s �2+ years preferred� threshold.",
+        "Candidate has 2 years 10 months of professional software engineering experience at Ender, meeting the post’s ‘2+ years preferred’ threshold.",
         "User-confirmed LLM integrations into customer chat and document-processing products relate to AI-powered applications.",
         "Production React/TypeScript/Java API experience transfers to product engineering, though Python remains a material gap."
       ],
@@ -141,13 +137,115 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "24_to_72h",
-      "posting_age_hours": 24.3,
+      "posting_age_hours": 46.8,
       "fresh_24h": false,
       "fresh_72h": true,
       "sources": [
         {
           "name": "Employer-authored Hacker News Who is Hiring comment",
           "url": "https://news.ycombinator.com/item?id=50716988"
+        }
+      ]
+    },
+    {
+      "id": "bcd25b5fb5f09c8f",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "requisition_id": "8207833003",
+      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
+      "workplace": "Remote",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
+      "evidence": [
+        "Ender production React/TypeScript product work aligns with the posting’s React/Vue web application requirement.",
+        "User-confirmed LLM product integration at Ender supports customer chat and document processing; this is relevant to the AI-native prototyping work.",
+        "Production Java services, REST APIs, database integrations, tests, debugging and CI/CD provide substantial product and backend foundations.",
+        "Ender tenure since February 2024 exceeds the posting’s 1.5-year threshold."
+      ],
+      "transferable": [
+        "Java API work transfers to backend/API problem solving; it does not establish Python or Kotlin experience.",
+        "Cross-functional product work maps to collaboration with product, design and analytics."
+      ],
+      "gaps": [
+        "Employer asks for APIs at scale using Python or Kotlin; candidate’s confirmed backend language is Java and API scale is not quantified.",
+        "Experience with agentic coding workflows and automation is specifically requested; product LLM integration does not by itself confirm this."
+      ],
+      "responsibilities": [
+        "Small, highly empowered team with high autonomy and influence on technical approach and product direction.",
+        "Rapid experimentation and end-to-end ownership; supports metrics, production availability and on-call."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-01T13:28:15-05:00",
+      "source_updated_at": "2026-12-01T19:49:25-05:00",
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "24_to_72h",
+      "posting_age_hours": 44.7,
+      "fresh_24h": false,
+      "fresh_72h": true,
+      "sources": [
+        {
+          "name": "Affirm official Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+        },
+        {
+          "name": "Affirm Greenhouse engineering board",
+          "url": "https://job-boards.greenhouse.io/affirm?page=2"
+        }
+      ]
+    },
+    {
+      "id": "3a07501c842f1965",
+      "company": "General Dynamics Information Technology (GDIT)",
+      "title": "Software Engineer (React, TypeScript) - Remote",
+      "role": "Software engineering",
+      "employer_url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Software-Engineer--React--TypeScript----Remote_RQ232149-1",
+      "application_url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Software-Engineer--React--TypeScript----Remote_RQ232149-1",
+      "requisition_id": "RQ232149",
+      "arrangement": "Remote, any U.S. location; travel less than 10%.",
+      "workplace": "Remote",
+      "salary": "$73,965–$98,900",
+      "salary_scope": "Published range; GDIT says pay may vary by experience, geographic location and contract.",
+      "evidence": [
+        "Role asks for 2+ years of professional software development in its detailed qualifications; Jerry has worked at Ender since February 2024.",
+        "Direct React/TypeScript product experience and Java services/APIs align with the named stack.",
+        "Relational database, REST API, automated testing, debugging and CI experience map to the work.",
+        "Team-oriented healthcare data modernization with analysts, DBAs and engineers matches cross-functional product work."
+      ],
+      "transferable": [],
+      "gaps": [
+        "The page also includes a general “3+ years related experience” summary, while detailed qualifications say 2+ years; clarify the experience screen.",
+        "The range begins below Jerry’s approximate $85k target; confirm the actual Illinois salary band and scope.",
+        "Workday page was not text-readable during verification; recheck active application form before any application."
+      ],
+      "responsibilities": [
+        "Full-stack feature delivery and support",
+        "Agile team collaboration",
+        "Less than 10% travel",
+        "No on-call/mentoring requirement visible in reviewed description"
+      ],
+      "first_seen": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-03T09:09:46.222314-06:00",
+      "new_to_search": true,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Official GDIT Workday posting",
+          "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Software-Engineer--React--TypeScript----Remote_RQ232149-1"
+        },
+        {
+          "name": "GDIT careers search",
+          "url": "https://www.gdit.com/careers/search/?filterLocation=Remote&page=2"
         }
       ]
     },
@@ -161,7 +259,7 @@
       "requisition_id": "R15076",
       "arrangement": "Remote, United States. Toast lists Boston and New York hybrid alternatives; Chicago is not near a listed office. Confirm Illinois hiring eligibility in application.",
       "workplace": "Remote",
-      "salary": "$115,000�$184,000",
+      "salary": "$115,000–$184,000",
       "salary_scope": "Toast Zone B; Chicago is an example city. Confirm ZIP-specific zone and eligibility.",
       "evidence": [
         "Ender production experience exceeds the stated 2+ years threshold (began February 2024).",
@@ -214,7 +312,7 @@
       "requisition_id": null,
       "arrangement": "Remote distributed team; hours must overlap New York by approximately three hours (Chicago is within this window).",
       "workplace": "Remote",
-      "salary": "$100,000�$120,000",
+      "salary": "$100,000–$120,000",
       "salary_scope": "Employer-posted U.S. salary range; equity also mentioned.",
       "evidence": [
         "Professional TypeScript/React product work and Java services/API integration at Ender align with core product engineering work.",
@@ -222,7 +320,7 @@
         "User-confirmed LLM integrations at Ender and use of AI coding tools align with AI-assisted development expectations, without implying specific models or architecture."
       ],
       "transferable": [
-        "BEng Aerospace Engineering may satisfy the �related field� degree wording; employer interpretation is unknown."
+        "BEng Aerospace Engineering may satisfy the ‘related field’ degree wording; employer interpretation is unknown."
       ],
       "gaps": [
         "The posting asks for TypeScript, SQL and Node.js; SQL/Node production depth is not established in the profile.",
@@ -258,61 +356,6 @@
       ]
     },
     {
-      "id": "8a40e35d2cc0296a",
-      "company": "Kindl AI",
-      "title": "Junior Full-Stack Engineer (TypeScript)",
-      "role": "Full-stack",
-      "employer_url": "https://jobs.kindl.app/board/kindl/jobs/junior-full-stack-engineer-typescript",
-      "application_url": "https://jobs.kindl.app/board/kindl/apply/junior-full-stack-engineer-typescript",
-      "requisition_id": null,
-      "arrangement": "Remote; explicitly open to US, EU and UK. Full-time; asynchronous remote team.",
-      "workplace": "Remote",
-      "salary": "$75,000�$100,000",
-      "salary_scope": "Published annual salary range; state adjustments unspecified.",
-      "evidence": [
-        "Production React/TypeScript product features at Ender",
-        "Java services, REST APIs and database integrations",
-        "Built API tracing/debugging and test-data tools; testing and CI/CD",
-        "User-confirmed LLM product integration for customer chat and document processing"
-      ],
-      "transferable": [
-        "Java APIs to basic Node.js/HTTP backend requirements",
-        "LLM product integrations to AI feature prototyping"
-      ],
-      "gaps": [
-        "Node.js depth is unconfirmed; basic familiarity is requested.",
-        "Specific LLM API architecture/tool calling/evaluation are unconfirmed.",
-        "Range can fall below $85k; confirm offer band."
-      ],
-      "responsibilities": [
-        "Early-career founding-team role; progressively own scoped features."
-      ],
-      "first_seen": "2026-11-29",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-29",
-      "new_to_search": false,
-      "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "r/typescript monthly hiring thread",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        },
-        {
-          "name": "Employer application page",
-          "url": "https://jobs.kindl.app/board/kindl/jobs/junior-full-stack-engineer-typescript"
-        },
-        {
-          "name": "r/typescript November hiring thread",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        }
-      ]
-    },
-    {
       "id": "6dcce77b7d2efc69",
       "company": "Toolkit LLC",
       "title": "Full-stack web application developer",
@@ -320,14 +363,14 @@
       "employer_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
       "application_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
       "requisition_id": null,
-      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am�5pm Arizona time.",
+      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am–5pm Arizona time.",
       "workplace": "Remote",
-      "salary": "$90,000�$140,000",
+      "salary": "$90,000–$140,000",
       "salary_scope": "Published US annual range; $90k minimum is the relevant lower end.",
       "evidence": [
         "Production React/TypeScript product features and reusable UI architecture at Ender.",
         "Java services, REST APIs and database integrations provide transferable backend/API experience.",
-        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer�s Ivy AI assistant.",
+        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer’s Ivy AI assistant.",
         "API tracing/debugging, automated testing and CI/CD improvements support maintaining and improving an established SaaS platform."
       ],
       "transferable": [
@@ -369,58 +412,51 @@
       ]
     },
     {
-      "id": "3692528eb97cefea",
-      "company": "Simpli",
-      "title": "Full-Stack Engineer",
-      "role": "Full-stack",
-      "employer_url": "https://www.usesimpli.com/careers/full-stack-engineer",
-      "application_url": "https://www.usesimpli.com/careers/full-stack-engineer",
+      "id": "c91ac6ca9931c1a1",
+      "company": "Taskade",
+      "title": "AI Forward Deployed Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer",
+      "application_url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer",
       "requisition_id": null,
-      "arrangement": "Employer lists New York, NY / Remote. Illinois eligibility and office cadence are not stated; clarify.",
+      "arrangement": "Employer lists San Francisco / Remote; countries/Illinois eligibility are not specified.",
       "workplace": "Remote",
       "salary": "Salary needs clarification",
-      "salary_scope": "Not published; clarify base salary and total compensation.",
+      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
       "evidence": [
-        "Production TypeScript/React product features and Java/REST/database services",
-        "End-to-end product work and integration debugging",
-        "User-confirmed LLM integrations at Ender for customer chat and document processing match AI/LLM bonus",
-        "Testing, CI/CD and cross-functional work with product/QA"
+        "Jerry confirms current Ender product integrations using LLMs for customer chat and document processing.",
+        "Production TypeScript/React and REST API work at Ender align with the engineering and integration requirements.",
+        "Product-oriented discovery work and translating QA/product problems into an API tracing tool are relevant transferable examples."
       ],
-      "transferable": [
-        "Java API/database work to TypeScript serverless APIs and Postgres",
-        "API tracing and bug diagnosis to production support"
-      ],
+      "transferable": [],
       "gaps": [
-        "Postgres specifically is unconfirmed.",
-        "Serverless, Next.js and production Node.js depth are unconfirmed.",
-        "Illinois eligibility and compensation are not stated."
+        "Employer requires comfort leading customer discovery through launch; Jerry has not confirmed this experience or preference.",
+        "Webhooks and OAuth are listed; those specific skills are unconfirmed.",
+        "Remote countries and Illinois eligibility are unspecified; compensation is shared with applicants."
       ],
       "responsibilities": [
-        "Small team; owns features end to end from schema/APIs through UI.",
-        "High autonomy, founder access and architecture influence; more ownership than a typical junior role."
+        "Customer discovery through launch",
+        "Build reusable App Kits and document product gaps",
+        "Early-stage, cross-functional forward-deployed scope"
       ],
-      "first_seen": "2026-11-29",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-29",
-      "new_to_search": false,
+      "first_seen": "2026-12-03",
+      "published_at": "2026-12-01",
+      "source_updated_at": "2026-12-02",
+      "employer_verified_at": "2026-12-03T09:09:46.222314-06:00",
+      "new_to_search": true,
       "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
+      "freshness_band": "date_known_time_unknown",
       "posting_age_hours": null,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
-          "name": "Wellfound",
-          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
+          "name": "Official Taskade role page",
+          "url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer"
         },
         {
-          "name": "Official employer application page",
-          "url": "https://www.usesimpli.com/careers/full-stack-engineer"
-        },
-        {
-          "name": "Wellfound",
-          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
+          "name": "Hacker News December hiring comment",
+          "url": "https://news.ycombinator.com/item?id=50746187"
         }
       ]
     },
@@ -434,12 +470,12 @@
       "requisition_id": null,
       "arrangement": "Remote United States; full-time.",
       "workplace": "Remote",
-      "salary": "$140,000�$155,000",
+      "salary": "$140,000–$155,000",
       "salary_scope": "Official careers page; plus bonus and equity.",
       "evidence": [
         "Production React/TypeScript product work at Ender.",
         "Java services, REST APIs and database integrations transfer to full-stack API/integration work.",
-        "Early design discussions for Ender�s mobile app and an older React Native hobby app provide limited mobile context only.",
+        "Early design discussions for Ender’s mobile app and an older React Native hobby app provide limited mobile context only.",
         "Ender LLM product integration for customer chat and document processing is relevant to customer-facing product development."
       ],
       "transferable": [
@@ -447,8 +483,8 @@
         "React product work maps to the customer-facing app work."
       ],
       "gaps": [
-        "Role�s advertised stack includes Node.js, React Native, AWS, Postgres, Plaid, Alpaca and Clerk; production depth in these is not established.",
-        "Role owns features end to end, including database design, API endpoints, financial integrations and AWS deployments; candidate�s comparable ownership depth is unconfirmed."
+        "Role’s advertised stack includes Node.js, React Native, AWS, Postgres, Plaid, Alpaca and Clerk; production depth in these is not established.",
+        "Role owns features end to end, including database design, API endpoints, financial integrations and AWS deployments; candidate’s comparable ownership depth is unconfirmed."
       ],
       "responsibilities": [
         "High ownership: end-to-end feature responsibility and direct work with CTO.",
@@ -458,7 +494,7 @@
       "published_at": "2026-12-02",
       "source_updated_at": null,
       "employer_verified_at": "2026-12-02",
-      "new_to_search": true,
+      "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "date_known_time_unknown",
       "posting_age_hours": null,
@@ -530,62 +566,6 @@
       ]
     },
     {
-      "id": "6a0fa9c27ab4a9d1",
-      "company": "Pindrop",
-      "title": "Software Engineer II (BotStopper)",
-      "role": "Software engineering",
-      "employer_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
-      "application_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
-      "requisition_id": "8415376",
-      "arrangement": "US remote; company on-sites/events. On-call approximately one week every five to six weeks after onboarding.",
-      "workplace": "Remote",
-      "salary": "$110,000�$140,000",
-      "salary_scope": "Published US base range; offer depends on experience and location.",
-      "evidence": [
-        "2�5 years requested; Ender tenure began February 2024",
-        "Java services, REST APIs and database integrations",
-        "User-confirmed LLM integrations in customer chat and document processing",
-        "API tracing/debugging, testing, CI/CD and production issue diagnosis"
-      ],
-      "transferable": [
-        "Java production services to comparable backend-language requirement",
-        "LLM product integration to conversational-AI integrations"
-      ],
-      "gaps": [
-        "Deep Go/Python or comparable backend proficiency, concurrency and algorithms must be demonstrated.",
-        "Linux, Docker/Kubernetes, cloud-native operations, and production messaging/database platform specifics are unconfirmed.",
-        "No production ML inference, voice or telephony integration established."
-      ],
-      "responsibilities": [
-        "End-to-end production ownership and operational support.",
-        "On-call approximately one week every five to six weeks after about three months."
-      ],
-      "first_seen": "2026-11-29",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-29",
-      "new_to_search": false,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "a16z portfolio jobs (discovery; lists Nov 24)",
-          "url": "https://jobs.a16z.com/jobs/pindrop-security/8415376--software-engineer-ii-botstopper"
-        },
-        {
-          "name": "Pindrop official Greenhouse posting",
-          "url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376"
-        },
-        {
-          "name": "a16z portfolio jobs",
-          "url": "https://jobs.a16z.com/jobs/pindrop-security/8415376--software-engineer-ii-botstopper"
-        }
-      ]
-    },
-    {
       "id": "320a41220d39d16b",
       "company": "Affirm",
       "title": "Software Engineer I, Backend (Continuous Delivery)",
@@ -595,8 +575,8 @@
       "requisition_id": "8181183003",
       "arrangement": "RemoteUS; no Illinois exclusion, all-other-USstates range. Occasional officework possible; allnewhires invited to in-person onboarding. Exact travel frequency unknown.",
       "workplace": "Remote",
-      "salary": "$115,000�$165,000",
-      "salary_scope": "All other US states includingIllinois. CA/WA/NY/NJ/CT130�180k does not apply.",
+      "salary": "$115,000–$165,000",
+      "salary_scope": "All other US states includingIllinois. CA/WA/NY/NJ/CT130–180k does not apply.",
       "evidence": [
         "Ender CI/CD improvements, automated tests and reducing redundantprocessing connect directly to DeveloperProductivity/ContinuousDelivery charter",
         "API tracing/debugging and relational test-data tooling demonstrate practical tools for otherengineers",
@@ -623,7 +603,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 473.4,
+      "posting_age_hours": 496.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -643,7 +623,7 @@
       "requisition_id": "7749755003",
       "arrangement": "Remote US; occasional in-person work may apply; onboarding invitation",
       "workplace": "Remote",
-      "salary": "$146,000�$206,000",
+      "salary": "$146,000–$206,000",
       "salary_scope": "All US states other than CA/WA/NY/NJ/CT, includes Illinois",
       "evidence": [
         "Ender React/TypeScript workflows, Java services, REST/database integrations",
@@ -670,7 +650,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4387.0,
+      "posting_age_hours": 4409.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -690,8 +670,8 @@
       "requisition_id": "8040751003",
       "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$146,000�$206,000",
-      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165�225k range does not apply",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
       "evidence": [
         "Ender Java services and REST/database integration match backend fundamentals and similar-language criterion",
         "API tracing/debugging, tests and code reviews match reliability and scoped delivery duties",
@@ -716,7 +696,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 867.2,
+      "posting_age_hours": 889.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -736,8 +716,8 @@
       "requisition_id": "8016866003",
       "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$146,000�$206,000",
-      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165�225k range does not apply",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
       "evidence": [
         "Approximately2years9months at Ender exceeds1.5year requirement",
         "Production React features directly match shipping declarative web UI",
@@ -762,7 +742,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1293.3,
+      "posting_age_hours": 1315.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -782,7 +762,7 @@
       "requisition_id": "8200470003",
       "arrangement": "FullyremoteUS, workauthorizationrequired. NoIllinoisexclusion. Certaincontracts may requirecitizenship/backgroundinvestigation/clearance; exactrole clearancelevel notspecified. Noofficecadence/travelstated.",
       "workplace": "Remote",
-      "salary": "$100,000�$130,000",
+      "salary": "$100,000–$130,000",
       "salary_scope": "Employer UnitedStates wage range; actualoffer depends jobcategory/location/skilllevel",
       "evidence": [
         "ProductionReact/TypeScript reusableUI architecture connects directly to sharedVAcomponent/form libraries",
@@ -810,7 +790,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 528.8,
+      "posting_age_hours": 551.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -834,7 +814,7 @@
       "requisition_id": "4742669005",
       "arrangement": "Office Location or Remote - USA. Illinois not excluded; exact state eligibility and any remote travel/office expectations not detailed.",
       "workplace": "Remote",
-      "salary": "$109,000�$121,000",
+      "salary": "$109,000–$121,000",
       "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
       "evidence": [
         "2-3 year requirement matches confirmed February 2024 Ender start, approximately 2 years 9 months.",
@@ -859,7 +839,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1120.7,
+      "posting_age_hours": 1143.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -879,7 +859,7 @@
       "requisition_id": "8213812003",
       "arrangement": "Fully remote US. No Illinois exclusion stated; state employment eligibility and operational cadence to confirm.",
       "workplace": "Remote",
-      "salary": "$100,000�$130,000",
+      "salary": "$100,000–$130,000",
       "salary_scope": "Employer United States wage range; exact base/wage basis and location-specific offer to confirm.",
       "evidence": [
         "Ender Java services, REST APIs and database integration directly match required backend integration work.",
@@ -907,7 +887,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 255.8,
+      "posting_age_hours": 278.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -927,7 +907,7 @@
       "requisition_id": "8216752003",
       "arrangement": "Fully remote United States, no Illinois exclusion stated.",
       "workplace": "Remote",
-      "salary": "$90,000�$120,000",
+      "salary": "$90,000–$120,000",
       "salary_scope": "Published US Wage Range; exact base basis and individual offer to confirm.",
       "evidence": [
         "Automated API and integration tests match Ender Java services and testing work.",
@@ -953,7 +933,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 180.7,
+      "posting_age_hours": 203.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -997,7 +977,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 11541.5,
+      "posting_age_hours": 11564.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1017,7 +997,7 @@
       "requisition_id": "8097667",
       "arrangement": "Remote USA, teleworking from registered US locations. No Illinois exclusion stated; confirm registration and any in-person cadence.",
       "workplace": "Remote",
-      "salary": "$125,000�$175,000",
+      "salary": "$125,000–$175,000",
       "salary_scope": "US advertised range; specific location affects offer, no Illinois-specific range supplied",
       "evidence": [
         "Ender production Java/TypeScript, REST APIs and relational integrations",
@@ -1044,7 +1024,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2995.7,
+      "posting_age_hours": 3018.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1068,7 +1048,7 @@
       "requisition_id": "5395576008",
       "arrangement": "United States remote; Illinois not excluded. Company-requested travel covered; regular in-person bonding, frequency unspecified.",
       "workplace": "Remote",
-      "salary": "$110,000�$160,000",
+      "salary": "$110,000–$160,000",
       "salary_scope": "Published US annual base salary; bonus/equity separate.",
       "evidence": [
         "Ender React/TypeScript product work, Java backend services and database integrations support full-stack feature and API delivery.",
@@ -1094,7 +1074,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2353.3,
+      "posting_age_hours": 2375.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1118,7 +1098,7 @@
       "requisition_id": "8412232",
       "arrangement": "Remote USA; telework from registered US locations, no Illinois exclusion stated. Confirm state registration during application.",
       "workplace": "Remote",
-      "salary": "$125,000�$175,000",
+      "salary": "$125,000–$175,000",
       "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
       "evidence": [
         "2-4years and TypeScript/React directly align with Ender tenure/production stack.",
@@ -1144,7 +1124,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 213.1,
+      "posting_age_hours": 235.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1164,10 +1144,10 @@
       "requisition_id": "6101145004",
       "arrangement": "Remote within US/Canada; no Illinois exclusion or required weekly office cadence stated",
       "workplace": "Remote",
-      "salary": "$122,400�$158,400",
+      "salary": "$122,400–$158,400",
       "salary_scope": "US employees any location, includes Illinois",
       "evidence": [
-        "Ender backend/full-stack work meets 1�4 years scope",
+        "Ender backend/full-stack work meets 1–4 years scope",
         "Production React/TypeScript and Java API development",
         "QA/product collaboration and internal tools built around user problems; AI-assisted workflow"
       ],
@@ -1187,7 +1167,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3705.7,
+      "posting_age_hours": 3728.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1207,8 +1187,8 @@
       "requisition_id": "8262968",
       "arrangement": "Chicago hybrid; engineering office days unspecified. Other Braze departments mention 3 days but cannot transfer that cadence to this role.",
       "workplace": "Chicago hybrid",
-      "salary": "$104,400�$176,040",
-      "salary_scope": "US base range; Chicago posting. OTE 116000�195600 is separate.",
+      "salary": "$104,400–$176,040",
+      "salary_scope": "US base range; Chicago posting. OTE 116000–195600 is separate.",
       "evidence": [
         "Ender full-stack web development since February 2024 meets 2+ year requirement",
         "React/TypeScript interfaces, SQL/database integrations and automated tests",
@@ -1231,7 +1211,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1125.9,
+      "posting_age_hours": 1148.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1242,299 +1222,299 @@
       ]
     }
   ],
-  "qualifying_count": 52,
+  "qualifying_count": 55,
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 200,
       "error": null,
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 103,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 104,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 16,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 15,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 38,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 39,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 100,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 338,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 382,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 215,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 217,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 148,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 159,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 9,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 10,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 67,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 68,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 79,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 86,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 363,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 373,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 16,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 27,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 28,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 6,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 14,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 17,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 9,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 68,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 66,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 14,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 15,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 22,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 35,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 18,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 17,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 242,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 240,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 23,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 44,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 45,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 24,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 48,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 47,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 34,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 32,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 37,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 185,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 82,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 77,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2026-12-02T16:20:37.834904+00:00",
-      "count": 11,
+      "checked_at": "2026-12-03T14:57:12.547043+00:00",
+      "count": 9,
       "error": null,
       "baseline": false
     }
@@ -1845,147 +1825,147 @@
     {
       "name": "TypeScript Jobs",
       "url": "https://typescriptjobs.net/",
-      "checked_on": "2026-12-02",
-      "finding": "No additional close-fit employer-verified role found in the targeted remote React/TypeScript search.",
+      "checked_on": "2026-12-03",
+      "finding": "Public listings include React/TypeScript roles, but visible recent hits were outside U.S. eligibility or required 4+ years/specialist skills; no unique verified match added.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "DevITJobs US",
       "url": "https://devitjobs.com/",
-      "checked_on": "2026-12-02",
-      "finding": "Public listings surfaced but visible matches were senior/specialist or required employer-page checks; no qualifying unique employer-verified role added.",
-      "access_problem": null,
+      "checked_on": "2026-12-03",
+      "finding": "Targeted public search did not surface a usable relevant listing; no account or sign-up used. No unique verified match added.",
+      "access_problem": "Search indexing exposed terms pages rather than useful job detail.",
       "verified_matches": 0
     },
     {
       "name": "EchoJobs",
       "url": "https://echojobs.io/",
-      "checked_on": "2026-12-02",
-      "finding": "Aggregator surfaced a possibly recent OneImaging TypeScript/React role, but employer availability/date were not verified in this pass; not added.",
-      "access_problem": "Aggregator date/verification metadata insufficient to establish a live employer posting.",
+      "checked_on": "2026-12-03",
+      "finding": "OneImaging React/TypeScript role labeled “posted 6h” by aggregator still showed employer verification dated Nov 28; its apparent freshness was not trusted and no live employer source confirmed it today.",
+      "access_problem": "Aggregator freshness conflicted with its own older verification date.",
       "verified_matches": 0
     },
     {
       "name": "HiringCafe",
-      "url": "https://hiringcafe.com/",
-      "checked_on": "2026-12-02",
-      "finding": "Public search yielded no additional employer-verified close-fit role; no account or sign-up used.",
-      "access_problem": "Some filtering may require account access; no sign-up attempted.",
-      "verified_matches": 0
+      "url": "https://hiringcafe.com/jobs",
+      "checked_on": "2026-12-03",
+      "finding": "Surfaced GDIT RQ232149; same role independently checked on GDIT Workday and deduplicated against employer source. No additional unique match.",
+      "access_problem": "Some filtering/search features may require an account; none used.",
+      "verified_matches": 1
     },
     {
       "name": "Startup Jobs",
       "url": "https://startup.jobs/",
-      "checked_on": "2026-12-02",
-      "finding": "Visible roles skewed older, senior or below the junior salary preference; no qualifying employer-verified role added.",
+      "checked_on": "2026-12-03",
+      "finding": "Remote/full-stack index reviewed; results included tracked Affirm crossposts and older/senior roles. No additional unique employer-verified match.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Wellfound",
       "url": "https://wellfound.com/jobs",
-      "checked_on": "2026-12-02",
-      "finding": "Visible startup roles generally required 4+ or 5+ years; no stronger close-fit role verified.",
-      "access_problem": "Some workflows prompt for an account; public listing discovery only.",
+      "checked_on": "2026-12-03",
+      "finding": "Kindl AI junior TypeScript full-stack role remains an existing baseline in the tracker; no new unique employer-verified role added. Other visible listings were equity-only, non-U.S. or senior.",
+      "access_problem": "Some application actions require an account; no sign-up or application used.",
       "verified_matches": 0
     },
     {
       "name": "YC Work at a Startup",
       "url": "https://www.workatastartup.com/",
-      "checked_on": "2026-12-02",
-      "finding": "Public search surfaced no better employer-verified close-fit role; visible candidates were specialized or senior.",
+      "checked_on": "2026-12-03",
+      "finding": "Public marketplace shows a broad role inventory; targeted results did not establish a new employer-verified close-fit role beyond existing tracked candidates.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "a16z portfolio jobs",
       "url": "https://jobs.a16z.com/",
-      "checked_on": "2026-12-02",
-      "finding": "No additional recent role with confirmed U.S. remote eligibility and close fit; one senior TypeScript lead was older.",
+      "checked_on": "2026-12-03",
+      "finding": "GitButler Senior TypeScript role appeared older and may require local team availability; no new fit verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "Built In Chicago",
+      "name": "Built In Chicago engineering",
       "url": "https://www.builtinchicago.org/jobs/dev-engineering",
-      "checked_on": "2026-12-02",
-      "finding": "Chicago listings required more experience or carried office expectations; no stronger verified match than existing shortlist.",
-      "access_problem": null,
+      "checked_on": "2026-12-03",
+      "finding": "Listings included React/TypeScript remote candidates but many were senior; Raydar role was marked removed by Nov 13, and no new suitable role was confirmed directly on an employer page.",
+      "access_problem": "Listing/repost timestamps require employer verification.",
       "verified_matches": 0
     },
     {
       "name": "Hyde Park Venture Partners",
       "url": "https://jobs.hydeparkvp.com/jobs",
-      "checked_on": "2026-12-02",
-      "finding": "Public portfolio jobs reviewed; no additional close-fit live role verified.",
+      "checked_on": "2026-12-03",
+      "finding": "Portfolio board reviewed; visible React/TypeScript roles were older, senior, outside U.S. eligibility, or closed. No unique suitable verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "JavaScript Jobs, formerly JSRemotely",
       "url": "https://javascript.jobs/remote",
-      "checked_on": "2026-12-02",
-      "finding": "Mostly international or senior listings; no additional suitable employer-verified role.",
+      "checked_on": "2026-12-03",
+      "finding": "Public JavaScript/React listing pages were reviewed; recent U.S. remote roles were mostly senior, older, or require Node/N-API/backend depth beyond evidence. No unique verified match.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TryRemote, formerly ReactJobsBoard",
-      "url": "https://tryremote.com/",
-      "checked_on": "2026-12-02",
-      "finding": "Visible inventory was stale or senior; no close-fit unique posting added.",
+      "url": "https://tryremote.com/remote-jobs",
+      "checked_on": "2026-12-03",
+      "finding": "Public inventory reviewed; U.S. React/TypeScript listings were predominantly senior or specialist. No unique employer-verified match.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Accel portfolio jobs",
       "url": "https://jobs.accel.com/companies",
-      "checked_on": "2026-12-02",
-      "finding": "Portfolio listing surfaced a role requiring roughly six or more years; outside current fit.",
+      "checked_on": "2026-12-03",
+      "finding": "Portfolio results included GitHub Senior Software Engineer, remote U.S.; senior-level scope and posting date Nov 20 made it an older baseline and not a close scope fit.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "General Catalyst portfolio jobs",
       "url": "https://jobs.generalcatalyst.com/companies",
-      "checked_on": "2026-12-02",
-      "finding": "No new suitable employer-verified role surfaced; listings were principal or specialized.",
+      "checked_on": "2026-12-03",
+      "finding": "Portfolio results included Databento mid/senior TypeScript role but specialized N-API/WASM and Python responsibilities; other matches were older or international. No unique suitable verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Tech Jobs for Good",
       "url": "https://techjobsforgood.com/",
-      "checked_on": "2026-12-02",
-      "finding": "ProPublica role required two NYC office days weekly; excluded under preferred work arrangement.",
-      "access_problem": null,
+      "checked_on": "2026-12-03",
+      "finding": "Public U.S. remote listings reviewed; remaining software roles were several weeks old or staff/specialized, and no new direct-employer fit was verified.",
+      "access_problem": "Some inventory is account-gated; public listings reviewed without sign-up.",
       "verified_matches": 0
     },
     {
       "name": "JustRemote",
       "url": "https://justremote.co/",
-      "checked_on": "2026-12-02",
-      "finding": "No additional close-fit employer-verified role surfaced in accessible inventory.",
+      "checked_on": "2026-12-03",
+      "finding": "React/TypeScript inventory was stale or currently empty on the public skill pages. No unique employer-verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Remote.co developer jobs",
       "url": "https://remote.co/remote-jobs/developer",
-      "checked_on": "2026-12-02",
-      "finding": "Mutual of Omaha listing required 7+ years and leading a new team; too senior for preferred scope.",
+      "checked_on": "2026-12-03",
+      "finding": "Public curated board surfaced U.S.-remote roles; relevant examples were already in tracker (including RunPod) or senior/unclear. No unique employer-verified addition.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "NoDesk",
       "url": "https://nodesk.co/remote-jobs/",
-      "checked_on": "2026-12-02",
-      "finding": "Accessible remote listings skewed Senior II/Staff; no close-fit unique verified role.",
+      "checked_on": "2026-12-03",
+      "finding": "React/TypeScript and full-stack pages reviewed; potentially relevant U.S. roles were several weeks/months old and not employer-verified in this pass. No unique addition.",
       "access_problem": null,
       "verified_matches": 0
     }
   ],
-  "last_source_review_date": "2026-12-02"
+  "last_source_review_date": "2026-12-03"
 }
