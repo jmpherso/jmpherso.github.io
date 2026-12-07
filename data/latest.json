@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:11:16.047927+00:00",
+  "generated_at": "2026-12-07T15:13:58.340121+00:00",
   "discovery_at": "2026-12-07T14:59:04.648908+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
@@ -88,7 +88,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "24_to_72h",
-      "posting_age_hours": 67.8,
+      "posting_age_hours": 67.9,
       "fresh_24h": false,
       "fresh_72h": true,
       "sources": [
@@ -99,6 +99,60 @@
         {
           "name": "Daily direct-employer verification",
           "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+        }
+      ]
+    },
+    {
+      "id": "5cc81d5c42c244dc",
+      "company": "Quo",
+      "title": "Frontend Engineer",
+      "role": "Frontend",
+      "employer_url": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01",
+      "application_url": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01/application",
+      "requisition_id": "30949b7e-ae2c-43d7-b350-2a0034abfc01",
+      "arrangement": "Remote, United States and Canada; full-time. U.S. eligibility confirmed. Remote-first.",
+      "workplace": "Remote",
+      "salary": "$153,000–$180,000",
+      "salary_scope": "Employer-posted base range for U.S. locations outside CA, NY, WA and CO; includes Chicago. Equity also offered.",
+      "evidence": [
+        "Production React and TypeScript work at Ender maps directly to the core frontend stack.",
+        "Built an API tracing/debug tool after QA and product needed clearer, more complete bug reports; relevant to customer-facing workflows and observability.",
+        "Ender integrates LLMs in customer chat and document processing; relevant product integration experience for Quo’s AI-powered communications product.",
+        "Production Java services, API integration, automated testing and CI/CD provide adjacent full-stack experience."
+      ],
+      "transferable": [
+        "LLM product integration in customer chat and document processing; this does not establish use of AI coding tools."
+      ],
+      "gaps": [
+        "GraphQL and database design depth are not confirmed.",
+        "WebRTC/WebSocket, calling-provider integration, accessibility and frontend performance depth are not confirmed.",
+        "Routine use of AI coding tools is not confirmed; product LLM integration is separate experience."
+      ],
+      "responsibilities": [
+        "Own sizeable frontend work end to end; three senior frontend engineers provide architecture support. No on-call requirement identified in the posting."
+      ],
+      "first_seen": "2026-12-07",
+      "published_at": "2026-12-04",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-07T09:02:00-06:00",
+      "new_to_search": true,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Quo official Ashby posting",
+          "url": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01"
+        },
+        {
+          "name": "Ashby public Posting API",
+          "url": "https://api.ashbyhq.com/posting-api/job-board/quo"
+        },
+        {
+          "name": "a16z portfolio jobs",
+          "url": "https://jobs.a16z.com/jobs/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01--frontend-engineer"
         }
       ]
     },
@@ -185,7 +239,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 399.2,
+      "posting_age_hours": 399.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -240,7 +294,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 110.4,
+      "posting_age_hours": 110.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -288,7 +342,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 591.9,
+      "posting_age_hours": 592.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -665,7 +719,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3114.2,
+      "posting_age_hours": 3114.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -816,7 +870,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 331.5,
+      "posting_age_hours": 331.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1036,7 +1090,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 118.1,
+      "posting_age_hours": 118.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1087,7 +1141,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 140.7,
+      "posting_age_hours": 140.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1149,59 +1203,9 @@
           "url": "https://www.edtech.com/jobs/software-engineer-jobs"
         }
       ]
-    },
-    {
-      "id": "5e033a9e32f010f3",
-      "company": "Grafana Labs",
-      "title": "Senior Full-Stack Engineer - Grafana Analytics| USA | Remote",
-      "role": "Full-stack",
-      "employer_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6228094004",
-      "application_url": "https://himalayas.app/companies/grafana-labs/jobs/senior-full-stack-engineer-grafana-analytics-nasa-remote-usa?utm_source=api",
-      "requisition_id": "6228094004",
-      "arrangement": "United States remote; Illinois not excluded. In-person onboarding; frequency/location to clarify.",
-      "workplace": "Remote",
-      "salary": "$154,445–$185,334",
-      "salary_scope": "Published US annual base salary; bonus/equity separate.",
-      "evidence": [
-        "Ender full-stack product work and API/database integrations relate to production user-facing analytics features.",
-        "Confirmed LLM integration for customer chat and document processing relates to practical GenAI product work.",
-        "API tracing/debug tooling and QA/product collaboration connect to observability and solving real user problems."
-      ],
-      "transferable": [
-        "React/Java/API foundations and user-focused diagnostics transfer to analytics product engineering; no specific stack expertise invented."
-      ],
-      "gaps": [
-        "Context engineering details, cloud-native production exposure and LLM implementation depth need confirmation; plain AWS skill is not proof of production ownership.",
-        "Senior role requires independent UI/system decisions and delivery with minimal supervision; scope exceeds central junior/mid preference.",
-        "Large-data analytics and agent framework experience unconfirmed; agent frameworks are nice-to-have rather than mandatory."
-      ],
-      "responsibilities": [
-        "High autonomy and full solution ownership in a startup-like team without normal cross-functional support.",
-        "No fixed years threshold, mandatory mentoring or on-call cadence stated; in-person onboarding."
-      ],
-      "first_seen": "2026-11-27",
-      "published_at": "2026-10-19T13:29:45-05:00",
-      "source_updated_at": 1795778874,
-      "employer_verified_at": "2026-11-27T09:06:43.46362-06:00",
-      "new_to_search": false,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "over_72h",
-      "posting_age_hours": 1172.7,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Himalayas",
-          "url": "https://himalayas.app/companies/grafana-labs/jobs/senior-full-stack-engineer-grafana-analytics-nasa-remote-usa?utm_source=api"
-        },
-        {
-          "name": "Grafana Labs employer Greenhouse",
-          "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6228094004"
-        }
-      ]
     }
   ],
-  "qualifying_count": 51,
+  "qualifying_count": 52,
   "sources": [
     {
       "name": "We Work Remotely",
