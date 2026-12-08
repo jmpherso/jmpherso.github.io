@@ -1811,6 +1811,150 @@
   ],
   "board_reviews": [
     {
+      "name": "TypeScript Jobs",
+      "url": "https://typescriptjobs.net/",
+      "checked_on": "2026-12-08",
+      "finding": "Inventory skewed senior, outside U.S. or repeated; no stronger unique employer-verified fit.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "DevITJobs US",
+      "url": "https://devitjobs.com/",
+      "checked_on": "2026-12-08",
+      "finding": "React/TypeScript results reviewed; no unique close fit confirmed on employer pages.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "EchoJobs",
+      "url": "https://echojobs.io/typescript-jobs",
+      "checked_on": "2026-12-08",
+      "finding": "Fingerprint JS Agent was shown as 16h old but required production SDK internals, security/adversarial work and 3-5 years; not a strong evidence-backed fit. Other results skewed senior.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/jobs/software-engineer-remote",
+      "checked_on": "2026-12-08",
+      "finding": "Public remote search reviewed; no additional suitable employer-verified fit.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Startup Jobs",
+      "url": "https://startup.jobs/",
+      "checked_on": "2026-12-08",
+      "finding": "Inventory skewed senior/repeated; no additional fit verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs",
+      "checked_on": "2026-12-08",
+      "finding": "VGM and other surfaced roles required 5-7+ years or specialized stack/agentic coding; no fit verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "YC Work at a Startup",
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/remote",
+      "checked_on": "2026-12-08",
+      "finding": "Current public software roles reviewed; no stronger close-fit role verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "a16z portfolio jobs",
+      "url": "https://jobs.a16z.com/",
+      "checked_on": "2026-12-08",
+      "finding": "Quo Frontend Engineer official Ashby board rechecked and still listed; original posting time unknown, Ashby publishedAt is last-published.",
+      "access_problem": null,
+      "verified_matches": 1
+    },
+    {
+      "name": "Built In Chicago engineering",
+      "url": "https://www.builtinchicago.org/jobs/dev-engineering",
+      "checked_on": "2026-12-08",
+      "finding": "Codal in-office senior role and other local results were not a fit for current scope/skills; no new suitable match.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Hyde Park Venture Partners",
+      "url": "https://jobs.hydeparkvp.com/jobs",
+      "checked_on": "2026-12-08",
+      "finding": "Portfolio roles reviewed; no additional role met scope and eligibility.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Remote.co",
+      "url": "https://remote.co/remote-jobs/developer/",
+      "checked_on": "2026-12-08",
+      "finding": "Developer feed checked; surfaced roles were senior, required special platforms/travel or otherwise did not add a suitable employer-verified match.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "NoDesk",
+      "url": "https://nodesk.co/remote-jobs/",
+      "checked_on": "2026-12-08",
+      "finding": "Current US-remote listings skewed older or senior; no unique close-fit role verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "JustRemote",
+      "url": "https://justremote.co/remote-developer-jobs",
+      "checked_on": "2026-12-08",
+      "finding": "Public React/developer listings reviewed; no suitable unique employer-verified role.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "JavaScript Jobs",
+      "url": "https://javascript.jobs/remote",
+      "checked_on": "2026-12-08",
+      "finding": "Remote inventory reviewed; mostly older/senior roles, no suitable unique role. Public inventory is limited.",
+      "access_problem": "No comprehensive U.S.-remote inventory exposed in public search results.",
+      "verified_matches": 0
+    },
+    {
+      "name": "TryRemote",
+      "url": "https://tryremote.com/remote-jobs",
+      "checked_on": "2026-12-08",
+      "finding": "US-eligible current cards skewed senior/staff/lead; no unique suitable employer-verified role.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Tech Jobs for Good",
+      "url": "https://techjobsforgood.com/job-function/Software%20Engineering/",
+      "checked_on": "2026-12-08",
+      "finding": "Current roles reviewed; Seva required 3-5 years plus additional tools, others skewed senior; no unique suitable match.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/remote-information-technology-jobs",
+      "checked_on": "2026-12-08",
+      "finding": "Remote IT inventory reviewed; relevant engineering roles required materially deeper senior/.NET experience.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Drive Capital portfolio jobs",
+      "url": "https://jobs.drivecapital.com/",
+      "checked_on": "2026-12-08",
+      "finding": "Portfolio role reviewed; Gecko Robotics was old, NYC/office-first and required 5+ years/technical leadership; no suitable match.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
       "name": "Acquill official careers page",
       "url": "https://acquill.com/careers/junior-software-developer",
       "checked_on": "2026-12-08",
