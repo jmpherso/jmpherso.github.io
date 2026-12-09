@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 21372)
-Total output lines: 1974
-
 {
   "schema_version": 1,
   "generated_at": "2026-12-09T15:14:29.474002+00:00",
@@ -354,7 +351,947 @@ Total output lines: 1974
       "responsibilities": [
         "Tech lead/manager support splitting projects into phased tasks",
         "Explicit on-call and operational availability",
-        "Financial capital/cash reconciliation correctness and data pipeline…11372 tokens truncated…51+00:00",
+        "Financial capital/cash reconciliation correctness and data pipeline ownership"
+      ],
+      "first_seen": "2026-11-04",
+      "published_at": "2026-06-02T16:43:03-05:00",
+      "source_updated_at": "2026-11-03T09:14:43-06:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 4553.5,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7749755003"
+        }
+      ]
+    },
+    {
+      "id": "d9b948865d6f9a26",
+      "company": "Affirm",
+      "title": "Software Engineer II - CIAM",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003",
+      "requisition_id": "8040751003",
+      "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
+      "workplace": "Remote",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
+      "evidence": [
+        "Ender Java services and REST/database integration match backend fundamentals and similar-language criterion",
+        "API tracing/debugging, tests and code reviews match reliability and scoped delivery duties",
+        "Employer explicitly accepts similar-language experience and has no fixed experience minimum; prior CIAM knowledge not required"
+      ],
+      "transferable": [
+        "Java backend work transfers to Python/Kotlin or similar-language environment; no production proficiency invented"
+      ],
+      "gaps": [
+        "Primary accepts Python, Kotlin or a similar language with no fixed minimum years; Java is supported transferable experience. Production Python/Kotlin is unconfirmed.",
+        "Interest in authentication and secure development should be established; no extensive CIAM or identity-platform experience required."
+      ],
+      "responsibilities": [
+        "Scoped features with mentorship and team-supported deployment",
+        "Security-sensitive authentication work; operational rigor expected",
+        "No explicit formal on-call, management or mentoring-juniors obligation in this exact posting; confirm operational rotation"
+      ],
+      "first_seen": "2026-11-12",
+      "published_at": "2026-10-27T08:29:57-05:00",
+      "source_updated_at": "2026-10-30T16:15:12-05:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1033.7,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003"
+        }
+      ]
+    },
+    {
+      "id": "6937f63765523c07",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Ads Platform)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003",
+      "requisition_id": "8016866003",
+      "arrangement": "Remote US, most roles within country. Illinois falls in employer all-other-US-states pay band; no state exclusion stated. Occasional office attendance possible, all new hires invited to in-person onboarding. Exact travel frequency unspecified.",
+      "workplace": "Remote",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "All other US states includingIllinois; CA/WA/NY/NJ/CT165–225k range does not apply",
+      "evidence": [
+        "Approximately2years9months at Ender exceeds1.5year requirement",
+        "Production React features directly match shipping declarative web UI",
+        "Java REST/API integration, tracing, tests and code reviews connect to multi-component features and debugging"
+      ],
+      "transferable": [
+        "Java backend work transfers to Python/Kotlin or similar-language environment; no production proficiency invented"
+      ],
+      "gaps": [
+        "Production Python/Kotlin and APIs at Affirm scale not established; Java backend skills transfer",
+        "Ads/merchant platform knowledge not established but not explicitly a prerequisite"
+      ],
+      "responsibilities": [
+        "Tech lead/manager support for project decomposition and phased delivery",
+        "Explicit on-call/availability support and metrics",
+        "Participation in hiring/interview process; no people management requirement"
+      ],
+      "first_seen": "2026-11-12",
+      "published_at": "2026-10-09T14:25:16-05:00",
+      "source_updated_at": "2026-10-30T16:15:12-05:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1459.8,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
+        }
+      ]
+    },
+    {
+      "id": "f214fa7811e67bf4",
+      "company": "Oddball",
+      "title": "Front End Engineer",
+      "role": "Frontend",
+      "employer_url": "https://job-boards.greenhouse.io/oddball/jobs/8200470003",
+      "application_url": "https://jobicy.com/jobs/161780-front-end-engineer",
+      "requisition_id": "8200470003",
+      "arrangement": "FullyremoteUS, workauthorizationrequired. NoIllinoisexclusion. Certaincontracts may requirecitizenship/backgroundinvestigation/clearance; exactrole clearancelevel notspecified. Noofficecadence/travelstated.",
+      "workplace": "Remote",
+      "salary": "$100,000–$130,000",
+      "salary_scope": "Employer UnitedStates wage range; actualoffer depends jobcategory/location/skilllevel",
+      "evidence": [
+        "ProductionReact/TypeScript reusableUI architecture connects directly to sharedVAcomponent/form libraries",
+        "Unit/endtoendtests and code/designreview connect to componentquality and documentation",
+        "QA/product bugtracing and featurework support componentbugfixes and requests fromotherteams",
+        "AIassisteddevelopment fromoriginalresume supports advertisedCopilot/ClaudeCodeworkingstyle; userBachelorofEngineeringmeetsdegreelevel"
+      ],
+      "transferable": [
+        "ReusableReactUI experience transfers to formal design-system work, but doesnotprove USWDS/Stencil/Storybook use"
+      ],
+      "gaps": [
+        "WCAG/ARIA/Section508 accessibilityunderstanding is required and notestablished",
+        "Figma, Storybook, webcomponents/Stencil andUSWDSdepthunconfirmed",
+        "Noexistingsecurityclearanceestablished; citizenship alone doesnotguarantee clearance/backgroundoutcome"
+      ],
+      "responsibilities": [
+        "CollaborativeAgile designer/engineerteam, componentmaintenance/testing/documentation",
+        "Federalcontracteligibility/backgroundrequirements needclarification",
+        "Noexplicitoncall, leadership, mentoringortravelobligation"
+      ],
+      "first_seen": "2026-11-13",
+      "published_at": "2026-11-10T09:55:17-06:00",
+      "source_updated_at": "2026-11-10T09:55:17-06:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 695.3,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/161780-front-end-engineer"
+        },
+        {
+          "name": "Employer Greenhouse",
+          "url": "https://job-boards.greenhouse.io/oddball/jobs/8200470003"
+        }
+      ]
+    },
+    {
+      "id": "478f6517cca41d77",
+      "company": "GHX",
+      "title": "Software Engineer II - Java, Spring, AWS, CI/CD",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005",
+      "application_url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005",
+      "requisition_id": "4742669005",
+      "arrangement": "Office Location or Remote - USA. Illinois not excluded; exact state eligibility and any remote travel/office expectations not detailed.",
+      "workplace": "Remote",
+      "salary": "$109,000–$121,000",
+      "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
+      "evidence": [
+        "2-3 year requirement matches confirmed February 2024 Ender start, approximately 2 years 9 months.",
+        "Production Java APIs, relational data modeling, diagnostic tooling, automated tests and CI/CD support moderate-scope backend delivery.",
+        "QA/product collaboration and API tracing provide concrete examples of improving document/bug investigation workflows."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Spring, Maven, JUnit 5, Mockito and professional AWS depth need confirmation.",
+        "Rules engines, event-driven pub/sub, EventBus and MongoDB work are not established. LLM document processing is not evidence of rules-engine experience.",
+        "Illinois employment eligibility and any in-person expectations need confirmation."
+      ],
+      "responsibilities": [
+        "Well-defined moderate features under senior-engineer guidance; limited-scope independent tasks.",
+        "Document-event rules, notification routing, feature flags, monolith decoupling and Java migrations.",
+        "No formal management, mentoring others, on-call or travel stated."
+      ],
+      "first_seen": "2026-11-19",
+      "published_at": "2026-10-16T18:59:06-05:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1287.3,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Public web search - direct employer",
+          "url": "https://job-boards.greenhouse.io/globalhealthcareexchangeinc/jobs/4742669005"
+        }
+      ]
+    },
+    {
+      "id": "c53211207d7b4a2b",
+      "company": "Oddball",
+      "title": "Integration Engineer",
+      "role": "Developer tools",
+      "employer_url": "https://job-boards.greenhouse.io/oddball/jobs/8213812003",
+      "application_url": "https://job-boards.greenhouse.io/oddball/jobs/8213812003",
+      "requisition_id": "8213812003",
+      "arrangement": "Fully remote US. No Illinois exclusion stated; state employment eligibility and operational cadence to confirm.",
+      "workplace": "Remote",
+      "salary": "$100,000–$130,000",
+      "salary_scope": "Employer United States wage range; exact base/wage basis and location-specific offer to confirm.",
+      "evidence": [
+        "Ender Java services, REST APIs and database integration directly match required backend integration work.",
+        "API tracing/debugging and QA/product collaboration fit interoperability diagnosis, testing and cutover.",
+        "Automated testing, code reviews, Agile and AI-assisted development match listed working practices.",
+        "US citizenship and Bachelor of Engineering confirmed."
+      ],
+      "transferable": [
+        "Integration and relational-data experience transfers to Medicare legacy systems; no healthcare or mainframe expertise assumed."
+      ],
+      "gaps": [
+        "Contract award is required before this position proceeds.",
+        "Exact federal background investigation/clearance requirements and Illinois eligibility need confirmation; citizenship does not establish clearance.",
+        "AWS is a plus; production cloud depth remains unconfirmed. Healthcare/claims experience not established.",
+        "Compensation basis, on-call and cutover support hours unspecified."
+      ],
+      "responsibilities": [
+        "Individual contributor works with architects, QA and data engineers; no fixed years minimum, mentoring or management stated.",
+        "Legacy claims integration and cutover troubleshooting; contract-award contingency."
+      ],
+      "first_seen": "2026-11-22",
+      "published_at": "2026-11-21T18:53:59-06:00",
+      "source_updated_at": "2026-11-21T18:53:59-06:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 422.3,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Oddball direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/oddball/jobs/8213812003"
+        }
+      ]
+    },
+    {
+      "id": "cadce3a6aa75dcae",
+      "company": "Oddball",
+      "title": "QA/Test Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/oddball/jobs/8216752003",
+      "application_url": "https://job-boards.greenhouse.io/oddball/jobs/8216752003",
+      "requisition_id": "8216752003",
+      "arrangement": "Fully remote United States, no Illinois exclusion stated.",
+      "workplace": "Remote",
+      "salary": "$90,000–$120,000",
+      "salary_scope": "Published US Wage Range; exact base basis and individual offer to confirm.",
+      "evidence": [
+        "Automated API and integration tests match Ender Java services and testing work.",
+        "Relational test-data generator and database integrations relate to validating data accuracy and claims scenarios.",
+        "CI/CD work, bug-report diagnostics and collaboration with QA/product map to regression and defect workflows."
+      ],
+      "transferable": [
+        "General Java/API/database engineering transfers to dedicated QA/test engineering; Medicare claims knowledge not established."
+      ],
+      "gaps": [
+        "Strong SQL validation depth and formal test-plan/UAT ownership need confirmation.",
+        "Healthcare/claims experience is a plus, not established.",
+        "Federal background investigation or clearance may apply; US citizenship confirmed, clearance eligibility not assumed."
+      ],
+      "responsibilities": [
+        "Contingent upon contract award.",
+        "API/integration/data automation, regression testing, defect tracking and UAT; no explicit management, mentoring or on-call cadence."
+      ],
+      "first_seen": "2026-11-25",
+      "published_at": "2026-11-24T21:59:41-06:00",
+      "source_updated_at": "2026-11-24T21:59:41-06:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 347.2,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Oddball direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/oddball/jobs/8216752003"
+        }
+      ]
+    },
+    {
+      "id": "9cfff531d6f3f174",
+      "company": "Smartsheet",
+      "title": "Software Engineer II - Full Stack (Remote Eligible)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667",
+      "application_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667",
+      "requisition_id": "8097667",
+      "arrangement": "Remote USA, teleworking from registered US locations. No Illinois exclusion stated; confirm registration and any in-person cadence.",
+      "workplace": "Remote",
+      "salary": "$125,000–$175,000",
+      "salary_scope": "US advertised range; specific location affects offer, no Illinois-specific range supplied",
+      "evidence": [
+        "Ender production Java/TypeScript, REST APIs and relational integrations",
+        "Testing, debugging and CI/CD improvements",
+        "AI-assisted engineering in original resume"
+      ],
+      "transferable": [
+        "Java service work relevant to Kotlin/Java backend team; Kotlin itself not established"
+      ],
+      "gaps": [
+        "Explicit 2+ years cloud experience not established",
+        "Highly scalable/highly available distributed application depth unconfirmed",
+        "Requires 6+ months professional AI use; original resume establishes use but duration not confirmed"
+      ],
+      "responsibilities": [
+        "Mentor junior engineers and coach AI-tool use",
+        "More ownership and architectural discussion than purely junior role",
+        "On-call not specified"
+      ],
+      "first_seen": "2026-10-30",
+      "published_at": "2026-07-30T15:58:29-05:00",
+      "source_updated_at": "2026-10-29T08:48:46-05:00",
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 3162.3,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Public web discovery",
+          "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8097667?gh_src=remote-work.app"
+        },
+        {
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible"
+        }
+      ]
+    },
+    {
+      "id": "7caaa658405e667f",
+      "company": "BetterHelp",
+      "title": "Full Stack Software Engineer",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5395576008",
+      "application_url": "https://jobicy.com/jobs/164392-full-stack-software-engineer-4",
+      "requisition_id": "5395576008",
+      "arrangement": "United States remote; Illinois not excluded. Company-requested travel covered; regular in-person bonding, frequency unspecified.",
+      "workplace": "Remote",
+      "salary": "$110,000–$160,000",
+      "salary_scope": "Published US annual base salary; bonus/equity separate.",
+      "evidence": [
+        "Ender React/TypeScript product work, Java backend services and database integrations support full-stack feature and API delivery.",
+        "API tracing/debug tool and relational test-data generator demonstrate practical debugging and database-backed engineering.",
+        "Code reviews, QA/product collaboration, testing and CI/CD match the stated engineering practices."
+      ],
+      "transferable": [
+        "Java services and relational data experience transfer to PHP/Laravel backend; React is directly relevant."
+      ],
+      "gaps": [
+        "Requires 3+ years of professional web development and 3+ years SQL; Ender began February2024, about 2 years9 months today. SQL schema/complex-query depth needs confirmation.",
+        "Production PHP/Laravel, Next.js and Redis not established; employer explicitly does not require every stack technology.",
+        "Prepare a concrete frontend/backend/database project example; do not invent SQL tenure or project outcomes."
+      ],
+      "responsibilities": [
+        "Own design through deployment, monitoring and continued improvement; significant product scope.",
+        "Mentoring is a bonus; on-call cadence not stated. Company-requested travel and regular bonding experiences, cadence unknown."
+      ],
+      "first_seen": "2026-11-27",
+      "published_at": "2026-08-26T10:24:47-05:00",
+      "source_updated_at": "2026-11-10T12:05:47-06:00",
+      "employer_verified_at": "2026-11-27T09:06:43.46362-06:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 2519.8,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/164392-full-stack-software-engineer-4"
+        },
+        {
+          "name": "BetterHelp employer Greenhouse",
+          "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5395576008"
+        }
+      ]
+    },
+    {
+      "id": "20da7045d4efbba7",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+      "requisition_id": "8221921003",
+      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
+      "workplace": "Remote",
+      "salary": "$115,000–$165,000",
+      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
+      "evidence": [
+        "Production React/TypeScript product features and reusable UI architecture at Ender.",
+        "Production Java services, REST APIs and database integrations.",
+        "API tracing/debugging, relational test-data tooling, automated tests and CI/CD work.",
+        "User-confirmed LLM product integration for customer chat and document processing."
+      ],
+      "transferable": [
+        "Production Java API work transfers to backend service development; it does not establish Python or Kotlin experience.",
+        "Experience solving cross-component product problems maps to the role’s end-to-end feature expectations."
+      ],
+      "gaps": [
+        "Employer asks for API design/development at scale in languages such as Python or Kotlin; candidate’s confirmed production backend language is Java and scale depth needs assessment.",
+        "On-call is named as part of team ownership in the employer description; frequency is not stated."
+      ],
+      "responsibilities": [
+        "Engineer I duties are described as team-supported tasks and growth activities.",
+        "Posting mentions engineering ownership through on-call; cadence unspecified."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-01T19:53:33-06:00",
+      "source_updated_at": "2026-12-01T19:53:33-06:00",
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 181.3,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm Greenhouse job posting",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003"
+        },
+        {
+          "name": "Affirm Engineering job board",
+          "url": "https://job-boards.greenhouse.io/affirm?page=2"
+        }
+      ]
+    },
+    {
+      "id": "fccd57034e21503e",
+      "company": "Smartsheet",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
+      "application_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
+      "requisition_id": "8412232",
+      "arrangement": "Remote USA; telework from registered US locations, no Illinois exclusion stated. Confirm state registration during application.",
+      "workplace": "Remote",
+      "salary": "$125,000–$175,000",
+      "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
+      "evidence": [
+        "2-4years and TypeScript/React directly align with Ender tenure/production stack.",
+        "User-facing full-stack features, APIs, diagnostics/tracing and QA/product collaboration connect directly.",
+        "Confirmed LLM chat/document integration is relevant but duration and methods are unknown."
+      ],
+      "transferable": [
+        "Production Java backend/API experience transfers to other backend languages; Python/Node professional proficiency is not established."
+      ],
+      "gaps": [
+        "Requires1+yearproductionLLM features; duration and individual implementation specifics unconfirmed.",
+        "Eval scorers/golden datasets, MCP/tools/skills and agent failure design required but not evidenced.",
+        "Databricks/equivalent and production agent observability depth unknown."
+      ],
+      "responsibilities": [
+        "Own significant feature from design to production; ambiguous asks and quality/cost/security decisions.",
+        "On-call first90days; shared production incidents, no explicit management/mentoring."
+      ],
+      "first_seen": "2026-11-24",
+      "published_at": "2026-11-23T13:38:33-06:00",
+      "source_updated_at": "2026-11-23T13:38:33-06:00",
+      "employer_verified_at": "2026-12-01T21:45:18Z",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 379.6,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Smartsheet direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232"
+        }
+      ]
+    },
+    {
+      "id": "307e399feaf7ac7a",
+      "company": "Kernal AI",
+      "title": "AI Software Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://news.ycombinator.com/item?id=50716988",
+      "application_url": "https://calendly.com/akirasato0217/30min",
+      "requisition_id": null,
+      "arrangement": "Remote US; San Francisco Bay Area preferred, not stated as required.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
+      "evidence": [
+        "Candidate has 2 years 10 months of professional software engineering experience at Ender, meeting the post’s ‘2+ years preferred’ threshold.",
+        "User-confirmed LLM integrations into customer chat and document-processing products relate to AI-powered applications.",
+        "Production React/TypeScript/Java API experience transfers to product engineering, though Python remains a material gap."
+      ],
+      "transferable": [
+        "React/TypeScript and Java production experience are applicable software engineering foundations; they do not prove Python proficiency."
+      ],
+      "gaps": [
+        "Employer asks for good Python programming skills; profile lists Python but does not establish production depth.",
+        "No salary or separate job description/career-board listing was found beyond the employer-authored HN post."
+      ],
+      "responsibilities": [
+        "Full-time AI application engineering; actual role scope and team structure are not specified in the post."
+      ],
+      "first_seen": "2026-12-01",
+      "published_at": "2026-12-01T16:24:27Z",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-01T21:45:18Z",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 190.8,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Employer-authored Hacker News Who is Hiring comment",
+          "url": "https://news.ycombinator.com/item?id=50716988"
+        }
+      ]
+    },
+    {
+      "id": "563d217b723da4d1",
+      "company": "Mercury",
+      "title": "Software Engineer - Product",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/mercury/jobs/6101145004",
+      "application_url": "https://job-boards.greenhouse.io/mercury/jobs/6101145004",
+      "requisition_id": "6101145004",
+      "arrangement": "Remote within US/Canada; no Illinois exclusion or required weekly office cadence stated",
+      "workplace": "Remote",
+      "salary": "$122,400–$158,400",
+      "salary_scope": "US employees any location, includes Illinois",
+      "evidence": [
+        "Ender backend/full-stack work meets 1–4 years scope",
+        "Production React/TypeScript and Java API development",
+        "QA/product collaboration and internal tools built around user problems; AI-assisted workflow"
+      ],
+      "transferable": [],
+      "gaps": [
+        "Haskell not established; employer explicitly welcomes willingness to learn",
+        "Redux professional depth not established"
+      ],
+      "responsibilities": [
+        "Autonomous small/medium project ownership; close designer/product collaboration",
+        "On-call/travel not specified"
+      ],
+      "first_seen": "2026-10-31",
+      "published_at": "2026-07-01T02:00:00-05:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 3872.2,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Mercury direct Greenhouse",
+          "url": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs?content=true"
+        }
+      ]
+    },
+    {
+      "id": "714ac5e0f57e3843",
+      "company": "Braze",
+      "title": "Software Engineer II, User Targeting",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/braze/jobs/8262968",
+      "application_url": "https://job-boards.greenhouse.io/braze/jobs/8262968",
+      "requisition_id": "8262968",
+      "arrangement": "Chicago hybrid; engineering office days unspecified. Other Braze departments mention 3 days but cannot transfer that cadence to this role.",
+      "workplace": "Chicago hybrid",
+      "salary": "$104,400–$176,040",
+      "salary_scope": "US base range; Chicago posting. OTE 116000–195600 is separate.",
+      "evidence": [
+        "Ender full-stack web development since February 2024 meets 2+ year requirement",
+        "React/TypeScript interfaces, SQL/database integrations and automated tests",
+        "Product/QA collaboration and debugging"
+      ],
+      "transferable": [],
+      "gaps": [
+        "Ruby/Rails, MongoDB and ClickHouse not established; listed as bonus technologies",
+        "High-throughput/billion-user scale not established"
+      ],
+      "responsibilities": [
+        "Medium-sized project ownership with limited oversight",
+        "On-call rotation",
+        "High-scale query performance/cost responsibility"
+      ],
+      "first_seen": "2026-10-31",
+      "published_at": "2026-10-16T13:47:28-05:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1292.5,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "TypeScript Jobs",
+          "url": "https://typescriptjobs.net/jobs/software-engineer-ii-user-targeting-at-braze"
+        }
+      ]
+    },
+    {
+      "id": "a21f3272bd156044",
+      "company": "Rewards Network",
+      "title": "Front End Engineer (Hybrid)",
+      "role": "Frontend",
+      "employer_url": "https://job-boards.greenhouse.io/rewardsnetwork/jobs/5292899007",
+      "application_url": "https://job-boards.greenhouse.io/rewardsnetwork/jobs/5292899007",
+      "requisition_id": "5292899007",
+      "arrangement": "Chicago hybrid Tuesday-Thursday in office; three days weekly.",
+      "workplace": "Chicago hybrid",
+      "salary": "$120,000–$160,000",
+      "salary_scope": "Annual USD base applicable to Illinois; individual offer depends on experience/location.",
+      "evidence": [
+        "Production React/TypeScript customer-facing features and API integration match.",
+        "Testing/CI, debugging withQA/product and developer tooling map to practical duties.",
+        "Mid-level and senior bands; mentoring/technical direction explicitly senior only."
+      ],
+      "transferable": [],
+      "gaps": [
+        "4+years requested versus approximately2years9months professional experience.",
+        "AccessibilityWCAG2.1AA, design-system/monorepo and identity implementation depth unconfirmed.",
+        "Production ReactNative/Expo preferred, not required; limited hobby/early design exposure must not become shipping claim."
+      ],
+      "responsibilities": [
+        "Independent feature ownership, release support and production troubleshooting; no stated on-call schedule.",
+        "Target mid-level scope; senior band includes mentoring and direction."
+      ],
+      "first_seen": "2026-11-24",
+      "published_at": "2026-11-11T16:00:06-06:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 665.2,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "EchoJobs",
+          "url": "https://echojobs.io/job/rewards-network-front-end-engineer-hybrid-jbsmh"
+        }
+      ]
+    },
+    {
+      "id": "1b6fdaca67cb4e6a",
+      "company": "Bellese",
+      "title": "Engineer II, Full Stack",
+      "role": "Full-stack",
+      "employer_url": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f",
+      "application_url": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f/apply",
+      "requisition_id": "921046e3-384f-4cab-9d30-4b2cc2d2a40f",
+      "arrangement": "Remote, United States; on-call rotation includes overnight alerts.",
+      "workplace": "Remote",
+      "salary": "$108,700–$125,300",
+      "salary_scope": "Employer-posted annual range.",
+      "evidence": [
+        "Production React and TypeScript product work at Ender.",
+        "Java services, REST/database integrations, automated tests and CI/CD provide related full-stack experience."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Production Go experience is not established.",
+        "PostgreSQL schema design/migrations/indexing and AWS depth are not established.",
+        "Public Trust review requires three years of U.S. residency; residency history is unknown.",
+        "Accessibility experience depth is unconfirmed."
+      ],
+      "responsibilities": [
+        "24/7 on-call with overnight alerts."
+      ],
+      "first_seen": "2026-12-06",
+      "published_at": "2026-12-04T22:05:30.926Z",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-06T09:00:00-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 113.1,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Bellese Lever careers",
+          "url": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f"
+        },
+        {
+          "name": "Lever public postings API",
+          "url": "https://api.lever.co/v0/postings/bellese?mode=json"
+        }
+      ]
+    },
+    {
+      "id": "271b6d3f7cafa9d3",
+      "company": "Carrot Fertility",
+      "title": "Software Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004",
+      "application_url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004",
+      "requisition_id": "6270410004",
+      "arrangement": "Remote, United States; production incident response required.",
+      "workplace": "Remote",
+      "salary": "$98,000–$120,000",
+      "salary_scope": "Employer-posted US base range; geo-tier adjustment for designated high-cost areas.",
+      "evidence": [
+        "Production React and TypeScript work at Ender.",
+        "Ender product integrations use LLMs in customer chat and document processing; relevant product integration experience, distinct from daily AI coding-tool use.",
+        "Java backend and database integration experience provides adjacent stack experience."
+      ],
+      "transferable": [
+        "LLM product integration for customer chat and document processing."
+      ],
+      "gaps": [
+        "Daily AI-assisted coding-tool use/workflow sharing is not confirmed.",
+        "High autonomy/DRI scope, outcomes ownership, production incident response/on-call are not established.",
+        "C#/.NET, SQL depth and cloud/distributed systems are not confirmed."
+      ],
+      "responsibilities": [
+        "High autonomy and direct responsibility for outcomes; production incident response."
+      ],
+      "first_seen": "2026-12-06",
+      "published_at": "2026-12-02T11:03:14-06:00",
+      "source_updated_at": "2026-12-02T11:03:14-06:00",
+      "employer_verified_at": "2026-12-06T09:00:00-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 166.2,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Carrot Fertility Greenhouse careers",
+          "url": "https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004"
+        },
+        {
+          "name": "Greenhouse public job API",
+          "url": "https://boards-api.greenhouse.io/v1/boards/carrotfertility/jobs/6270410004?content=true"
+        }
+      ]
+    },
+    {
+      "id": "39932399c6bdfb88",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend",
+      "role": "Backend",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "requisition_id": "8222697003",
+      "arrangement": "Remote U.S.; Affirm is remote-first. New hires are invited to in-person onboarding and occasional office attendance may apply; frequency unspecified.",
+      "workplace": "Remote",
+      "salary": "$115,000–$165,000",
+      "salary_scope": "Employer-published annual U.S. range for all other states, including Illinois; CA/WA/NY/NJ/CT use separate $130,000-$180,000 range.",
+      "evidence": [
+        "Production React/TypeScript features, Java services and REST APIs at Ender map to application and backend engineering work.",
+        "Ender testing, CI/CD, debugging and integration work support testing, codebase navigation and operational-quality needs.",
+        "Entry-level scope includes team support and collaborative work, matching preferred responsibility level."
+      ],
+      "transferable": [
+        "Production Java backend/API experience is transferable, but does not establish production Python or Kotlin."
+      ],
+      "gaps": [
+        "The posting specifically requires experience in either Python or Kotlin; neither is established in the candidate profile.",
+        "Backend systems at scale and distributed systems exposure are not confirmed at the level requested.",
+        "AWS, MySQL and Kubernetes experience are unconfirmed or require depth confirmation."
+      ],
+      "responsibilities": [
+        "Engineer I role with team support; salary band is $115,000-$165,000 for Illinois.",
+        "Supports metrics, availability, keep-the-lights-on work and an on-call rotation."
+      ],
+      "first_seen": "2026-12-05",
+      "published_at": "2026-12-04T13:22:46-06:00",
+      "source_updated_at": "2026-12-04T13:22:46-06:00",
+      "employer_verified_at": "2026-12-05T09:11:53-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 115.9,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm direct Greenhouse",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+        },
+        {
+          "name": "Daily direct-employer verification",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+        }
+      ]
+    },
+    {
+      "id": "bcd25b5fb5f09c8f",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "role": "Full-stack",
+      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "requisition_id": "8207833003",
+      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
+      "workplace": "Remote",
+      "salary": "$146,000–$206,000",
+      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
+      "evidence": [
+        "Ender production React/TypeScript product work aligns with the posting’s React/Vue web application requirement.",
+        "User-confirmed LLM product integration at Ender supports customer chat and document processing; this is relevant to the AI-native prototyping work.",
+        "Production Java services, REST APIs, database integrations, tests, debugging and CI/CD provide substantial product and backend foundations.",
+        "Ender tenure since February 2024 exceeds the posting’s 1.5-year threshold."
+      ],
+      "transferable": [
+        "Java API work transfers to backend/API problem solving; it does not establish Python or Kotlin experience.",
+        "Cross-functional product work maps to collaboration with product, design and analytics."
+      ],
+      "gaps": [
+        "Employer asks for APIs at scale using Python or Kotlin; candidate’s confirmed backend language is Java and API scale is not quantified.",
+        "Experience with agentic coding workflows and automation is specifically requested; product LLM integration does not by itself confirm this."
+      ],
+      "responsibilities": [
+        "Small, highly empowered team with high autonomy and influence on technical approach and product direction.",
+        "Rapid experimentation and end-to-end ownership; supports metrics, production availability and on-call."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-01T12:28:15-06:00",
+      "source_updated_at": "2026-12-01T18:49:25-06:00",
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 188.8,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm official Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+        },
+        {
+          "name": "Affirm Greenhouse engineering board",
+          "url": "https://job-boards.greenhouse.io/affirm?page=2"
+        }
+      ]
+    }
+  ],
+  "qualifying_count": 53,
+  "sources": [
+    {
+      "name": "We Work Remotely",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 25,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Himalayas",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 200,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Jobicy",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 130,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Remotive",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 13,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Working Nomads",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 21,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Remote OK",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 100,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Hacker News Who is hiring",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 430,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Affirm direct Greenhouse",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 225,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Supermove direct Lever",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+      "count": 5,
+      "error": null,
+      "baseline": false
+    },
+    {
+      "name": "Reddit direct Greenhouse",
+      "checked_at": "2026-12-09T14:58:43.489451+00:00",
       "count": 170,
       "error": null,
       "baseline": false
@@ -1034,4 +1971,3 @@ Total output lines: 1974
   ],
   "last_source_review_date": "2026-12-09"
 }
-
