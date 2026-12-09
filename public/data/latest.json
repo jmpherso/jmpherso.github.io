@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 19924)
-Total output lines: 1829
+Warning: truncated output (original token count: 21372)
+Total output lines: 1974
 
 {
   "schema_version": 1,
@@ -354,155 +354,7 @@ Total output lines: 1829
       "responsibilities": [
         "Tech lead/manager support splitting projects into phased tasks",
         "Explicit on-call and operational availability",
-        "Financial capital/cash reconciliation correctness and data pipeline…9924 tokens truncated…in either Python or Kotlin; neither is established in the candidate profile.",
-        "Backend systems at scale and distributed systems exposure are not confirmed at the level requested.",
-        "AWS, MySQL and Kubernetes experience are unconfirmed or require depth confirmation."
-      ],
-      "responsibilities": [
-        "Engineer I role with team support; salary band is $115,000-$165,000 for Illinois.",
-        "Supports metrics, availability, keep-the-lights-on work and an on-call rotation."
-      ],
-      "first_seen": "2026-12-05",
-      "published_at": "2026-12-04T13:22:46-06:00",
-      "source_updated_at": "2026-12-04T13:22:46-06:00",
-      "employer_verified_at": "2026-12-05T09:11:53-06:00",
-      "new_to_search": false,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "over_72h",
-      "posting_age_hours": 115.9,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Affirm direct Greenhouse",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
-        },
-        {
-          "name": "Daily direct-employer verification",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
-        }
-      ]
-    },
-    {
-      "id": "bcd25b5fb5f09c8f",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-      "role": "Full-stack",
-      "employer_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
-      "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
-      "requisition_id": "8207833003",
-      "arrangement": "Remote US; Affirm describes itself as remote-first. New hires are invited to in-person onboarding.",
-      "workplace": "Remote",
-      "salary": "$146,000–$206,000",
-      "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
-      "evidence": [
-        "Ender production React/TypeScript product work aligns with the posting’s React/Vue web application requirement.",
-        "User-confirmed LLM product integration at Ender supports customer chat and document processing; this is relevant to the AI-native prototyping work.",
-        "Production Java services, REST APIs, database integrations, tests, debugging and CI/CD provide substantial product and backend foundations.",
-        "Ender tenure since February 2024 exceeds the posting’s 1.5-year threshold."
-      ],
-      "transferable": [
-        "Java API work transfers to backend/API problem solving; it does not establish Python or Kotlin experience.",
-        "Cross-functional product work maps to collaboration with product, design and analytics."
-      ],
-      "gaps": [
-        "Employer asks for APIs at scale using Python or Kotlin; candidate’s confirmed backend language is Java and API scale is not quantified.",
-        "Experience with agentic coding workflows and automation is specifically requested; product LLM integration does not by itself confirm this."
-      ],
-      "responsibilities": [
-        "Small, highly empowered team with high autonomy and influence on technical approach and product direction.",
-        "Rapid experimentation and end-to-end ownership; supports metrics, production availability and on-call."
-      ],
-      "first_seen": "2026-12-02",
-      "published_at": "2026-12-01T12:28:15-06:00",
-      "source_updated_at": "2026-12-01T18:49:25-06:00",
-      "employer_verified_at": "2026-12-02",
-      "new_to_search": false,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "over_72h",
-      "posting_age_hours": 188.8,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Affirm official Greenhouse posting",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
-        },
-        {
-          "name": "Affirm Greenhouse engineering board",
-          "url": "https://job-boards.greenhouse.io/affirm?page=2"
-        }
-      ]
-    }
-  ],
-  "qualifying_count": 53,
-  "sources": [
-    {
-      "name": "We Work Remotely",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 25,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Himalayas",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 200,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Jobicy",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 130,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Remotive",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 13,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Working Nomads",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 21,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Remote OK",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 100,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 430,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 225,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Supermove direct Lever",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
-      "count": 5,
-      "error": null,
-      "baseline": false
-    },
-    {
-      "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-09T14:58:43.489451+00:00",
+        "Financial capital/cash reconciliation correctness and data pipeline…11372 tokens truncated…51+00:00",
       "count": 170,
       "error": null,
       "baseline": false
@@ -1034,7 +886,152 @@ Total output lines: 1829
       "cadence": "weekly"
     }
   ],
-  "board_reviews": [],
+  "board_reviews": [
+    {
+      "name": "TypeScript Jobs",
+      "url": "https://typescriptjobs.net/",
+      "checked_on": "2026-12-09",
+      "finding": "Targeted React/TypeScript search; no unique close-fit employer-verified role.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "DevITJobs US",
+      "url": "https://devitjobs.com/",
+      "checked_on": "2026-12-09",
+      "finding": "Surface results skewed senior or required mismatched stack; no addition.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "EchoJobs",
+      "url": "https://echojobs.io/typescript-jobs",
+      "checked_on": "2026-12-09",
+      "finding": "Clarity surfaced but Python/Django/GraphQL and AI coding-tool requirements are unconfirmed; no addition.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "HiringCafe",
+      "url": "https://hiringcafe.com/jobs/software-engineer-remote",
+      "checked_on": "2026-12-09",
+      "finding": "Public search reviewed; no additional role verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Startup Jobs",
+      "url": "https://startup.jobs/",
+      "checked_on": "2026-12-09",
+      "finding": "Targeted search did not yield an additional verified fit.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs",
+      "checked_on": "2026-12-09",
+      "finding": "LandOffer looked relevant in aggregator results but employer career page was blocked by a Cloudflare managed challenge; unverified and not added.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "YC Work at a Startup",
+      "url": "https://www.ycombinator.com/jobs/role/software-engineer/remote",
+      "checked_on": "2026-12-09",
+      "finding": "Found Finni Health Full-Stack Software Developer 2; verified against official Finni careers and Ashby API.",
+      "access_problem": null,
+      "verified_matches": 1
+    },
+    {
+      "name": "a16z portfolio jobs",
+      "url": "https://jobs.a16z.com/",
+      "checked_on": "2026-12-09",
+      "finding": "No distinct suitable employer-verified role; Quo existing role rechecked via official Ashby API.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Built In Chicago",
+      "url": "https://builtin.com/chicago/jobs/remote",
+      "checked_on": "2026-12-09",
+      "finding": "JPMorgan Java/React II post carried Public Trust clearance, AI-coding-tool requirement and elevated scope; not strong fit.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Hyde Park Venture Partners",
+      "url": "https://www.hpvp.com/portfolio",
+      "checked_on": "2026-12-09",
+      "finding": "No new suitable role found; LogicGate listing was older and already tracked.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Remote.co",
+      "url": "https://remote.co/remote-jobs/developer/",
+      "checked_on": "2026-12-09",
+      "finding": "Reviewed eight listings. Optimizely Web Developer is remote nationally outside named office radii but requires Optimizely and Azure experience not evidenced; another Website Developer hid employer/job details behind account gating; Frontend Software Developer detail page was unavailable; Senior Frontend role not substantiated beyond gated teaser. No role added.",
+      "access_problem": "Some employer details hidden behind account wall; one detail page returned no job content.",
+      "verified_matches": 0
+    },
+    {
+      "name": "NoDesk",
+      "url": "https://nodesk.co/remote-jobs/",
+      "checked_on": "2026-12-09",
+      "finding": "Visible inventory skewed senior; no distinct close-fit employer-verified role.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "JustRemote",
+      "url": "https://justremote.co/remote-jobs",
+      "checked_on": "2026-12-09",
+      "finding": "React inventory reported no positions currently available.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "JavaScript Jobs",
+      "url": "https://javascript.jobs/",
+      "checked_on": "2026-12-09",
+      "finding": "Public inventory did not expose a distinct suitable U.S.-remote verified role.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "TryRemote",
+      "url": "https://tryremote.com/",
+      "checked_on": "2026-12-09",
+      "finding": "Reviewed current U.S.-remote roles; visible listings skewed senior or unrelated.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Tech Jobs for Good",
+      "url": "https://techjobsforgood.com/",
+      "checked_on": "2026-12-09",
+      "finding": "Reviewed public listings; no unique employer-verified close fit.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org/en/jobs",
+      "checked_on": "2026-12-09",
+      "finding": "Remote technology results were mainly operations/management or specialist roles; no close fit.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Drive Capital portfolio jobs",
+      "url": "https://drivecapital.com/portfolio/",
+      "checked_on": "2026-12-09",
+      "finding": "Portfolio search found no new close-fit role; visible engineering listings were older, onsite or senior.",
+      "access_problem": null,
+      "verified_matches": 0
+    }
+  ],
   "last_source_review_date": "2026-12-09"
 }
 
