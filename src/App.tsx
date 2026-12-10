@@ -37,9 +37,10 @@ function ResumeView() {
       <ul class="resume-bullets">
         <li>Build product features across React and TypeScript interfaces, Java services, REST APIs, and database integrations.</li>
         <li>Built an API request-tracing tool with correlation IDs and persisted diagnostics after QA and product needed clearer, more complete bug reports. It made relevant context easier to see and capture when an issue occurs.</li>
-        <li>Designed a relational test-data generator that models dependencies and state transitions to produce consistent seed data for development and automated tests.</li>
+        <li>Designed a relational seed data generator that models dependencies and state transitions, letting developers and automated tests use repeatable synthetic data in place of production replicas.</li>
+        <li>Worked on the Fullstory integration and built-in event capture and tracking so the team could measure conversion and see where users dropped off in product funnels.</li>
+        <li>Designed guardrails for LLM chatbots so customers could use them in day-to-day workflows. Also worked on LLM integrations for document processing.</li>
         <li>Contribute to automated testing and CI/CD improvements, debug integrations, and refactor older code.</li>
-        <li>Worked on LLM integrations for customer chat experiences and document processing.</li>
       </ul>
       <p class="resume-earlier"><strong>Earlier employment</strong> <span>Dog walker, self-employed · 2015 - 2023</span></p>
     </section>
@@ -177,4 +178,3 @@ export default function App() {
     <Show when={view() !== 'Resume'}><footer class="desk-footer"><span>A working document. Subject to a good offer.</span><button class="text-button" onClick={() => refetch()} disabled={feed.loading}>{feed.loading ? 'Retrieving update…' : 'Retrieve latest edition'}</button></footer></Show>
   </div>;
 }
-
