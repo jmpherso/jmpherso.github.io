@@ -31,24 +31,22 @@ function ResumeView() {
       <div><p class="resume-kicker">Software Engineer</p><h1 id="resume-name">Jerry MacPherson</h1><p class="resume-location">Chicago, IL · Open to US remote</p></div>
       <div class="resume-contact"><a href="mailto:jmpherso@gmail.com">jmpherso@gmail.com</a><a href="https://www.linkedin.com/in/jerry-macpherson/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/jmpherso" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://gitlab.com/jmpherso" target="_blank" rel="noopener noreferrer">GitLab</a></div>
     </header>
-    <section class="resume-section resume-summary"><h2>Summary</h2><p>Software engineer building web product features across React, TypeScript, and Java. At Ender, the work has included full-stack development, API and database integrations, testing, and tools that make debugging and development more reliable.</p></section>
     <section class="resume-section"><h2>Experience</h2>
       <div class="resume-role-heading"><div><h3>Ender</h3><p>Software Engineer · Remote</p></div><time>Feb 2024 - Present</time></div>
       <ul class="resume-bullets">
-        <li>Build product features across React and TypeScript interfaces, Java services, REST APIs, and database integrations.</li>
-        <li>Built an API request-tracing tool with correlation IDs and persisted diagnostics after QA and product needed clearer, more complete bug reports. It made relevant context easier to see and capture when an issue occurs.</li>
-        <li>Designed a relational seed data generator that models dependencies and state transitions, letting developers and automated tests use repeatable synthetic data in place of production replicas.</li>
-        <li>Worked on the Fullstory integration and built-in event capture and tracking so the team could measure conversion and see where users dropped off in product funnels.</li>
-        <li>Designed guardrails for LLM chatbots so customers could use them in day-to-day workflows. Also worked on LLM integrations for document processing.</li>
-        <li>Contribute to automated testing and CI/CD improvements, debug integrations, and refactor older code.</li>
+        <li>Built a multi-step rental application in React and TypeScript, connected it to Java APIs that save each step, and added a review queue so leasing staff could see who was waiting and open the next application.</li>
+        <li>Consolidated relational test data generation into one engine and exposed a shared, typed scenario catalog to the developer UI and Playwright. The synthetic fixtures let developers and QA reproduce workflows without copying production data.</li>
+        <li>Built the backend for an LLM assistant that answers applicants' questions in the rental workflow. Limited it to the applicant's own application and blocked it from editing forms or inviting other people.</li>
+        <li>Built an API tracing tool that used correlation IDs and stored request diagnostics so QA and product could capture the context they needed for bug reports.</li>
+        <li>Fixed Playwright failures across application and billing workflows by correcting test fixtures and replacing timing assumptions with checks on browser state.</li>
+        <li>Prototyped workflow event tracking with Fullstory in QA and designed in-house event capture to measure funnel conversion and drop-off.</li>
       </ul>
       <p class="resume-earlier"><strong>Earlier employment</strong> <span>Dog walker, self-employed · 2015 - 2023</span></p>
     </section>
     <section class="resume-section"><h2>Technical Skills</h2><div class="resume-skills">
-      <p><strong>Languages</strong><span>Java, TypeScript, JavaScript, Python, Ruby, C++</span></p>
-      <p><strong>Frontend</strong><span>React, Angular, Vue, Svelte, HTML, CSS</span></p>
-      <p><strong>Backend & data</strong><span>REST APIs, Node.js, SQL, PostgreSQL, MySQL</span></p>
-      <p><strong>Testing & tools</strong><span>Jest, Vitest, Git, Nx, Docker, Kubernetes, AWS, CI/CD</span></p>
+      <p><strong>Frontend</strong><span>React, TypeScript, JavaScript, HTML, CSS</span></p>
+      <p><strong>Backend and data</strong><span>Java, REST APIs, SQL, MySQL</span></p>
+      <p><strong>Testing and tooling</strong><span>Playwright, Git, CI/CD, Nx</span></p>
     </div></section>
     <section class="resume-section resume-education"><h2>Education</h2>
       <div class="resume-education-row"><strong>Carleton University</strong><span>Bachelor of Engineering, Aerospace Engineering · 2011</span></div>
