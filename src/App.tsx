@@ -24,6 +24,38 @@ function loadSaved(): string[] {
   catch { return []; }
 }
 
+function ResumeView() {
+  return <article class="resume-view" aria-labelledby="resume-name">
+    <div class="resume-toolbar"><span>General resume · Updated December 2026</span><a class="resume-download" href={`${import.meta.env.BASE_URL}resume.pdf`} download="Jerry-MacPherson-Software-Engineer-Resume.pdf">Download PDF <span aria-hidden="true">↓</span></a></div>
+    <header class="resume-header">
+      <div><p class="resume-kicker">Software Engineer</p><h1 id="resume-name">Jerry MacPherson</h1><p class="resume-location">Chicago, IL · Open to US remote</p></div>
+      <div class="resume-contact"><a href="mailto:jmpherso@gmail.com">jmpherso@gmail.com</a><a href="https://www.linkedin.com/in/jerry-macpherson/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/jmpherso" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://gitlab.com/jmpherso" target="_blank" rel="noopener noreferrer">GitLab</a></div>
+    </header>
+    <section class="resume-section resume-summary"><h2>Summary</h2><p>Software engineer building web product features across React, TypeScript, and Java. At Ender, the work has included full-stack development, API and database integrations, testing, and tools that make debugging and development more reliable.</p></section>
+    <section class="resume-section"><h2>Experience</h2>
+      <div class="resume-role-heading"><div><h3>Ender</h3><p>Software Engineer · Remote</p></div><time>Feb 2024 - Present</time></div>
+      <ul class="resume-bullets">
+        <li>Build product features across React and TypeScript interfaces, Java services, REST APIs, and database integrations.</li>
+        <li>Built an API request-tracing tool with correlation IDs and persisted diagnostics after QA and product needed clearer, more complete bug reports. It made relevant context easier to see and capture when an issue occurs.</li>
+        <li>Designed a relational test-data generator that models dependencies and state transitions to produce consistent seed data for development and automated tests.</li>
+        <li>Contribute to automated testing and CI/CD improvements, debug integrations, and refactor older code.</li>
+        <li>Worked on LLM integrations for customer chat experiences and document processing.</li>
+      </ul>
+      <p class="resume-earlier"><strong>Earlier employment</strong> <span>Dog walker, self-employed · 2015 - 2023</span></p>
+    </section>
+    <section class="resume-section"><h2>Technical Skills</h2><div class="resume-skills">
+      <p><strong>Languages</strong><span>Java, TypeScript, JavaScript, Python, Ruby, C++</span></p>
+      <p><strong>Frontend</strong><span>React, Angular, Vue, Svelte, HTML, CSS</span></p>
+      <p><strong>Backend & data</strong><span>REST APIs, Node.js, SQL, PostgreSQL, MySQL</span></p>
+      <p><strong>Testing & tools</strong><span>Jest, Vitest, Git, Nx, Docker, Kubernetes, AWS, CI/CD</span></p>
+    </div></section>
+    <section class="resume-section resume-education"><h2>Education</h2>
+      <div class="resume-education-row"><strong>Carleton University</strong><span>Bachelor of Engineering, Aerospace Engineering · 2011</span></div>
+      <div class="resume-education-row"><strong>Hack Reactor</strong><span>Advanced Software Engineering Certificate · 2023</span></div>
+    </section>
+  </article>;
+}
+
 export default function App() {
   const [loadError, setLoadError] = createSignal('');
   const [feed, { refetch }] = createResource(async (): Promise<Feed | undefined> => {
@@ -39,7 +71,7 @@ export default function App() {
       return undefined;
     }
   });
-  const [view, setView] = createSignal('Discover');
+  const [view, setView] = createSignal('Resume');
   const [search, setSearch] = createSignal('');
   const [role, setRole] = createSignal('All roles');
   const [workplace, setWorkplace] = createSignal('All locations');
@@ -68,28 +100,30 @@ export default function App() {
   const clear = () => { setSearch(''); setRole('All roles'); setWorkplace('All locations'); setFreshness('All dates'); };
   return <div class="shell" id="top">
     <header class="desktop-header">
-      <a class="brand" href="#top" onClick={() => setView('Discover')} aria-label="jt. Jobsearch toolbox">
+      <a class="brand" href="#top" onClick={() => setView('Resume')} aria-label="jt. Jobsearch toolbox">
         <span class="brandmark">jt<span>.</span></span><span class="brand-name">Jobsearch<br/><strong>toolbox</strong></span>
       </a>
-      <nav aria-label="Workspace"><For each={['Discover', 'Saved jobs', 'Sources']}>{item =>
+      <nav aria-label="Workspace"><For each={['Resume', 'Discover', 'Saved jobs', 'Sources']}>{item =>
         <button classList={{ active: view() === item }} onClick={() => setView(item)} aria-current={view() === item ? 'page' : undefined}>
-          {item === 'Discover' ? 'Shortlist' : item === 'Saved jobs' ? 'Saved roles' : 'Source notes'}
+          {item === 'Resume' ? 'Resume' : item === 'Discover' ? 'Shortlist' : item === 'Saved jobs' ? 'Saved roles' : 'Source notes'}
           <Show when={item === 'Saved jobs'}><span class="count">({(feed()?.jobs || []).filter(j => saved().includes(j.id)).length})</span></Show>
         </button>
       }</For></nav>
     </header>
     <main id="main" class="sheet">
       <div class="sheet-content">
-        <div class="document-meta"><span>Jobsearch toolbox / Working copy</span><a href="https://github.com/jmpherso/jmpherso.github.io">Project files</a></div>
-        <header class="document-heading">
-          <h1>JERRY MACPHERSON</h1>
-          <p class="contact-line">SOFTWARE ENGINEER &middot; CHICAGO, IL &middot; US REMOTE</p>
-          <p class="document-subtitle">References available. Opportunities wanted.</p>
-        </header>
-        <section class="objective" aria-label="Search objective"><h2>Objective</h2><p>Interesting engineering work, a collaborative team, and room to grow. Strong-fit roles with the freshest verified posting times lead.</p></section>
-        <Show when={loadError()}><div class="alert" role="alert">We couldn’t load the daily update. {loadError()} <button onClick={() => refetch()}>Try again</button></div></Show>
-        <Show when={feed.loading && !feed()}><div class="empty" role="status">Retrieving the latest working copy…</div></Show>
-        <Show when={feed()}>{data => <>
+        <Show when={view() === 'Resume'}><ResumeView/></Show>
+        <Show when={view() !== 'Resume'}><>
+          <div class="document-meta"><span>Jobsearch toolbox / Working copy</span><a href="https://github.com/jmpherso/jmpherso.github.io">Project files</a></div>
+          <header class="document-heading">
+            <h1>JERRY MACPHERSON</h1>
+            <p class="contact-line">SOFTWARE ENGINEER &middot; CHICAGO, IL &middot; US REMOTE</p>
+            <p class="document-subtitle">References available. Opportunities wanted.</p>
+          </header>
+          <section class="objective" aria-label="Search objective"><h2>Objective</h2><p>Interesting engineering work, a collaborative team, and room to grow. Strong-fit roles with the freshest verified posting times lead.</p></section>
+          <Show when={loadError()}><div class="alert" role="alert">We couldn’t load the daily update. {loadError()} <button onClick={() => refetch()}>Try again</button></div></Show>
+          <Show when={feed.loading && !feed()}><div class="empty" role="status">Retrieving the latest working copy…</div></Show>
+          <Show when={feed()}>{data => <>
           <Show when={stale()}><div class="alert">The last discovery run is over 36 hours old. Entries retain their original verification dates.</div></Show>
           <Show when={data().jobs.length < data().target_count}><div class="alert">{data().jobs.length} qualifying roles are available toward the ~{data().target_count} target. More will appear as relevant listings are verified.</div></Show>
           <Show when={storageMessage()}><div class="alert" role="status">{storageMessage()}</div></Show>
@@ -136,9 +170,11 @@ export default function App() {
             <div class="section-heading"><h2>Further reading</h2><span class="section-aside">Public discovery directory</span></div><p class="section-description">Directory links do not imply an enabled integration. Account and paid features are not included.</p><div class="boards"><For each={data().boards}>{b => <a href={safeUrl(b.url)} target="_blank" rel="noopener noreferrer">{b.name}<small>{b.access.replaceAll('_', ' ')}</small></a>}</For></div>
           </Show>
           <footer class="page-footer"><span>Prepared {day(data().generated_at)} · Daily discovery, 9 AM Chicago</span><a href={`${import.meta.env.BASE_URL}data/latest.json`}>Supporting document: JSON</a></footer>
-        </>}</Show>
+          </>}</Show>
+        </></Show>
       </div>
     </main>
-    <footer class="desk-footer"><span>A working document. Subject to a good offer.</span><button class="text-button" onClick={() => refetch()} disabled={feed.loading}>{feed.loading ? 'Retrieving update…' : 'Retrieve latest edition'}</button></footer>
+    <Show when={view() !== 'Resume'}><footer class="desk-footer"><span>A working document. Subject to a good offer.</span><button class="text-button" onClick={() => refetch()} disabled={feed.loading}>{feed.loading ? 'Retrieving update…' : 'Retrieve latest edition'}</button></footer></Show>
   </div>;
 }
+
