@@ -1,62 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:10:14.488111+00:00",
+  "generated_at": "2026-12-11T18:01:37.195602+00:00",
   "discovery_at": "2026-12-11T14:58:57.754912+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
-    {
-      "id": "04bb38a114565a5a",
-      "company": "BuildBuddy",
-      "title": "Software Engineer",
-      "role": "Software engineering",
-      "employer_url": "https://www.buildbuddy.io/jobs/software-engineer/",
-      "application_url": "https://www.buildbuddy.io/jobs/software-engineer/",
-      "requisition_id": "software-engineer",
-      "arrangement": "Remote US (official employer page: Bay Area & Remote; YC listing specifies Remote US); company-wide in-person offsites about twice per year.",
-      "workplace": "Remote",
-      "salary": "Salary needs clarification",
-      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
-      "evidence": [
-        "Production React and TypeScript work at Ender.",
-        "Production Java services and APIs at Ender.",
-        "Built an API tracing/debugging tool that helps QA and product capture relevant bug-report context.",
-        "Built test-data tooling; experience with testing and CI friction is relevant to build/test developer tooling."
-      ],
-      "transferable": [],
-      "gaps": [
-        "BuildBuddy’s YC listing asks for 3+ years; Jerry has been at Ender since February 2024 (about 2 years 10 months as of this search), slightly short of that stated threshold. The official employer page itself does not specify a years requirement.",
-        "Golang, Bazel, and Protobuf are named in the stack but are not confirmed in Jerry’s professional experience.",
-        "Compensation is not published."
-      ],
-      "responsibilities": [
-        "Broad generalist ownership: driving large technical projects, planning platform/infrastructure growth, and working comfortably through ambiguity. Evaluate responsibility against compensation and support."
-      ],
-      "first_seen": "2026-12-11",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-12-11T09:00:00-06:00",
-      "new_to_search": true,
-      "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "BuildBuddy official careers",
-          "url": "https://www.buildbuddy.io/careers/"
-        },
-        {
-          "name": "BuildBuddy official role posting",
-          "url": "https://www.buildbuddy.io/jobs/software-engineer/"
-        },
-        {
-          "name": "Y Combinator Work at a Startup",
-          "url": "https://www.ycombinator.com/companies/buildbuddy/jobs/5EaUwf3PU-software-engineer"
-        }
-      ]
-    },
     {
       "id": "d1886b446021534d",
       "company": "Acquill",
@@ -208,7 +156,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 495.2,
+      "posting_age_hours": 498.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -263,7 +211,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 206.4,
+      "posting_age_hours": 209.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -311,7 +259,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 687.9,
+      "posting_age_hours": 690.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -358,7 +306,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4601.5,
+      "posting_age_hours": 4604.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -404,7 +352,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1081.7,
+      "posting_age_hours": 1084.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -450,7 +398,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1507.7,
+      "posting_age_hours": 1510.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -498,7 +446,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 743.2,
+      "posting_age_hours": 746.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -547,7 +495,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1335.2,
+      "posting_age_hours": 1338.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -595,7 +543,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 470.3,
+      "posting_age_hours": 473.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -641,7 +589,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 395.2,
+      "posting_age_hours": 398.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -688,7 +636,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3210.2,
+      "posting_age_hours": 3213.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -738,7 +686,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2567.8,
+      "posting_age_hours": 2570.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -789,7 +737,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 229.3,
+      "posting_age_hours": 232.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -839,7 +787,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 427.5,
+      "posting_age_hours": 430.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -883,7 +831,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 238.8,
+      "posting_age_hours": 241.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -926,7 +874,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3920.2,
+      "posting_age_hours": 3923.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -970,7 +918,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1340.4,
+      "posting_age_hours": 1343.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1014,7 +962,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 713.2,
+      "posting_age_hours": 716.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1057,7 +1005,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 161.1,
+      "posting_age_hours": 163.9,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1106,7 +1054,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 214.1,
+      "posting_age_hours": 217.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1156,7 +1104,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 163.8,
+      "posting_age_hours": 166.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1207,7 +1155,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 236.7,
+      "posting_age_hours": 239.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1220,9 +1168,58 @@
           "url": "https://job-boards.greenhouse.io/affirm?page=2"
         }
       ]
+    },
+    {
+      "id": "b9776052727107ba",
+      "company": "Edmentum",
+      "title": "Software Engineer I",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004",
+      "application_url": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004",
+      "requisition_id": "6255572004",
+      "arrangement": "Employer remote-first, posting location Bloomington MN. Form asks Twin Cities proximity and residence in50USstates. Illinois eligibility and any office requirement unresolved.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
+      "evidence": [
+        "Explicit Engineer I with senior guidance, mentorship, code reviews and learning fits preferred lower-responsibility scope.",
+        "Ender Java object-oriented services, React/TypeScript features, REST/database integrations and Git/Agile meet language-flexible portions.",
+        "Automated tests, CI/CD improvements, diagnostics and AI-assisted engineering directly relate to listed duties.",
+        "Original resume lists Angular9 as plain skill; no professional Angular implementation claim."
+      ],
+      "transferable": [
+        "Production Java transfers to C#/.NET; production C#/.NET not established.",
+        "React frontend work transfers to Angular; actual Angular depth unconfirmed."
+      ],
+      "gaps": [
+        "Posting explicitly says candidates must have.NET and Angular, but later accepts another object-oriented language and frontend framework; clarify which is binding.",
+        "Remote-first company does not establish Illinois eligibility for Bloomington-tagged role; required form asks local proximity.",
+        "0-2years target versus approximately2years9months industry tenure; willingness to accept a junior role is user-confirmed, employer flexibility unknown.",
+        "Salary bottom80k below approximate85kjunior preference; confirm offer. AWS depth unknown, listed as plus."
+      ],
+      "responsibilities": [
+        "Works within established architecture with senior guidance, escalates production issues; no formal mentoring others or management.",
+        "Deployments and production troubleshooting; on-call not explicitly stated."
+      ],
+      "first_seen": "2026-11-23",
+      "published_at": "2026-11-11T14:31:18-06:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-28T09:02:29.943701-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 717.5,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Edtech.com software engineering rotation",
+          "url": "https://www.edtech.com/jobs/software-engineer-jobs"
+        }
+      ]
     }
   ],
-  "qualifying_count": 51,
+  "qualifying_count": 50,
   "sources": [
     {
       "name": "We Work Remotely",
