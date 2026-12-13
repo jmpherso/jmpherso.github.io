@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 22502)
-Total output lines: 2053
-
 {
   "schema_version": 1,
   "generated_at": "2026-12-13T15:13:40.189757+00:00",
@@ -456,7 +453,811 @@ Total output lines: 2053
       "salary": "$146,000–$206,000",
       "salary_scope": "Published U.S. base range for states other than CA, WA, NY, NJ and CT; Illinois falls in this range.",
       "evidence": [
-        "Ender production React/TypeScript product work aligns with the posting’s React/Vue…10502 tokens truncated…      "No production ML inference, voice or telephony integration established."
+        "Ender production React/TypeScript product work aligns with the posting’s React/Vue web application requirement.",
+        "User-confirmed LLM product integration at Ender supports customer chat and document processing; this is relevant to the AI-native prototyping work.",
+        "Production Java services, REST APIs, database integrations, tests, debugging and CI/CD provide substantial product and backend foundations.",
+        "Ender tenure since February 2024 exceeds the posting’s 1.5-year threshold."
+      ],
+      "transferable": [
+        "Java API work transfers to backend/API problem solving; it does not establish Python or Kotlin experience.",
+        "Cross-functional product work maps to collaboration with product, design and analytics."
+      ],
+      "gaps": [
+        "Employer asks for APIs at scale using Python or Kotlin; candidate’s confirmed backend language is Java and API scale is not quantified.",
+        "Experience with agentic coding workflows and automation is specifically requested; product LLM integration does not by itself confirm this."
+      ],
+      "responsibilities": [
+        "Small, highly empowered team with high autonomy and influence on technical approach and product direction.",
+        "Rapid experimentation and end-to-end ownership; supports metrics, production availability and on-call."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-01T12:28:15-06:00",
+      "source_updated_at": "2026-12-01T18:49:25-06:00",
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 284.8,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Affirm official Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003"
+        },
+        {
+          "name": "Affirm Greenhouse engineering board",
+          "url": "https://job-boards.greenhouse.io/affirm?page=2"
+        }
+      ]
+    },
+    {
+      "id": "1ec5179204bb0381",
+      "company": "GitLab",
+      "title": "Backend Engineer, GitLab Orbit",
+      "role": "Backend",
+      "employer_url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002",
+      "application_url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
+      "requisition_id": "8771512002",
+      "arrangement": "Remote US or Canada. Exact Illinois employment eligibility subject to employer hiring guidelines; operational on-call required.",
+      "workplace": "Remote",
+      "salary": "$115,200–$162,000",
+      "salary_scope": "Employer posted annual US base salary; benefits/equity/bonus separate where applicable.",
+      "evidence": [
+        "Production Java services, REST APIs, relational modeling, diagnostic tools, tests and CI/CD transfer to backend component work.",
+        "Internal API tracing and developer tooling are relevant to understanding software-development data and useful query interfaces.",
+        "Some Ender LLM product integration in customer chat and document processing provides limited product context, not Rust/distributed AI infrastructure expertise."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Rust not established; posting allows demonstrated ability to ramp quickly rather than requiring prior Rust employment.",
+        "ClickHouse, NATS JetStream, CDC/OLAP and distributed graph systems are unconfirmed; interest alone is not experience.",
+        "On-call load, operational expectations and Illinois hiring eligibility require clarification."
+      ],
+      "responsibilities": [
+        "Intermediate component ownership with senior/staff guidance and pairing.",
+        "Rust-first knowledge graph and query tools for AI agents; production reliability and multi-tenancy.",
+        "Explicit participation in on-call and operational support."
+      ],
+      "first_seen": "2026-11-19",
+      "published_at": "2026-10-23T17:47:07-05:00",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-01T21:45:18Z",
+      "new_to_search": false,
+      "fit_tier": "Fit needs review",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 1216.4,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "We Work Remotely",
+          "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph"
+        }
+      ]
+    },
+    {
+      "id": "3a07501c842f1965",
+      "company": "General Dynamics Information Technology (GDIT)",
+      "title": "Software Engineer (React, TypeScript) - Remote",
+      "role": "Software engineering",
+      "employer_url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Software-Engineer--React--TypeScript----Remote_RQ232149-1",
+      "application_url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Software-Engineer--React--TypeScript----Remote_RQ232149-1",
+      "requisition_id": "RQ232149",
+      "arrangement": "Remote, any U.S. location; travel less than 10%.",
+      "workplace": "Remote",
+      "salary": "$73,965–$98,900",
+      "salary_scope": "Published range; GDIT says pay may vary by experience, geographic location and contract.",
+      "evidence": [
+        "Role asks for 2+ years of professional software development in its detailed qualifications; Jerry has worked at Ender since February 2024.",
+        "Direct React/TypeScript product experience and Java services/APIs align with the named stack.",
+        "Relational database, REST API, automated testing, debugging and CI experience map to the work.",
+        "Team-oriented healthcare data modernization with analysts, DBAs and engineers matches cross-functional product work."
+      ],
+      "transferable": [],
+      "gaps": [
+        "The page also includes a general “3+ years related experience” summary, while detailed qualifications say 2+ years; clarify the experience screen.",
+        "The range begins below Jerry’s approximate $85k target; confirm the actual Illinois salary band and scope.",
+        "Workday page was not text-readable during verification; recheck active application form before any application."
+      ],
+      "responsibilities": [
+        "Full-stack feature delivery and support",
+        "Agile team collaboration",
+        "Less than 10% travel",
+        "No on-call/mentoring requirement visible in reviewed description"
+      ],
+      "first_seen": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-03T09:09:46.222314-06:00",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Official GDIT Workday posting",
+          "url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Software-Engineer--React--TypeScript----Remote_RQ232149-1"
+        },
+        {
+          "name": "GDIT careers search",
+          "url": "https://www.gdit.com/careers/search/?filterLocation=Remote&page=2"
+        }
+      ]
+    },
+    {
+      "id": "7589d81a06b53266",
+      "company": "Toast",
+      "title": "Software Engineer II, Consumer",
+      "role": "Software engineering",
+      "employer_url": "https://careers.toasttab.com/jobs/software-engineer-ii-consumer-remote-united-states?gh_jid=8164283",
+      "application_url": "https://careers.toasttab.com/jobs/software-engineer-ii-consumer-remote-united-states?gh_jid=8164283",
+      "requisition_id": "R15076",
+      "arrangement": "Remote, United States. Toast lists Boston and New York hybrid alternatives; Chicago is not near a listed office. Confirm Illinois hiring eligibility in application.",
+      "workplace": "Remote",
+      "salary": "$115,000–$184,000",
+      "salary_scope": "Toast Zone B; Chicago is an example city. Confirm ZIP-specific zone and eligibility.",
+      "evidence": [
+        "Ender production experience exceeds the stated 2+ years threshold (began February 2024).",
+        "Production React/TypeScript UI work and Java services/APIs match the accepted stack; REST API experience directly matches requirements.",
+        "End-to-end feature work, tests, CI/CD and production debugging map to build/test/ship/monitor duties."
+      ],
+      "transferable": [
+        "Role spans iOS/Android as well as web/backend. Jerry has an older React Native hobby project and early design discussions at Ender, but no professional mobile implementation; the posting welcomes learning unfamiliar stack areas."
+      ],
+      "gaps": [
+        "No production React Native/native mobile implementation is established.",
+        "Confirm the actual work allocation between web, backend and mobile."
+      ],
+      "responsibilities": [
+        "Software Engineer II scope with well-scoped tasks, end-to-end ownership and production monitoring.",
+        "No explicit mentoring, management or on-call requirement in the posting."
+      ],
+      "first_seen": "2026-12-01",
+      "published_at": "2026-11-23",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-01T21:45:18Z",
+      "new_to_search": false,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Toast official careers posting",
+          "url": "https://careers.toasttab.com/jobs/software-engineer-ii-consumer-remote-united-states?gh_jid=8164283"
+        },
+        {
+          "name": "Toast official locations policy",
+          "url": "https://careers.toasttab.com/locations-toast"
+        },
+        {
+          "name": "Toast official U.S. pay zones",
+          "url": "https://careers.toasttab.com/us-pay-zones"
+        }
+      ]
+    },
+    {
+      "id": "5cc81d5c42c244dc",
+      "company": "Quo",
+      "title": "Frontend Engineer",
+      "role": "Frontend",
+      "employer_url": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01",
+      "application_url": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01/application",
+      "requisition_id": "30949b7e-ae2c-43d7-b350-2a0034abfc01",
+      "arrangement": "Remote, United States and Canada; full-time. U.S. eligibility confirmed. Remote-first.",
+      "workplace": "Remote",
+      "salary": "$153,000–$180,000",
+      "salary_scope": "Employer-posted base range for U.S. locations outside CA, NY, WA and CO; includes Chicago. Equity also offered.",
+      "evidence": [
+        "Production React and TypeScript work at Ender maps directly to the core frontend stack.",
+        "Built an API tracing/debug tool after QA and product needed clearer, more complete bug reports; relevant to customer-facing workflows and observability.",
+        "Ender integrates LLMs in customer chat and document processing; relevant product integration experience for Quo’s AI-powered communications product.",
+        "Production Java services, API integration, automated testing and CI/CD provide adjacent full-stack experience."
+      ],
+      "transferable": [
+        "LLM product integration in customer chat and document processing; this does not establish use of AI coding tools."
+      ],
+      "gaps": [
+        "GraphQL and database design depth are not confirmed.",
+        "WebRTC/WebSocket, calling-provider integration, accessibility and frontend performance depth are not confirmed.",
+        "Routine use of AI coding tools is not confirmed; product LLM integration is separate experience."
+      ],
+      "responsibilities": [
+        "Own sizeable frontend work end to end; three senior frontend engineers provide architecture support. No on-call requirement identified in the posting."
+      ],
+      "first_seen": "2026-12-07",
+      "published_at": "2026-12-04",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-09T08:58:43-06:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Quo official Ashby posting",
+          "url": "https://jobs.ashbyhq.com/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01"
+        },
+        {
+          "name": "Ashby public Posting API",
+          "url": "https://api.ashbyhq.com/posting-api/job-board/quo"
+        },
+        {
+          "name": "a16z portfolio jobs",
+          "url": "https://jobs.a16z.com/jobs/quo/30949b7e-ae2c-43d7-b350-2a0034abfc01--frontend-engineer"
+        }
+      ]
+    },
+    {
+      "id": "d1886b446021534d",
+      "company": "Acquill",
+      "title": "Junior Software Developer (New Grad)",
+      "role": "Developer tools",
+      "employer_url": "https://acquill.com/careers/junior-software-developer",
+      "application_url": "https://acquill.com/careers/junior-software-developer",
+      "requisition_id": "junior-software-developer",
+      "arrangement": "Full-time; remote in US, Canada, UK, Australia or New Zealand; U.S. remote eligibility explicitly listed.",
+      "workplace": "Remote",
+      "salary": "$70,000–$95,000",
+      "salary_scope": "Employer-posted U.S. range; location/pay details may vary; range overlaps candidate junior target but does not guarantee $85k.",
+      "evidence": [
+        "Production React and TypeScript experience at Ender.",
+        "Built an API tracing/debug tool to help QA and product capture complete, useful bug reports at the point a bug occurs.",
+        "Ender integrates LLMs into customer chat experiences and document processing; relevant product integration experience for Acquill’s accounting agent.",
+        "User-reported 2 years 10 months of professional software engineering experience places the candidate near the role’s early-career target."
+      ],
+      "transferable": [
+        "Experience connecting LLM capability to customer-facing and document-processing product workflows; this is distinct from AI coding-tool use."
+      ],
+      "gaps": [
+        "Role requests an example project; no specific public code sample or portfolio URL has been confirmed.",
+        "No professional accounting-software domain experience confirmed; accounting interest is listed as a plus.",
+        "Role also mentions desktop and agent-tool work; do not claim Electron or Python production experience."
+      ],
+      "responsibilities": [
+        "Junior role with senior engineer review and mentorship; description says meaningful responsibility begins early and includes occasional customer calls. No on-call or people-management requirement identified."
+      ],
+      "first_seen": "2026-12-08",
+      "published_at": "2026-12-06",
+      "source_updated_at": "2026-12-06",
+      "employer_verified_at": "2026-12-09T08:58:43-06:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Acquill official careers page",
+          "url": "https://acquill.com/careers/junior-software-developer"
+        },
+        {
+          "name": "Acquill public jobs feed",
+          "url": "https://acquill.com/careers/jobs.json"
+        },
+        {
+          "name": "Hacker News December 2026 employer hiring comment",
+          "url": "https://news.ycombinator.com/item?id=50808083"
+        }
+      ]
+    },
+    {
+      "id": "0eaf528cdee1e253",
+      "company": "Finni Health",
+      "title": "Full-Stack Software Developer 2",
+      "role": "Developer tools",
+      "employer_url": "https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523",
+      "application_url": "https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523/application",
+      "requisition_id": "0718d2d7-b3f6-4057-a053-459962ddf523",
+      "arrangement": "Remote, U.S. Remote; employer describes a distributed U.S./Canada team as hybrid. No required office cadence stated; location is filed as US Remote.",
+      "workplace": "Remote",
+      "salary": "$120,000–$160,000",
+      "salary_scope": "Employer-posted annual target range across U.S. locations; equity offered.",
+      "evidence": [
+        "Production React and TypeScript product features at Ender.",
+        "Production Java services, REST APIs and database integrations provide backend/API experience transferable to the role.",
+        "Built an API tracing/debug tool after QA and product struggled to create complete bug reports.",
+        "Ender integrates LLMs in customer chat and document processing; this is relevant product integration experience, not evidence of AI coding-tool use.",
+        "User has a prior React Native hobby project and early design discussions at Ender; no production mobile implementation claimed."
+      ],
+      "transferable": [
+        "Java services/API experience transfers to the role’s backend work, while the employer names Node as an example framework; Node.js depth is unconfirmed.",
+        "React Native hobby and current early design discussions provide limited exposure only; production mobile experience is not established."
+      ],
+      "gaps": [
+        "Firebase depth is unconfirmed.",
+        "No production React Native implementation is established.",
+        "The role calls for high ownership, minimal direction and foundational decisions as a founding team member; this is a higher-autonomy scope than a conventional junior role."
+      ],
+      "responsibilities": [
+        "End-to-end ownership from problem discovery and feature specification through API, frontend build and ongoing improvement.",
+        "Founding-team responsibility includes shaping foundational product/culture decisions and working closely with founders, investors and customers.",
+        "Remote U.S.; distributed U.S./Canada team; office cadence not specified. Salary range is $120k-$160k plus equity, commensurate with elevated responsibility."
+      ],
+      "first_seen": "2026-12-09",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-09T08:58:43-06:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Y Combinator Work at a Startup",
+          "url": "https://www.ycombinator.com/jobs/role/software-engineer/remote"
+        },
+        {
+          "name": "Finni Health official careers",
+          "url": "https://www.finnihealth.com/jobs?group=hq"
+        },
+        {
+          "name": "Finni Health public Ashby Posting API",
+          "url": "https://api.ashbyhq.com/posting-api/job-board/finni-health"
+        },
+        {
+          "name": "Finni Health official Ashby posting",
+          "url": "https://jobs.ashbyhq.com/finni-health/0718d2d7-b3f6-4057-a053-459962ddf523"
+        }
+      ]
+    },
+    {
+      "id": "20c4ab41f84ed541",
+      "company": "Grist Labs",
+      "title": "Software Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://www.getgrist.com/job-software-engineer/",
+      "application_url": "https://www.getgrist.com/job-software-engineer/",
+      "requisition_id": null,
+      "arrangement": "Remote distributed team; hours must overlap New York by approximately three hours (Chicago is within this window).",
+      "workplace": "Remote",
+      "salary": "$100,000–$120,000",
+      "salary_scope": "Employer-posted U.S. salary range; equity also mentioned.",
+      "evidence": [
+        "Professional TypeScript/React product work and Java services/API integration at Ender align with core product engineering work.",
+        "API tracing/debugging and test-data tools are relevant to core product quality and tested-code responsibilities.",
+        "User-confirmed LLM integrations at Ender and use of AI coding tools align with AI-assisted development expectations, without implying specific models or architecture."
+      ],
+      "transferable": [
+        "BEng Aerospace Engineering may satisfy the ‘related field’ degree wording; employer interpretation is unknown."
+      ],
+      "gaps": [
+        "The posting asks for TypeScript, SQL and Node.js; SQL/Node production depth is not established in the profile.",
+        "Small-team role includes product design, architecture, core features and production support rotation; assess appetite for broad ownership."
+      ],
+      "responsibilities": [
+        "Small team, core-product work, product design input and production support rotation.",
+        "A puzzle is part of the application; employer allows AI tools for it. Do not automate the assessment."
+      ],
+      "first_seen": "2026-12-01",
+      "published_at": "2026-11-19",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-01T21:45:18Z",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Grist official role page",
+          "url": "https://www.getgrist.com/job-software-engineer/"
+        },
+        {
+          "name": "Grist employer community announcement",
+          "url": "https://community.getgrist.com/t/grist-labs-job-software-engineer/14251"
+        },
+        {
+          "name": "Hacker News December hiring comment (repost)",
+          "url": "https://news.ycombinator.com/item?id=50716993"
+        }
+      ]
+    },
+    {
+      "id": "8a40e35d2cc0296a",
+      "company": "Kindl AI",
+      "title": "Junior Full-Stack Engineer (TypeScript)",
+      "role": "Full-stack",
+      "employer_url": "https://jobs.kindl.app/board/kindl/jobs/junior-full-stack-engineer-typescript",
+      "application_url": "https://jobs.kindl.app/board/kindl/apply/junior-full-stack-engineer-typescript",
+      "requisition_id": null,
+      "arrangement": "Remote; explicitly open to US, EU and UK. Full-time; asynchronous remote team.",
+      "workplace": "Remote",
+      "salary": "$75,000–$100,000",
+      "salary_scope": "Published annual salary range; state adjustments unspecified.",
+      "evidence": [
+        "Production React/TypeScript product features at Ender",
+        "Java services, REST APIs and database integrations",
+        "Built API tracing/debugging and test-data tools; testing and CI/CD",
+        "User-confirmed LLM product integration for customer chat and document processing"
+      ],
+      "transferable": [
+        "Java APIs to basic Node.js/HTTP backend requirements",
+        "LLM product integrations to AI feature prototyping"
+      ],
+      "gaps": [
+        "Node.js depth is unconfirmed; basic familiarity is requested.",
+        "Specific LLM API architecture/tool calling/evaluation are unconfirmed.",
+        "Range can fall below $85k; confirm offer band."
+      ],
+      "responsibilities": [
+        "Early-career founding-team role; progressively own scoped features."
+      ],
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-29",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "r/typescript monthly hiring thread",
+          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+        },
+        {
+          "name": "Employer application page",
+          "url": "https://jobs.kindl.app/board/kindl/jobs/junior-full-stack-engineer-typescript"
+        },
+        {
+          "name": "r/typescript November hiring thread",
+          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+        }
+      ]
+    },
+    {
+      "id": "6dcce77b7d2efc69",
+      "company": "Toolkit LLC",
+      "title": "Full-stack web application developer",
+      "role": "Developer tools",
+      "employer_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
+      "application_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
+      "requisition_id": null,
+      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am–5pm Arizona time.",
+      "workplace": "Remote",
+      "salary": "$90,000–$140,000",
+      "salary_scope": "Published US annual range; $90k minimum is the relevant lower end.",
+      "evidence": [
+        "Production React/TypeScript product features and reusable UI architecture at Ender.",
+        "Java services, REST APIs and database integrations provide transferable backend/API experience.",
+        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer’s Ivy AI assistant.",
+        "API tracing/debugging, automated testing and CI/CD improvements support maintaining and improving an established SaaS platform."
+      ],
+      "transferable": [
+        "React experience aligns with one of the accepted modern frontend frameworks.",
+        "Java services and REST API work transfer to backend service development, but do not establish Node.js experience.",
+        "Ender LLM integration maps to product AI feature work; exact architecture/contribution depth remains unspecified."
+      ],
+      "gaps": [
+        "Node.js backend services are explicitly required and not established in the candidate profile.",
+        "Vue 3, Firestore and PostgreSQL are employer stack technologies; experience is not confirmed (stack-specific experience described as a plus)."
+      ],
+      "responsibilities": [
+        "Maintain and expand an established suite; improve performance/usability, fix issues, integrate shared functionality and add AI capabilities.",
+        "Cross-functional collaboration with affiliated environmental law and air-modeling teams."
+      ],
+      "first_seen": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-30",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Toolkit official careers posting",
+          "url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer"
+        },
+        {
+          "name": "r/typescript November monthly hiring comment",
+          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+        },
+        {
+          "name": "r/typescript November monthly hiring thread; employer careers page",
+          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
+        }
+      ]
+    },
+    {
+      "id": "3692528eb97cefea",
+      "company": "Simpli",
+      "title": "Full-Stack Engineer",
+      "role": "Full-stack",
+      "employer_url": "https://www.usesimpli.com/careers/full-stack-engineer",
+      "application_url": "https://www.usesimpli.com/careers/full-stack-engineer",
+      "requisition_id": null,
+      "arrangement": "Employer lists New York, NY / Remote. Illinois eligibility and office cadence are not stated; clarify.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Not published; clarify base salary and total compensation.",
+      "evidence": [
+        "Production TypeScript/React product features and Java/REST/database services",
+        "End-to-end product work and integration debugging",
+        "User-confirmed LLM integrations at Ender for customer chat and document processing match AI/LLM bonus",
+        "Testing, CI/CD and cross-functional work with product/QA"
+      ],
+      "transferable": [
+        "Java API/database work to TypeScript serverless APIs and Postgres",
+        "API tracing and bug diagnosis to production support"
+      ],
+      "gaps": [
+        "Postgres specifically is unconfirmed.",
+        "Serverless, Next.js and production Node.js depth are unconfirmed.",
+        "Illinois eligibility and compensation are not stated."
+      ],
+      "responsibilities": [
+        "Small team; owns features end to end from schema/APIs through UI.",
+        "High autonomy, founder access and architecture influence; more ownership than a typical junior role."
+      ],
+      "first_seen": "2026-11-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-11-29",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Wellfound",
+          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
+        },
+        {
+          "name": "Official employer application page",
+          "url": "https://www.usesimpli.com/careers/full-stack-engineer"
+        },
+        {
+          "name": "Wellfound",
+          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
+        }
+      ]
+    },
+    {
+      "id": "c91ac6ca9931c1a1",
+      "company": "Taskade",
+      "title": "AI Forward Deployed Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer",
+      "application_url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer",
+      "requisition_id": null,
+      "arrangement": "Employer lists San Francisco / Remote; countries/Illinois eligibility are not specified.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
+      "evidence": [
+        "Jerry confirms current Ender product integrations using LLMs for customer chat and document processing.",
+        "Production TypeScript/React and REST API work at Ender align with the engineering and integration requirements.",
+        "Product-oriented discovery work and translating QA/product problems into an API tracing tool are relevant transferable examples."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Employer requires comfort leading customer discovery through launch; Jerry has not confirmed this experience or preference.",
+        "Webhooks and OAuth are listed; those specific skills are unconfirmed.",
+        "Remote countries and Illinois eligibility are unspecified; compensation is shared with applicants."
+      ],
+      "responsibilities": [
+        "Customer discovery through launch",
+        "Build reusable App Kits and document product gaps",
+        "Early-stage, cross-functional forward-deployed scope"
+      ],
+      "first_seen": "2026-12-03",
+      "published_at": "2026-12-01",
+      "source_updated_at": "2026-12-02",
+      "employer_verified_at": "2026-12-03T09:09:46.222314-06:00",
+      "new_to_search": false,
+      "fit_tier": "Relevant evidence fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Official Taskade role page",
+          "url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer"
+        },
+        {
+          "name": "Hacker News December hiring comment",
+          "url": "https://news.ycombinator.com/item?id=50746187"
+        }
+      ]
+    },
+    {
+      "id": "4822d920c0ed6219",
+      "company": "JPMorganChase",
+      "title": "Software Engineer II – Java/Spring, React",
+      "role": "Software engineering",
+      "employer_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210809157",
+      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210809157",
+      "requisition_id": "210809157",
+      "arrangement": "Chicago, 131 S Dearborn St. Built In classifies it as hybrid; employer source does not specify weekly office cadence.",
+      "workplace": "Chicago hybrid",
+      "salary": "$99,750–$125,000",
+      "salary_scope": "Employer-posted annual Chicago base range.",
+      "evidence": [
+        "Ender production Java services, REST APIs, React/TypeScript product features and database integrations align with the listed Java/Spring and React stack.",
+        "Testing, debugging, CI/CD and cross-functional delivery at Ender map to the described software lifecycle and application support."
+      ],
+      "transferable": [
+        "The candidate has confirmed LLM product integrations at Ender, while this posting describes responsible AI-assisted development practices; these are related but distinct experience areas."
+      ],
+      "gaps": [
+        "The employer description calls the role a seasoned Software Engineer III despite the Software Engineer II title; actual scope and level should be clarified.",
+        "The employer requires a U.S. Government Security Clearance, including Public Trust; eligibility/outcome is not established by citizenship alone.",
+        "Hybrid attendance cadence is unspecified."
+      ],
+      "responsibilities": [
+        "The description mentions a seasoned team member, technical troubleshooting, and comprehensive clearance screening; assess level and scope against the $99,750-$125,000 Chicago band."
+      ],
+      "first_seen": "2026-12-05",
+      "published_at": "2026-12-01",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-05T09:11:53-06:00",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Built In Chicago",
+          "url": "https://www.builtinchicago.org/job/software-engineer-ii-java-spring-react/12693659"
+        },
+        {
+          "name": "JPMorganChase careers",
+          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210809157"
+        }
+      ]
+    },
+    {
+      "id": "49d571a9172ae0b9",
+      "company": "Mary & Pip",
+      "title": "Full-Stack Engineer",
+      "role": "Full-stack",
+      "employer_url": "https://maryandpip.com/careers/full-stack-engineer",
+      "application_url": "https://maryandpip.com/careers/full-stack-engineer",
+      "requisition_id": null,
+      "arrangement": "Remote United States; full-time.",
+      "workplace": "Remote",
+      "salary": "$140,000–$155,000",
+      "salary_scope": "Official careers page; plus bonus and equity.",
+      "evidence": [
+        "Production React/TypeScript product work at Ender.",
+        "Java services, REST APIs and database integrations transfer to full-stack API/integration work.",
+        "Early design discussions for Ender’s mobile app and an older React Native hobby app provide limited mobile context only.",
+        "Ender LLM product integration for customer chat and document processing is relevant to customer-facing product development."
+      ],
+      "transferable": [
+        "Java service and integration work provides adjacent backend experience but does not establish Node.js.",
+        "React product work maps to the customer-facing app work."
+      ],
+      "gaps": [
+        "Role’s advertised stack includes Node.js, React Native, AWS, Postgres, Plaid, Alpaca and Clerk; production depth in these is not established.",
+        "Role owns features end to end, including database design, API endpoints, financial integrations and AWS deployments; candidate’s comparable ownership depth is unconfirmed."
+      ],
+      "responsibilities": [
+        "High ownership: end-to-end feature responsibility and direct work with CTO.",
+        "No office cadence is listed beyond U.S. remote."
+      ],
+      "first_seen": "2026-12-02",
+      "published_at": "2026-12-02",
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-02",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "date_known_time_unknown",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Mary & Pip official careers page",
+          "url": "https://maryandpip.com/careers"
+        },
+        {
+          "name": "Employer-authored December HN hiring comment",
+          "url": "https://news.ycombinator.com/item?id=50716606"
+        }
+      ]
+    },
+    {
+      "id": "b4124c4b4fd09b72",
+      "company": "Supabase",
+      "title": "Engineering Productivity Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/",
+      "application_url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/",
+      "requisition_id": "da282b12-4c4a-4eb1-b983-58543ed58ec5",
+      "arrangement": "Remote, Global per official careers listing; company states fully remote with no offices and annual off-sites.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Not published; clarify.",
+      "evidence": [
+        "At Ender, created a test-data generation tool and contributed to automated testing and CI/CD.",
+        "Built API tracing/debug tooling that helped QA/product capture information needed for bug reports.",
+        "Production React/TypeScript and Java experience; user-confirmed LLM integrations support customer chat and document processing, though not AI coding-agent tooling."
+      ],
+      "transferable": [
+        "Existing CI/test infrastructure work transfers to developer-productivity and test-infrastructure problems.",
+        "API tracing and debugging tool work transfers to internal engineering tools."
+      ],
+      "gaps": [
+        "No confirmed experience with organization-wide developer productivity ownership, build systems, monorepos, or AI-assisted coding infrastructure.",
+        "Specific languages and tools in the role beyond confirmed React/TypeScript/Java should be validated.",
+        "Compensation is not published; confirm level/scope and salary."
+      ],
+      "responsibilities": [
+        "Role is an engineering-wide internal tooling position with high autonomy and broad impact; higher responsibility than a scoped junior product role."
+      ],
+      "first_seen": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-01",
+      "new_to_search": false,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Supabase official careers page",
+          "url": "https://supabase.com/careers"
+        },
+        {
+          "name": "Supabase official Ashby posting",
+          "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/"
+        },
+        {
+          "name": "Supabase official careers page",
+          "url": "https://supabase.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "6a0fa9c27ab4a9d1",
+      "company": "Pindrop",
+      "title": "Software Engineer II (BotStopper)",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
+      "application_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
+      "requisition_id": "8415376",
+      "arrangement": "US remote; company on-sites/events. On-call approximately one week every five to six weeks after onboarding.",
+      "workplace": "Remote",
+      "salary": "$110,000–$140,000",
+      "salary_scope": "Published US base range; offer depends on experience and location.",
+      "evidence": [
+        "2–5 years requested; Ender tenure began February 2024",
+        "Java services, REST APIs and database integrations",
+        "User-confirmed LLM integrations in customer chat and document processing",
+        "API tracing/debugging, testing, CI/CD and production issue diagnosis"
+      ],
+      "transferable": [
+        "Java production services to comparable backend-language requirement",
+        "LLM product integration to conversational-AI integrations"
+      ],
+      "gaps": [
+        "Deep Go/Python or comparable backend proficiency, concurrency and algorithms must be demonstrated.",
+        "Linux, Docker/Kubernetes, cloud-native operations, and production messaging/database platform specifics are unconfirmed.",
+        "No production ML inference, voice or telephony integration established."
       ],
       "responsibilities": [
         "End-to-end production ownership and operational support.",
