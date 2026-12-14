@@ -1,10 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T15:13:40.189757+00:00",
-  "discovery_at": "2026-12-13T15:04:00.691985+00:00",
+  "generated_at": "2026-12-14T15:08:14.042983+00:00",
+  "discovery_at": "2026-12-14T14:56:09.123002+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
+    {
+      "id": "f21ccf4ea3673e11",
+      "company": "SkillBench",
+      "title": "Junior Software Engineer",
+      "role": "Software engineering",
+      "employer_url": "https://jobs.gem.com/skillbench-com/am9icG9zdDoH6rDsGg4aStIcI83I058A",
+      "application_url": "https://jobs.gem.com/skillbench-com/am9icG9zdDoH6rDsGg4aStIcI83I058A",
+      "requisition_id": null,
+      "arrangement": "Fully remote, USA; no state restrictions stated.",
+      "workplace": "Remote",
+      "salary": "$110,000–$140,000",
+      "salary_scope": "Employer-posted U.S. base range; plus stock options.",
+      "evidence": [
+        "Production React and TypeScript work at Ender matches core frontend requirements.",
+        "Ender LLM product integrations in customer chat and document processing align with product model integrations and evaluations.",
+        "Java services, APIs, relational data, tests and CI/CD are transferable to server-side work and production support.",
+        "Role asks 1–3 years; candidate’s Ender tenure is 2 years 10 months. Role includes scoped features, senior review and mentorship."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Production Node.js/Python depth is not established.",
+        "Specific SQL/PostgreSQL depth is not established.",
+        "Regular AI coding-agent use, which employer says is especially important, has not been confirmed."
+      ],
+      "responsibilities": [
+        "Ships production features early, paired with senior engineers for design and review.",
+        "Small remote team across U.S. and Korea; asynchronous written collaboration."
+      ],
+      "first_seen": "2026-12-14",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-14T09:00:00-06:00",
+      "new_to_search": true,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Official SkillBench GEM posting",
+          "url": "https://jobs.gem.com/skillbench-com/am9icG9zdDoH6rDsGg4aStIcI83I058A"
+        },
+        {
+          "name": "jobr.pro secondary listing",
+          "url": "https://jobr.pro/remote-software-engineering-jobs-in-united-states/junior-software-engineer-skillbenchcom-133131383"
+        },
+        {
+          "name": "Wellfound public listing; verified against official employer GEM posting",
+          "url": "https://wellfound.com/jobs/5211757-junior-software-engineer"
+        }
+      ]
+    },
     {
       "id": "14f402f211cbf8da",
       "company": "Invoca",
@@ -40,7 +93,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 543.3,
+      "posting_age_hours": 567.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -95,7 +148,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 254.5,
+      "posting_age_hours": 278.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -143,7 +196,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 736.0,
+      "posting_age_hours": 759.9,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -190,7 +243,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 277.3,
+      "posting_age_hours": 301.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -240,7 +293,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 475.6,
+      "posting_age_hours": 499.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -284,7 +337,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 286.8,
+      "posting_age_hours": 310.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -327,7 +380,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 209.1,
+      "posting_age_hours": 233.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -376,7 +429,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 262.2,
+      "posting_age_hours": 286.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -426,7 +479,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 211.8,
+      "posting_age_hours": 235.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -477,7 +530,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 284.8,
+      "posting_age_hours": 308.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -526,7 +579,7 @@
       "new_to_search": false,
       "fit_tier": "Fit needs review",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1216.4,
+      "posting_age_hours": 1240.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -864,61 +917,6 @@
       ]
     },
     {
-      "id": "8a40e35d2cc0296a",
-      "company": "Kindl AI",
-      "title": "Junior Full-Stack Engineer (TypeScript)",
-      "role": "Full-stack",
-      "employer_url": "https://jobs.kindl.app/board/kindl/jobs/junior-full-stack-engineer-typescript",
-      "application_url": "https://jobs.kindl.app/board/kindl/apply/junior-full-stack-engineer-typescript",
-      "requisition_id": null,
-      "arrangement": "Remote; explicitly open to US, EU and UK. Full-time; asynchronous remote team.",
-      "workplace": "Remote",
-      "salary": "$75,000–$100,000",
-      "salary_scope": "Published annual salary range; state adjustments unspecified.",
-      "evidence": [
-        "Production React/TypeScript product features at Ender",
-        "Java services, REST APIs and database integrations",
-        "Built API tracing/debugging and test-data tools; testing and CI/CD",
-        "User-confirmed LLM product integration for customer chat and document processing"
-      ],
-      "transferable": [
-        "Java APIs to basic Node.js/HTTP backend requirements",
-        "LLM product integrations to AI feature prototyping"
-      ],
-      "gaps": [
-        "Node.js depth is unconfirmed; basic familiarity is requested.",
-        "Specific LLM API architecture/tool calling/evaluation are unconfirmed.",
-        "Range can fall below $85k; confirm offer band."
-      ],
-      "responsibilities": [
-        "Early-career founding-team role; progressively own scoped features."
-      ],
-      "first_seen": "2026-11-29",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-29",
-      "new_to_search": false,
-      "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "r/typescript monthly hiring thread",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        },
-        {
-          "name": "Employer application page",
-          "url": "https://jobs.kindl.app/board/kindl/jobs/junior-full-stack-engineer-typescript"
-        },
-        {
-          "name": "r/typescript November hiring thread",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        }
-      ]
-    },
-    {
       "id": "6dcce77b7d2efc69",
       "company": "Toolkit LLC",
       "title": "Full-stack web application developer",
@@ -971,62 +969,6 @@
         {
           "name": "r/typescript November monthly hiring thread; employer careers page",
           "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        }
-      ]
-    },
-    {
-      "id": "3692528eb97cefea",
-      "company": "Simpli",
-      "title": "Full-Stack Engineer",
-      "role": "Full-stack",
-      "employer_url": "https://www.usesimpli.com/careers/full-stack-engineer",
-      "application_url": "https://www.usesimpli.com/careers/full-stack-engineer",
-      "requisition_id": null,
-      "arrangement": "Employer lists New York, NY / Remote. Illinois eligibility and office cadence are not stated; clarify.",
-      "workplace": "Remote",
-      "salary": "Salary needs clarification",
-      "salary_scope": "Not published; clarify base salary and total compensation.",
-      "evidence": [
-        "Production TypeScript/React product features and Java/REST/database services",
-        "End-to-end product work and integration debugging",
-        "User-confirmed LLM integrations at Ender for customer chat and document processing match AI/LLM bonus",
-        "Testing, CI/CD and cross-functional work with product/QA"
-      ],
-      "transferable": [
-        "Java API/database work to TypeScript serverless APIs and Postgres",
-        "API tracing and bug diagnosis to production support"
-      ],
-      "gaps": [
-        "Postgres specifically is unconfirmed.",
-        "Serverless, Next.js and production Node.js depth are unconfirmed.",
-        "Illinois eligibility and compensation are not stated."
-      ],
-      "responsibilities": [
-        "Small team; owns features end to end from schema/APIs through UI.",
-        "High autonomy, founder access and architecture influence; more ownership than a typical junior role."
-      ],
-      "first_seen": "2026-11-29",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-29",
-      "new_to_search": false,
-      "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Wellfound",
-          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
-        },
-        {
-          "name": "Official employer application page",
-          "url": "https://www.usesimpli.com/careers/full-stack-engineer"
-        },
-        {
-          "name": "Wellfound",
-          "url": "https://wellfound.com/jobs/4970079-full-stack-engineer"
         }
       ]
     },
@@ -1231,371 +1173,315 @@
           "url": "https://supabase.com/careers"
         }
       ]
-    },
-    {
-      "id": "6a0fa9c27ab4a9d1",
-      "company": "Pindrop",
-      "title": "Software Engineer II (BotStopper)",
-      "role": "Software engineering",
-      "employer_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
-      "application_url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376",
-      "requisition_id": "8415376",
-      "arrangement": "US remote; company on-sites/events. On-call approximately one week every five to six weeks after onboarding.",
-      "workplace": "Remote",
-      "salary": "$110,000–$140,000",
-      "salary_scope": "Published US base range; offer depends on experience and location.",
-      "evidence": [
-        "2–5 years requested; Ender tenure began February 2024",
-        "Java services, REST APIs and database integrations",
-        "User-confirmed LLM integrations in customer chat and document processing",
-        "API tracing/debugging, testing, CI/CD and production issue diagnosis"
-      ],
-      "transferable": [
-        "Java production services to comparable backend-language requirement",
-        "LLM product integration to conversational-AI integrations"
-      ],
-      "gaps": [
-        "Deep Go/Python or comparable backend proficiency, concurrency and algorithms must be demonstrated.",
-        "Linux, Docker/Kubernetes, cloud-native operations, and production messaging/database platform specifics are unconfirmed.",
-        "No production ML inference, voice or telephony integration established."
-      ],
-      "responsibilities": [
-        "End-to-end production ownership and operational support.",
-        "On-call approximately one week every five to six weeks after about three months."
-      ],
-      "first_seen": "2026-11-29",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-29",
-      "new_to_search": false,
-      "fit_tier": "Conditional fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "a16z portfolio jobs (discovery; lists Nov 24)",
-          "url": "https://jobs.a16z.com/jobs/pindrop-security/8415376--software-engineer-ii-botstopper"
-        },
-        {
-          "name": "Pindrop official Greenhouse posting",
-          "url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8415376"
-        },
-        {
-          "name": "a16z portfolio jobs",
-          "url": "https://jobs.a16z.com/jobs/pindrop-security/8415376--software-engineer-ii-botstopper"
-        }
-      ]
     }
   ],
-  "qualifying_count": 25,
+  "qualifying_count": 23,
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 200,
       "error": null,
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 136,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 139,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 37,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 100,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 455,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 457,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 222,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 183,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 65,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 75,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 77,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 398,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 10,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 27,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 21,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 22,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 9,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 84,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 83,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 8,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 20,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 30,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 28,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 16,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 229,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 228,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 27,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 41,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 15,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 45,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 36,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 35,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 38,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 178,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 64,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 63,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 9,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Finni Health direct Ashby",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 142,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 141,
       "error": null,
       "baseline": false
     },
     {
       "name": "Horace Mann direct Greenhouse",
-      "checked_at": "2026-12-13T15:04:00.691985+00:00",
-      "count": 22,
+      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "count": 21,
       "error": null,
       "baseline": false
     }
@@ -1902,152 +1788,7 @@
       "cadence": "weekly"
     }
   ],
-  "board_reviews": [
-    {
-      "name": "TypeScript Jobs",
-      "url": "https://typescriptjobs.net/",
-      "checked_on": "2026-12-11",
-      "finding": "Remote React/TypeScript results skewed to staff/senior, international, or reposted roles; no additional close-fit employer-verified posting. BuildBuddy found through YC, not attributed to this board.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "DevITJobs US",
-      "url": "https://devitjobs.com/",
-      "checked_on": "2026-12-11",
-      "finding": "Targeted U.S. remote TypeScript/React/Java search surfaced senior or specialized requirements; no new close-fit employer-verified listing.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "EchoJobs",
-      "url": "https://echojobs.io/typescript-jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Visible roles included senior/specialized listings; aggregator dates and availability were not used as employer verification. No new close fit.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "HiringCafe",
-      "url": "https://hiringcafe.com/jobs/software-engineer-remote",
-      "checked_on": "2026-12-11",
-      "finding": "Public search reviewed; no additional employer-verified close fit. Some filters/inventory gated; no account used.",
-      "access_problem": "Some detailed filters require account access; did not sign up.",
-      "verified_matches": 0
-    },
-    {
-      "name": "Startup Jobs",
-      "url": "https://startup.jobs/roles/full-stack-software-engineer/remote",
-      "checked_on": "2026-12-11",
-      "finding": "Visible U.S.-remote inventory skewed senior/staff or older/specialized; no appropriate-scope match.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Wellfound",
-      "url": "https://wellfound.com/jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Publicly visible roles had experience, tooling, or location gaps; SWARA surfaced but lacked a verified direct employer posting and was not added.",
-      "access_problem": "Some workflows require an account; no sign-up.",
-      "verified_matches": 0
-    },
-    {
-      "name": "YC Work at a Startup",
-      "url": "https://www.ycombinator.com/jobs/role/software-engineer/remote",
-      "checked_on": "2026-12-11",
-      "finding": "Verified BuildBuddy Software Engineer through its official careers page. Also reviewed Chima/Rollstack leads; requirements/scope mismatches.",
-      "access_problem": null,
-      "verified_matches": 1
-    },
-    {
-      "name": "a16z portfolio jobs",
-      "url": "https://jobs.a16z.com/",
-      "checked_on": "2026-12-11",
-      "finding": "No additional suitable new employer-verified role found; reviewed platform leads and existing portfolio postings.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Built In Chicago engineering",
-      "url": "https://www.builtinchicago.org/jobs/dev-engineering",
-      "checked_on": "2026-12-11",
-      "finding": "Search inventory skewed senior/staff; direct inventory access limited. No new employer-verified fit.",
-      "access_problem": "Direct inventory page access limited by robots/search rendering; search snippets not treated as employer verification.",
-      "verified_matches": 0
-    },
-    {
-      "name": "Hyde Park Venture Partners",
-      "url": "https://jobs.hydeparkvp.com/jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Current portfolio board reviewed; visible roles were already tracked, senior, or mismatched. No new suitable employer-verified role.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Remote.co",
-      "url": "https://remote.co/remote-jobs/developer/",
-      "checked_on": "2026-12-11",
-      "finding": "No unique close-fit listing surfaced; public developer listings skewed older/senior or specialized.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "NoDesk",
-      "url": "https://nodesk.co/remote-jobs/",
-      "checked_on": "2026-12-11",
-      "finding": "TypeScript/React listings mostly older, senior, or outside U.S.; no unique close-fit employer-verified role.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "JustRemote",
-      "url": "https://justremote.co/remote-developer-jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Relevant public developer inventory showed no current matching positions.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "JavaScript Jobs",
-      "url": "https://javascript.jobs/remote",
-      "checked_on": "2026-12-11",
-      "finding": "Visible inventory mostly older, lead/staff, or international; incomplete U.S. coverage and no suitable unique fit.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "TryRemote",
-      "url": "https://tryremote.com/remote-jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Visible roles included mobile-production/3+ year requirements and senior postings; no match.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Tech Jobs for Good",
-      "url": "https://techjobsforgood.com/job-function/Software%20Engineering/",
-      "checked_on": "2026-12-11",
-      "finding": "Relevant Seva Foundation contract required 3–5 years and unconfirmed Supabase/Postgres RLS; direct employer site inaccessible, so not verified.",
-      "access_problem": "Direct employer site blocked by robots; aggregator listing not counted as employer verification.",
-      "verified_matches": 0
-    },
-    {
-      "name": "Idealist",
-      "url": "https://www.idealist.org/en/remote-information-technology-jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Relevant Credential Engine listing required professional C#/.NET experience not established; no close fit.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Drive Capital portfolio jobs",
-      "url": "https://jobs.drivecapital.com/jobs",
-      "checked_on": "2026-12-11",
-      "finding": "Portfolio results included senior/staff responsibilities; no additional strong-fit employer-verified posting.",
-      "access_problem": null,
-      "verified_matches": 0
-    }
-  ],
-  "last_source_review_date": "2026-12-11"
+  "board_reviews": [],
+  "last_source_review_date": "2026-12-14"
 }
 
