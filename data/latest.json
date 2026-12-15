@@ -1,10 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:08:14.042983+00:00",
-  "discovery_at": "2026-12-14T14:56:09.123002+00:00",
+  "generated_at": "2026-12-15T15:04:30.402102+00:00",
+  "discovery_at": "2026-12-15T14:56:47.555788+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
+    {
+      "id": "59e5043865fe8fdd",
+      "company": "Mate.",
+      "title": "Software Engineer (Full Stack)",
+      "role": "Full-stack",
+      "employer_url": "https://apply.workable.com/usemate/j/3F13BBF5B0",
+      "application_url": "https://apply.workable.com/usemate/j/3F13BBF5B0",
+      "requisition_id": "3F13BBF5B0",
+      "arrangement": "Remote-first; U.S.-based only, no visa sponsorship; eligible for Illinois based on stated U.S. remote scope.",
+      "workplace": "Remote",
+      "salary": "Salary needs clarification",
+      "salary_scope": "Confirm geographic applicability and compensation basis with employer.",
+      "evidence": [
+        "2–5 years of production web application experience requested; Ender tenure since February 2024 fits the stated range.",
+        "Production React and TypeScript align directly with the core frontend requirements.",
+        "Production Java services, REST APIs and database integrations transfer to the role’s API and service work.",
+        "Ender customer-chat and document-processing LLM integrations relate to its AI-enabled product context, without implying ad-tech expertise.",
+        "Testing and CI/CD improvements connect to its quality and delivery expectations."
+      ],
+      "transferable": [
+        "React Native hobby app and early mobile design discussions are relevant only as limited bonus exposure; no production mobile implementation claimed."
+      ],
+      "gaps": [
+        "Employer requires daily fluency with AI coding tools such as Codex or Claude; Jerry’s use of coding agents has not been confirmed.",
+        "SQL/relational-database depth and cloud infrastructure specifics are not established; CI/CD improvement experience is established.",
+        "DynamoDB, GCP, Cloudflare, Shopify, ecommerce ad-tech and browser-extension experience are not confirmed."
+      ],
+      "responsibilities": [
+        "Broad end-to-end ownership across frontend, backend, data, internal tools and consumer app/extension on a small team.",
+        "Own production monitoring, debugging and incident fixes; higher responsibility than a narrowly scoped junior role.",
+        "Twice-yearly team retreats; travel details are unspecified."
+      ],
+      "first_seen": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2026-12-15T09:01:00-06:00",
+      "new_to_search": true,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Mate. official Workable openings",
+          "url": "https://apply.workable.com/usemate/"
+        },
+        {
+          "name": "Built In job listing",
+          "url": "https://www.builtin.com/job/software-engineer-full-stack/13366844"
+        }
+      ]
+    },
     {
       "id": "f21ccf4ea3673e11",
       "company": "SkillBench",
@@ -37,7 +90,7 @@
       "published_at": null,
       "source_updated_at": null,
       "employer_verified_at": "2026-12-14T09:00:00-06:00",
-      "new_to_search": true,
+      "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "not_established",
       "posting_age_hours": null,
@@ -93,7 +146,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 567.2,
+      "posting_age_hours": 591.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -148,7 +201,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 278.4,
+      "posting_age_hours": 302.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -196,7 +249,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 759.9,
+      "posting_age_hours": 783.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -243,7 +296,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 301.2,
+      "posting_age_hours": 325.2,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -293,7 +346,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 499.5,
+      "posting_age_hours": 523.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -337,7 +390,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 310.7,
+      "posting_age_hours": 334.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -380,7 +433,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 233.0,
+      "posting_age_hours": 257.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -429,7 +482,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 286.1,
+      "posting_age_hours": 310.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -479,7 +532,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 235.8,
+      "posting_age_hours": 259.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -530,7 +583,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 308.7,
+      "posting_age_hours": 332.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -579,7 +632,7 @@
       "new_to_search": false,
       "fit_tier": "Fit needs review",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1240.4,
+      "posting_age_hours": 1264.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -917,62 +970,6 @@
       ]
     },
     {
-      "id": "6dcce77b7d2efc69",
-      "company": "Toolkit LLC",
-      "title": "Full-stack web application developer",
-      "role": "Developer tools",
-      "employer_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
-      "application_url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer",
-      "requisition_id": null,
-      "arrangement": "Remote US; US residence required. Arizona preferred but not required. Flexible hours with weekday overlap 8am–5pm Arizona time.",
-      "workplace": "Remote",
-      "salary": "$90,000–$140,000",
-      "salary_scope": "Published US annual range; $90k minimum is the relevant lower end.",
-      "evidence": [
-        "Production React/TypeScript product features and reusable UI architecture at Ender.",
-        "Java services, REST APIs and database integrations provide transferable backend/API experience.",
-        "User-confirmed LLM product integration for customer chat and document processing relates to expanding the employer’s Ivy AI assistant.",
-        "API tracing/debugging, automated testing and CI/CD improvements support maintaining and improving an established SaaS platform."
-      ],
-      "transferable": [
-        "React experience aligns with one of the accepted modern frontend frameworks.",
-        "Java services and REST API work transfer to backend service development, but do not establish Node.js experience.",
-        "Ender LLM integration maps to product AI feature work; exact architecture/contribution depth remains unspecified."
-      ],
-      "gaps": [
-        "Node.js backend services are explicitly required and not established in the candidate profile.",
-        "Vue 3, Firestore and PostgreSQL are employer stack technologies; experience is not confirmed (stack-specific experience described as a plus)."
-      ],
-      "responsibilities": [
-        "Maintain and expand an established suite; improve performance/usability, fix issues, integrate shared functionality and add AI capabilities.",
-        "Cross-functional collaboration with affiliated environmental law and air-modeling teams."
-      ],
-      "first_seen": "2026-11-30",
-      "published_at": null,
-      "source_updated_at": null,
-      "employer_verified_at": "2026-11-30",
-      "new_to_search": false,
-      "fit_tier": "Relevant evidence fit",
-      "freshness_band": "not_established",
-      "posting_age_hours": null,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Toolkit official careers posting",
-          "url": "https://www.envirotoolkit.com/careers/full-stack-web-application-developer"
-        },
-        {
-          "name": "r/typescript November monthly hiring comment",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        },
-        {
-          "name": "r/typescript November monthly hiring thread; employer careers page",
-          "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/"
-        }
-      ]
-    },
-    {
       "id": "c91ac6ca9931c1a1",
       "company": "Taskade",
       "title": "AI Forward Deployed Engineer",
@@ -1179,309 +1176,309 @@
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 200,
       "error": null,
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 139,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 132,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 12,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 37,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 39,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 100,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 457,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 463,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 222,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 216,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 183,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 179,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 65,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 64,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 77,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 80,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 398,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 11,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 10,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 27,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 22,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 9,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 8,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 83,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 80,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 11,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 8,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 20,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 18,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 28,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 31,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 16,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 14,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 228,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 232,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 27,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 41,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 39,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 15,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 45,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 43,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 35,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 38,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 178,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 63,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 61,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
       "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Finni Health direct Ashby",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 141,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 142,
       "error": null,
       "baseline": false
     },
     {
       "name": "Horace Mann direct Greenhouse",
-      "checked_at": "2026-12-14T14:56:09.123002+00:00",
-      "count": 21,
+      "checked_at": "2026-12-15T14:56:47.555788+00:00",
+      "count": 16,
       "error": null,
       "baseline": false
     }
@@ -1789,6 +1786,6 @@
     }
   ],
   "board_reviews": [],
-  "last_source_review_date": "2026-12-14"
+  "last_source_review_date": "2026-12-15"
 }
 
