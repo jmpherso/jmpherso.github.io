@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T15:10:51.653834+00:00",
-  "discovery_at": "2026-12-16T15:00:33.262722+00:00",
+  "generated_at": "2026-12-17T15:04:59.882362+00:00",
+  "discovery_at": "2026-12-17T15:00:24.681780+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
@@ -36,11 +36,11 @@
       "published_at": "2026-12-15T20:43:18-05:00",
       "source_updated_at": "2026-12-16T09:40:15-05:00",
       "employer_verified_at": "2026-12-16T09:09:14-06:00",
-      "new_to_search": true,
+      "new_to_search": false,
       "fit_tier": "Strong evidence fit",
-      "freshness_band": "within_24h",
-      "posting_age_hours": 13.5,
-      "fresh_24h": true,
+      "freshness_band": "24_to_72h",
+      "posting_age_hours": 37.4,
+      "fresh_24h": false,
       "fresh_72h": true,
       "sources": [
         {
@@ -196,13 +196,58 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 326.4,
+      "posting_age_hours": 350.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
         {
           "name": "Official Reddit Greenhouse posting",
           "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+        }
+      ]
+    },
+    {
+      "id": "89040fbbc8900d19",
+      "company": "Horace Mann",
+      "title": "Software Engineer I",
+      "role": "Software engineering",
+      "employer_url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004",
+      "application_url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004",
+      "requisition_id": "P116086",
+      "arrangement": "Remote; Illinois eligibility needs confirmation.",
+      "workplace": "Remote",
+      "salary": "$66,500–$92,000",
+      "salary_scope": "Published range; depends on experience and location.",
+      "evidence": [
+        "Ender production React, TypeScript and Java work exceeds the foundational programming and web development requirements.",
+        "Testing, debugging and CI/CD work at Ender aligns with application maintenance and DevOps collaboration."
+      ],
+      "transferable": [],
+      "gaps": [
+        "Confirm Illinois eligibility and whether base can reach approximately $85,000.",
+        "Original publication was December 8; this is an older posting newly found in the search."
+      ],
+      "responsibilities": [
+        "Entry-level assigned development and maintenance from approved designs."
+      ],
+      "first_seen": "2026-12-17",
+      "published_at": "2026-12-08T11:41:21-05:00",
+      "source_updated_at": "2026-12-16T17:17:52-05:00",
+      "employer_verified_at": "2026-12-17T09:04:57-06:00",
+      "new_to_search": true,
+      "fit_tier": "Strong evidence fit",
+      "freshness_band": "over_72h",
+      "posting_age_hours": 214.4,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Horace Mann Greenhouse posting",
+          "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004"
+        },
+        {
+          "name": "Greenhouse public job board API",
+          "url": "https://boards-api.greenhouse.io/v1/boards/horacemannservicecorporation/jobs/6278465004"
         }
       ]
     },
@@ -243,7 +288,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3330.2,
+      "posting_age_hours": 3354.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -293,7 +338,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2687.8,
+      "posting_age_hours": 2711.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -340,7 +385,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4040.2,
+      "posting_age_hours": 4064.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -386,7 +431,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 547.5,
+      "posting_age_hours": 571.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -433,7 +478,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 356.7,
+      "posting_age_hours": 380.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -483,7 +528,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 283.8,
+      "posting_age_hours": 307.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -532,7 +577,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 334.1,
+      "posting_age_hours": 358.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1181,313 +1226,313 @@
       ]
     }
   ],
-  "qualifying_count": 23,
+  "qualifying_count": 24,
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 200,
-      "error": null,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 0,
+      "error": "TimeoutError: The read operation timed out",
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 146,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 141,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 43,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 100,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 465,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 466,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 219,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 218,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 179,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 178,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 12,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 63,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 65,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 81,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 78,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 403,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 400,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 10,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 27,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 28,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 6,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 79,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 8,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 0,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 18,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 32,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 33,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 17,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 18,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 237,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 240,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 2,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 29,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 30,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 35,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 11,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 10,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 45,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 32,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 38,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 180,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 179,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 61,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
       "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Finni Health direct Ashby",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 141,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 140,
       "error": null,
       "baseline": false
     },
     {
       "name": "Horace Mann direct Greenhouse",
-      "checked_at": "2026-12-16T15:00:33.262722+00:00",
-      "count": 18,
+      "checked_at": "2026-12-17T15:00:24.681780+00:00",
+      "count": 17,
       "error": null,
       "baseline": false
     }
@@ -1795,6 +1840,6 @@
     }
   ],
   "board_reviews": [],
-  "last_source_review_date": "2026-12-16"
+  "last_source_review_date": "2026-12-17"
 }
 
