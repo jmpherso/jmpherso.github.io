@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T15:00:13.365623+00:00",
-  "discovery_at": "2026-12-20T14:56:25.057095+00:00",
+  "generated_at": "2026-12-21T15:06:47.676567+00:00",
+  "discovery_at": "2026-12-21T15:01:53.101100+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
@@ -123,7 +123,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 974.7,
+      "posting_age_hours": 998.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -174,7 +174,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 422.2,
+      "posting_age_hours": 446.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -218,7 +218,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 109.3,
+      "posting_age_hours": 133.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -263,7 +263,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 286.3,
+      "posting_age_hours": 310.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -314,7 +314,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3426.0,
+      "posting_age_hours": 3450.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -364,7 +364,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 2783.6,
+      "posting_age_hours": 2807.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -411,7 +411,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4136.0,
+      "posting_age_hours": 4160.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -457,7 +457,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 643.4,
+      "posting_age_hours": 667.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -504,7 +504,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 452.5,
+      "posting_age_hours": 476.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -554,7 +554,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 379.6,
+      "posting_age_hours": 403.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -603,7 +603,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 429.9,
+      "posting_age_hours": 454.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -1263,332 +1263,332 @@
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 200,
       "error": null,
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 135,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 124,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 14,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 38,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 99,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 460,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 218,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 217,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 175,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 176,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 60,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 61,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 80,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 377,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 376,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 10,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 29,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 14,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 6,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 82,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 81,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 0,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 18,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 32,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 17,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 16,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 228,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 232,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 2,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 31,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 33,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 45,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 29,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 38,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 185,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 184,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 62,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Finni Health direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 138,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 139,
       "error": null,
       "baseline": false
     },
     {
       "name": "Horace Mann direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
-      "count": 16,
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
+      "count": 15,
       "error": null,
       "baseline": false
     },
     {
       "name": "Chowbus direct Greenhouse",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 96,
       "error": null,
       "baseline": false
     },
     {
       "name": "Vetcove direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 28,
       "error": null,
-      "baseline": true
+      "baseline": false
     },
     {
       "name": "Lightyear direct Ashby",
-      "checked_at": "2026-12-20T14:56:25.057095+00:00",
+      "checked_at": "2026-12-21T15:01:53.101100+00:00",
       "count": 5,
       "error": null,
-      "baseline": true
+      "baseline": false
     }
   ],
   "boards": [
@@ -1897,195 +1897,195 @@
     {
       "name": "NoDesk",
       "url": "https://nodesk.co/remote-jobs/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TypeScript Jobs",
       "url": "https://typescriptjobs.net/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "DevITJobs US",
       "url": "https://devitjobs.com/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "EchoJobs",
       "url": "https://echojobs.io/",
-      "checked_on": "2026-12-20",
-      "finding": "Direct public fetch failed; indexed search used where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Direct public fetch failed; indexed search where available.",
       "access_problem": "HTTP Error 429: Too Many Requests",
       "verified_matches": 0
     },
     {
       "name": "Startup Jobs",
       "url": "https://startup.jobs/",
-      "checked_on": "2026-12-20",
-      "finding": "Direct public fetch failed; indexed search used where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Direct public fetch failed; indexed search where available.",
       "access_problem": "HTTP Error 403: Forbidden",
       "verified_matches": 0
     },
     {
       "name": "a16z portfolio jobs",
       "url": "https://jobs.a16z.com/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Built In Chicago engineering",
       "url": "https://www.builtinchicago.org/jobs/dev-engineering",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Hyde Park Venture Partners",
       "url": "https://jobs.hydeparkvp.com/jobs",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Real Work From Anywhere",
       "url": "https://www.realworkfromanywhere.com/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "JavaScript Jobs, formerly JSRemotely",
       "url": "https://javascript.jobs/remote",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TryRemote, formerly ReactJobsBoard",
       "url": "https://tryremote.com/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Python.org Jobs",
       "url": "https://www.python.org/jobs/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Django community jobs",
       "url": "https://www.djangoproject.com/community/jobs/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Accel portfolio jobs",
       "url": "https://jobs.accel.com/companies",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "General Catalyst portfolio jobs",
       "url": "https://jobs.generalcatalyst.com/companies",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Drive Capital portfolio jobs",
       "url": "https://jobs.drivecapital.com/companies",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TechNexus portfolio careers",
       "url": "https://www.technexus.com/careers/",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Fast Forward tech nonprofit jobs",
       "url": "https://jobs.ffwd.org/jobs",
-      "checked_on": "2026-12-20",
-      "finding": "Public page fetched; indexed listings searched where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Public page reached; targeted indexed search reviewed.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Edtech.com",
       "url": "https://www.edtech.com/jobs",
-      "checked_on": "2026-12-20",
-      "finding": "Direct public fetch failed; indexed search used where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Direct public fetch failed; indexed search where available.",
       "access_problem": "HTTP Error 403: Forbidden",
       "verified_matches": 0
     },
     {
       "name": "Code for America",
       "url": "https://codeforamerica.org/jobs/",
-      "checked_on": "2026-12-20",
-      "finding": "Direct public fetch failed; indexed search used where available.",
+      "checked_on": "2026-12-21",
+      "finding": "Direct public fetch failed; indexed search where available.",
       "access_problem": "HTTP Error 403: Forbidden",
       "verified_matches": 0
     },
     {
       "name": "Hacker News December hiring",
       "url": "https://news.ycombinator.com/item?id=50716606",
-      "checked_on": "2026-12-20",
-      "finding": "Public thread and recent Algolia comments checked; no new top-level employer comment in the last 48 hours.",
+      "checked_on": "2026-12-21",
+      "finding": "Public thread and recent Algolia comments checked; no top-level employer comments in last 48 hours.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Hacker News November hiring",
       "url": "https://news.ycombinator.com/item?id=50338728",
-      "checked_on": "2026-12-20",
-      "finding": "Public thread and recent Algolia comments checked; no comments in the last 48 hours.",
+      "checked_on": "2026-12-21",
+      "finding": "Public thread and recent Algolia comments checked; no top-level employer comments in last 48 hours.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "r/typescript December hiring",
-      "url": "https://www.reddit.com/r/typescript/comments/1y9o3g6/whos_hiring_typescript_developers_december/",
-      "checked_on": "2026-12-20",
-      "finding": "Public thread and indexed results reviewed.",
-      "access_problem": "Public page did not expose complete comments; no Reddit API used.",
+      "url": "https://www.reddit.com/r/typescript/comments/1y9o3g6/",
+      "checked_on": "2026-12-21",
+      "finding": "Public thread and indexed employer posts reviewed; known matches deduplicated.",
+      "access_problem": "Public pages and search do not expose all recent comments; no Reddit API used.",
       "verified_matches": 0
     },
     {
       "name": "r/typescript November hiring",
-      "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos_hiring_typescript_developers_november/",
-      "checked_on": "2026-12-20",
-      "finding": "Public thread and indexed results reviewed.",
-      "access_problem": "Public comments incompletely indexed; no Reddit API used.",
+      "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/",
+      "checked_on": "2026-12-21",
+      "finding": "Public thread and indexed employer posts reviewed; known matches deduplicated.",
+      "access_problem": "Public pages and search do not expose all recent comments; no Reddit API used.",
       "verified_matches": 0
     }
   ],
-  "last_source_review_date": "2026-12-20"
+  "last_source_review_date": "2026-12-21"
 }
