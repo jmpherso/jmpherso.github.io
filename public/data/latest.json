@@ -1,10 +1,68 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:06:24.064135+00:00",
-  "discovery_at": "2026-12-31T15:03:52.915506+00:00",
+  "generated_at": "2027-01-01T15:04:15.491836+00:00",
+  "discovery_at": "2027-01-01T14:58:36.982706+00:00",
   "target_count": 25,
-  "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank. Only 18 roles currently meet the employer-verification and relevance filters; the shortlist is below its target rather than padded.",
+  "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
+    {
+      "id": "76f3a823c6a43aca",
+      "company": "Brigit",
+      "title": "Software Engineer - Fullstack, US Remote",
+      "role": "Full-stack",
+      "employer_url": "https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c",
+      "application_url": "https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c",
+      "requisition_id": "ce751b1c-3d59-4ed9-bd4e-7274ead8b23c",
+      "arrangement": "Remote US; official posting says remote candidates must be in Eastern or Central time zones and work East Coast hours. Illinois/Chicago Central time qualifies.",
+      "workplace": "Remote",
+      "salary": "$155,000–$170,000",
+      "salary_scope": "Employer-stated base range surfaced in official Ashby posting search-index extraction; verify in live application form.",
+      "evidence": [
+        "Production React and TypeScript product work at Ender.",
+        "Production Java services and APIs.",
+        "User-confirmed LLM integration in customer chat and document processing, relevant to AI-enabled work.",
+        "API tracing/debugging and test-data tools, plus testing and CI/CD work."
+      ],
+      "transferable": [
+        "React Native hobby project and early design discussions are limited exposure only; the posting uses React Native in its product stack."
+      ],
+      "gaps": [
+        "Explicit 4+ years industry software engineering requirement; Ender began February 2024, about 2 years 11 months as of this review.",
+        "SQL schema/migration depth and quantitative finance/risk experience are not confirmed.",
+        "Role carries significant autonomy and cross-stack ownership."
+      ],
+      "responsibilities": [
+        "Small nimble team with extraordinary autonomy and ownership; end-to-end feature delivery and scaling responsibilities."
+      ],
+      "first_seen": "2027-01-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "employer_verified_at": "2027-01-01T09:12:00-06:00",
+      "new_to_search": true,
+      "fit_tier": "Conditional fit",
+      "freshness_band": "not_established",
+      "posting_age_hours": null,
+      "fresh_24h": false,
+      "fresh_72h": false,
+      "sources": [
+        {
+          "name": "Brigit official Ashby posting",
+          "url": "https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c"
+        },
+        {
+          "name": "Jobicy",
+          "url": "https://jobicy.com/jobs/174192-software-engineer-fullstack-us-remote"
+        },
+        {
+          "name": "Built In Chicago",
+          "url": "https://www.builtinchicago.org/jobs/remote/dev-engineering"
+        },
+        {
+          "name": "Jobicy syndicated lead and targeted search; independently checked on employer-hosted Ashby posting.",
+          "url": "https://jobicy.com/jobs/174192-software-engineer-fullstack-us-remote"
+        }
+      ]
+    },
     {
       "id": "2b6a7d088b84d4c6",
       "company": "Reddit",
@@ -42,7 +100,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 686.3,
+      "posting_age_hours": 710.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -86,7 +144,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 373.4,
+      "posting_age_hours": 397.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -134,7 +192,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1238.8,
+      "posting_age_hours": 1262.8,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -145,51 +203,6 @@
         {
           "name": "Greenhouse public job board API",
           "url": "https://boards-api.greenhouse.io/v1/boards/chowbus/jobs/8199735003"
-        }
-      ]
-    },
-    {
-      "id": "89040fbbc8900d19",
-      "company": "Horace Mann",
-      "title": "Software Engineer I",
-      "role": "Software engineering",
-      "employer_url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004",
-      "application_url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004",
-      "requisition_id": "P116086",
-      "arrangement": "Remote; Illinois eligibility needs confirmation.",
-      "workplace": "Remote",
-      "salary": "$66,500–$92,000",
-      "salary_scope": "Published range; depends on experience and location.",
-      "evidence": [
-        "Ender production React, TypeScript and Java work exceeds the foundational programming and web development requirements.",
-        "Testing, debugging and CI/CD work at Ender aligns with application maintenance and DevOps collaboration."
-      ],
-      "transferable": [],
-      "gaps": [
-        "Confirm Illinois eligibility and whether base can reach approximately $85,000.",
-        "Original publication was December 8; this is an older posting newly found in the search."
-      ],
-      "responsibilities": [
-        "Entry-level assigned development and maintenance from approved designs."
-      ],
-      "first_seen": "2026-12-17",
-      "published_at": "2026-12-08T11:41:21-05:00",
-      "source_updated_at": "2026-12-16T17:17:52-05:00",
-      "employer_verified_at": "2026-12-17T09:04:57-06:00",
-      "new_to_search": false,
-      "fit_tier": "Strong evidence fit",
-      "freshness_band": "over_72h",
-      "posting_age_hours": 550.4,
-      "fresh_24h": false,
-      "fresh_72h": false,
-      "sources": [
-        {
-          "name": "Horace Mann Greenhouse posting",
-          "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004"
-        },
-        {
-          "name": "Greenhouse public job board API",
-          "url": "https://boards-api.greenhouse.io/v1/boards/horacemannservicecorporation/jobs/6278465004"
         }
       ]
     },
@@ -230,7 +243,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3690.1,
+      "posting_age_hours": 3714.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -280,7 +293,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3047.7,
+      "posting_age_hours": 3071.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -327,7 +340,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4400.1,
+      "posting_age_hours": 4424.1,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -373,7 +386,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 907.5,
+      "posting_age_hours": 931.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -420,7 +433,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 716.6,
+      "posting_age_hours": 740.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -470,7 +483,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 643.7,
+      "posting_age_hours": 667.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -519,7 +532,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 694.1,
+      "posting_age_hours": 718.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -896,329 +909,329 @@
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 200,
       "error": null,
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 147,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 144,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 9,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 35,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 100,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 455,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 194,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 167,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 54,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 78,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 77,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 379,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 24,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 6,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 20,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 80,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 14,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 0,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 23,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 243,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 242,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 1,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 31,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 31,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 44,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 24,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 37,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 190,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 191,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 65,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 17,
       "error": null,
       "baseline": false
     },
     {
       "name": "Finni Health direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 127,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 123,
       "error": null,
       "baseline": false
     },
     {
       "name": "Horace Mann direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 17,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 16,
       "error": null,
       "baseline": false
     },
     {
       "name": "Chowbus direct Greenhouse",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
-      "count": 90,
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "count": 91,
       "error": null,
       "baseline": false
     },
     {
       "name": "Vetcove direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 28,
       "error": null,
       "baseline": false
     },
     {
       "name": "Lightyear direct Ashby",
-      "checked_at": "2026-12-31T15:03:52.915506+00:00",
+      "checked_at": "2027-01-01T14:58:36.982706+00:00",
       "count": 4,
       "error": null,
       "baseline": false
@@ -1530,195 +1543,204 @@
     {
       "name": "NoDesk",
       "url": "https://nodesk.co/remote-jobs/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "checked_on": "2027-01-01",
+      "finding": "Public page accessible; listing sample skewed senior/staff. No additional suitable unique employer-verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TypeScript Jobs",
-      "url": "https://typescriptjobs.net/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
-      "access_problem": null,
+      "url": "https://typescript.jobs/",
+      "checked_on": "2027-01-01",
+      "finding": "Direct page inaccessible in web reader; indexed discovery used. No additional suitable unique role confirmed.",
+      "access_problem": "Public page returned tool access error; no sign-in or alternate scraping.",
       "verified_matches": 0
     },
     {
       "name": "DevITJobs US",
       "url": "https://devitjobs.com/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "checked_on": "2027-01-01",
+      "finding": "Public listing page accessible (1,403 US listings); results noisy and JavaScript-heavy; no additional close-fit role employer-verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "EchoJobs",
       "url": "https://echojobs.io/",
-      "checked_on": "2026-12-31",
-      "finding": "Direct public fetch failed; indexed search where available.",
-      "access_problem": "HTTP Error 429: Too Many Requests",
+      "checked_on": "2027-01-01",
+      "finding": "Public page accessible and reports 1,197 roles added today; broad index did not add another close-fit verified role beyond Brigit already found elsewhere.",
+      "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Startup Jobs",
       "url": "https://startup.jobs/",
-      "checked_on": "2026-12-31",
-      "finding": "Direct public fetch failed; indexed search where available.",
-      "access_problem": "HTTP Error 403: Forbidden",
+      "checked_on": "2027-01-01",
+      "finding": "Public job search and freshness/experience filters accessible; inspected newest listings; no additional suitable role verified.",
+      "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "a16z portfolio jobs",
       "url": "https://jobs.a16z.com/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "checked_on": "2027-01-01",
+      "finding": "Public portfolio board accessible; fresh listings reviewed. New items were senior/manager or otherwise mismatched; existing Kindred lead is known/older.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Built In Chicago engineering",
-      "url": "https://www.builtinchicago.org/jobs/dev-engineering",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "url": "https://www.builtinchicago.org/jobs/remote/dev-engineering",
+      "checked_on": "2027-01-01",
+      "finding": "Public remote board/search results reviewed; Brigit listing surfaced and was verified directly on employer Ashby; no additional suitable unique role verified.",
+      "access_problem": null,
+      "verified_matches": 1
+    },
+    {
+      "name": "Hyde Park Venture Partners",
+      "url": "https://hydeparkvp.com/",
+      "checked_on": "2027-01-01",
+      "finding": "Portfolio/jobs route unavailable through reader; indexed search surfaced no suitable new role.",
+      "access_problem": "Jobs route returned tool access error; no application or message.",
+      "verified_matches": 0
+    },
+    {
+      "name": "Remote Rocketship",
+      "url": "https://www.remoterocketship.com/",
+      "checked_on": "2027-01-01",
+      "finding": "Public landing page reachable; listings/saved-search workflows direct users to account. No unique verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "Hyde Park Venture Partners",
-      "url": "https://jobs.hydeparkvp.com/jobs",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "name": "JustRemote",
+      "url": "https://justremote.co/remote-jobs",
+      "checked_on": "2027-01-01",
+      "finding": "Public remote developer page reachable; some features point to paid offerings; no unique close-fit verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Real Work From Anywhere",
-      "url": "https://www.realworkfromanywhere.com/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "url": "https://www.realworkfromanywhere.com/remote-react-jobs",
+      "checked_on": "2027-01-01",
+      "finding": "Public React page accessible; current list skewed older or outside US eligibility; no unique verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "JavaScript Jobs, formerly JSRemotely",
+      "name": "Remote.co developer jobs",
+      "url": "https://remote.co/remote-jobs/developer",
+      "checked_on": "2027-01-01",
+      "finding": "Public developer board and filters accessible; no newly posted close-fit role verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "FlexJobs",
+      "url": "https://www.flexjobs.com/",
+      "checked_on": "2027-01-01",
+      "finding": "Membership/subscription-gated details not accessed; no sign-up or purchase.",
+      "access_problem": "Public content does not provide full job detail without membership.",
+      "verified_matches": 0
+    },
+    {
+      "name": "4 Day Week",
+      "url": "https://4dayweek.io/typescript-jobs",
+      "checked_on": "2027-01-01",
+      "finding": "Public TypeScript board accessible; many recent items were outside US or senior/staff; no unique close-fit role verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "JavaScript Jobs",
       "url": "https://javascript.jobs/remote",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "checked_on": "2027-01-01",
+      "finding": "Public remote JavaScript jobs page accessible; no unique current US role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "TryRemote, formerly ReactJobsBoard",
+      "name": "TryRemote",
       "url": "https://tryremote.com/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "checked_on": "2027-01-01",
+      "finding": "Public tech remote board accessible; reviewed US/mid-level categories; no unique employer-verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Python.org Jobs",
       "url": "https://www.python.org/jobs/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "checked_on": "2027-01-01",
+      "finding": "Public official board accessible; current sample includes international listings; no close-fit US role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "Django community jobs",
-      "url": "https://www.djangoproject.com/community/jobs/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "name": "Dice",
+      "url": "https://www.dice.com/jobs",
+      "checked_on": "2027-01-01",
+      "finding": "Public listings accessible but noisy and recruiter-heavy; no unique employer-verified suitable role added.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "Accel portfolio jobs",
-      "url": "https://jobs.accel.com/companies",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "name": "Levels.fyi Jobs",
+      "url": "https://www.levels.fyi/jobs",
+      "checked_on": "2027-01-01",
+      "finding": "Public job search/compensation pages reachable; no additional suitable employer-verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "General Catalyst portfolio jobs",
-      "url": "https://jobs.generalcatalyst.com/companies",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "name": "Simplify",
+      "url": "https://simplify.jobs/",
+      "checked_on": "2027-01-01",
+      "finding": "Public landing page describes fresh listings and Copilot/account features; role details/account workflow not used, no unique role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
-      "name": "Drive Capital portfolio jobs",
-      "url": "https://jobs.drivecapital.com/companies",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
+      "name": "Hacker News January hiring",
+      "url": "https://news.ycombinator.com/",
+      "checked_on": "2027-01-01",
+      "finding": "No January 2027 monthly hiring thread found as of Jan 1; December remained the current thread.",
       "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "TechNexus portfolio careers",
-      "url": "https://www.technexus.com/careers/",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Fast Forward tech nonprofit jobs",
-      "url": "https://jobs.ffwd.org/jobs",
-      "checked_on": "2026-12-31",
-      "finding": "Public page reached; targeted indexed search reviewed.",
-      "access_problem": null,
-      "verified_matches": 0
-    },
-    {
-      "name": "Edtech.com",
-      "url": "https://www.edtech.com/jobs",
-      "checked_on": "2026-12-31",
-      "finding": "Direct public fetch failed; indexed search where available.",
-      "access_problem": "HTTP Error 403: Forbidden",
-      "verified_matches": 0
-    },
-    {
-      "name": "Code for America",
-      "url": "https://codeforamerica.org/jobs/",
-      "checked_on": "2026-12-31",
-      "finding": "Direct public fetch failed; indexed search where available.",
-      "access_problem": "HTTP Error 403: Forbidden",
       "verified_matches": 0
     },
     {
       "name": "Hacker News December hiring",
       "url": "https://news.ycombinator.com/item?id=50716606",
-      "checked_on": "2026-12-31",
-      "finding": "Checked new employer comments since previous pass; no suitable new verified role.",
+      "checked_on": "2027-01-01",
+      "finding": "Current December thread reviewed for new top-level employer comments; latest indexed results did not reveal a suitable new role since last pass.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Hacker News November hiring",
       "url": "https://news.ycombinator.com/item?id=50338728",
-      "checked_on": "2026-12-31",
-      "finding": "No new top-level employer comments since previous pass.",
+      "checked_on": "2027-01-01",
+      "finding": "Previous monthly thread checked; no newly added suitable employer comment surfaced.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "r/typescript December hiring",
       "url": "https://www.reddit.com/r/typescript/comments/1y9o3g6/whos_hiring_typescript_developers_december/",
-      "checked_on": "2026-12-31",
-      "finding": "Public thread and indexed listings reviewed; no suitable new verified role.",
-      "access_problem": "Recent comments incompletely exposed through public page/index; no Reddit API used.",
+      "checked_on": "2027-01-01",
+      "finding": "Public thread/index reviewed for new comments; no suitable new employer-verified role surfaced. No Reddit API used.",
+      "access_problem": "Public comment visibility/indexing incomplete; API not used.",
       "verified_matches": 0
     },
     {
       "name": "r/typescript November hiring",
-      "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos_hiring_typescript_developers_november/",
-      "checked_on": "2026-12-31",
-      "finding": "Public thread and indexed listings reviewed; no suitable new verified role.",
-      "access_problem": "Recent comments incompletely exposed through public page/index; no Reddit API used.",
+      "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/",
+      "checked_on": "2027-01-01",
+      "finding": "Previous public monthly thread checked; no suitable new role surfaced. No Reddit API used.",
+      "access_problem": "Public comment visibility/indexing incomplete; API not used.",
       "verified_matches": 0
     }
   ],
-  "last_source_review_date": "2026-12-31"
+  "last_source_review_date": "2027-01-01"
 }
+
