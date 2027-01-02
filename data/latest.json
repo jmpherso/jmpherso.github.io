@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:04:15.491836+00:00",
-  "discovery_at": "2027-01-01T14:58:36.982706+00:00",
+  "generated_at": "2027-01-02T15:00:39.502410+00:00",
+  "discovery_at": "2027-01-02T14:58:27.450345+00:00",
   "target_count": 25,
   "selection_note": "Rolling shortlist of roles verified by employers in the last 14 days. Ranking balances evidence fit with original posting freshness: timezone-aware timestamps under 24 hours, then under 72 hours, lead. Recently discovered roles with unknown posting times can appear ahead of older baselines, but remain labeled unknown rather than fresh. Strong fits and explicitly overqualified fits rank above conditional fits within a freshness band. First-seen and source-update dates never stand in for original posting time. Salary does not boost rank.",
   "jobs": [
@@ -38,7 +38,7 @@
       "published_at": null,
       "source_updated_at": null,
       "employer_verified_at": "2027-01-01T09:12:00-06:00",
-      "new_to_search": true,
+      "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "not_established",
       "posting_age_hours": null,
@@ -100,7 +100,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 710.3,
+      "posting_age_hours": 734.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -144,7 +144,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 397.3,
+      "posting_age_hours": 421.3,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -192,7 +192,7 @@
       "new_to_search": false,
       "fit_tier": "Strong evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 1262.8,
+      "posting_age_hours": 1286.7,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -243,7 +243,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3714.1,
+      "posting_age_hours": 3738.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -293,7 +293,7 @@
       "new_to_search": false,
       "fit_tier": "Relevant evidence fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 3071.7,
+      "posting_age_hours": 3095.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -340,7 +340,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 4424.1,
+      "posting_age_hours": 4448.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -386,7 +386,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 931.4,
+      "posting_age_hours": 955.4,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -433,7 +433,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 740.6,
+      "posting_age_hours": 764.5,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -483,7 +483,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 667.7,
+      "posting_age_hours": 691.6,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -532,7 +532,7 @@
       "new_to_search": false,
       "fit_tier": "Conditional fit",
       "freshness_band": "over_72h",
-      "posting_age_hours": 718.0,
+      "posting_age_hours": 742.0,
       "fresh_24h": false,
       "fresh_72h": false,
       "sources": [
@@ -909,329 +909,329 @@
   "sources": [
     {
       "name": "We Work Remotely",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 25,
       "error": null,
       "baseline": false
     },
     {
       "name": "Himalayas",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 200,
       "error": null,
       "baseline": false
     },
     {
       "name": "Jobicy",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
-      "count": 144,
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
+      "count": 145,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remotive",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 9,
       "error": null,
       "baseline": false
     },
     {
       "name": "Working Nomads",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
-      "count": 35,
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
+      "count": 34,
       "error": null,
       "baseline": false
     },
     {
       "name": "Remote OK",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 100,
       "error": null,
       "baseline": false
     },
     {
       "name": "Hacker News Who is hiring",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 455,
       "error": null,
       "baseline": false
     },
     {
       "name": "Affirm direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 194,
       "error": null,
       "baseline": false
     },
     {
       "name": "Supermove direct Lever",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 5,
       "error": null,
       "baseline": false
     },
     {
       "name": "Reddit direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 167,
       "error": null,
       "baseline": false
     },
     {
       "name": "Recidiviz direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Mercury direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 54,
       "error": null,
       "baseline": false
     },
     {
       "name": "Smartsheet direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 77,
       "error": null,
       "baseline": false
     },
     {
       "name": "Ellevation direct Lever",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Braze direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 379,
       "error": null,
       "baseline": false
     },
     {
       "name": "GOAT Group direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Omada Health direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 24,
       "error": null,
       "baseline": false
     },
     {
       "name": "PlanetScale direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 6,
       "error": null,
       "baseline": false
     },
     {
       "name": "Metabase direct Lever",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "GiveCampus direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 11,
       "error": null,
       "baseline": false
     },
     {
       "name": "Sphinx Defense direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 20,
       "error": null,
       "baseline": false
     },
     {
       "name": "Zwift direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 7,
       "error": null,
       "baseline": false
     },
     {
       "name": "Engine direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 80,
       "error": null,
       "baseline": false
     },
     {
       "name": "RainFocus direct Lever",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 14,
       "error": null,
       "baseline": false
     },
     {
       "name": "LogicGate direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 0,
       "error": null,
       "baseline": false
     },
     {
       "name": "Oddball direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 21,
       "error": null,
       "baseline": false
     },
     {
       "name": "Posit direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "GHX direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 23,
       "error": null,
       "baseline": false
     },
     {
       "name": "Fleetio direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 13,
       "error": null,
       "baseline": false
     },
     {
       "name": "GitLab direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
-      "count": 242,
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
+      "count": 240,
       "error": null,
       "baseline": false
     },
     {
       "name": "Automox direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 1,
       "error": null,
       "baseline": false
     },
     {
       "name": "Liftoff direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 31,
       "error": null,
       "baseline": false
     },
     {
       "name": "Edmentum direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 31,
       "error": null,
       "baseline": false
     },
     {
       "name": "GoodLeap direct Lever",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 12,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rewards Network direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 44,
       "error": null,
       "baseline": false
     },
     {
       "name": "Rula direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 24,
       "error": null,
       "baseline": false
     },
     {
       "name": "Roboflow direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 37,
       "error": null,
       "baseline": false
     },
     {
       "name": "Talkiatry direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 191,
       "error": null,
       "baseline": false
     },
     {
       "name": "CoinTracker direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 3,
       "error": null,
       "baseline": false
     },
     {
       "name": "1Password direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 65,
       "error": null,
       "baseline": false
     },
     {
       "name": "Bayesian Health direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 4,
       "error": null,
       "baseline": false
     },
     {
       "name": "Resend direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 17,
       "error": null,
       "baseline": false
     },
     {
       "name": "Finni Health direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 123,
       "error": null,
       "baseline": false
     },
     {
       "name": "Horace Mann direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 16,
       "error": null,
       "baseline": false
     },
     {
       "name": "Chowbus direct Greenhouse",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 91,
       "error": null,
       "baseline": false
     },
     {
       "name": "Vetcove direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 28,
       "error": null,
       "baseline": false
     },
     {
       "name": "Lightyear direct Ashby",
-      "checked_at": "2027-01-01T14:58:36.982706+00:00",
+      "checked_at": "2027-01-02T14:58:27.450345+00:00",
       "count": 4,
       "error": null,
       "baseline": false
@@ -1543,204 +1543,212 @@
     {
       "name": "NoDesk",
       "url": "https://nodesk.co/remote-jobs/",
-      "checked_on": "2027-01-01",
-      "finding": "Public page accessible; listing sample skewed senior/staff. No additional suitable unique employer-verified role.",
+      "checked_on": "2027-01-02",
+      "finding": "Public listings accessible; sample was dominated by principal/staff roles. No new unique close-fit role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TypeScript Jobs",
       "url": "https://typescript.jobs/",
-      "checked_on": "2027-01-01",
-      "finding": "Direct page inaccessible in web reader; indexed discovery used. No additional suitable unique role confirmed.",
-      "access_problem": "Public page returned tool access error; no sign-in or alternate scraping.",
+      "checked_on": "2027-01-02",
+      "finding": "Board remains an indexed discovery source; no incremental close-fit employer posting surfaced today.",
+      "access_problem": "Direct site access returned a web-reader error.",
       "verified_matches": 0
     },
     {
       "name": "DevITJobs US",
       "url": "https://devitjobs.com/",
-      "checked_on": "2027-01-01",
-      "finding": "Public listing page accessible (1,403 US listings); results noisy and JavaScript-heavy; no additional close-fit role employer-verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public US board accessible, with 1,471 listings and remote/entry filters; surfaced roles were broad/noisy and no new close-fit employer posting verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "EchoJobs",
       "url": "https://echojobs.io/",
-      "checked_on": "2027-01-01",
-      "finding": "Public page accessible and reports 1,197 roles added today; broad index did not add another close-fit verified role beyond Brigit already found elsewhere.",
+      "checked_on": "2027-01-02",
+      "finding": "Public indexed board accessible and reported 597 roles added today; results inspected, no new suitable employer posting beyond known roles.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Startup Jobs",
       "url": "https://startup.jobs/",
-      "checked_on": "2027-01-01",
-      "finding": "Public job search and freshness/experience filters accessible; inspected newest listings; no additional suitable role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public board accessible with remote, date and experience filters; no new close-fit role verified.",
+      "access_problem": null,
+      "verified_matches": 0
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs",
+      "checked_on": "2027-01-02",
+      "finding": "Public startup board accessible; examples included unrelated or non-Illinois-eligible roles; no new suitable posting verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "a16z portfolio jobs",
       "url": "https://jobs.a16z.com/",
-      "checked_on": "2027-01-01",
-      "finding": "Public portfolio board accessible; fresh listings reviewed. New items were senior/manager or otherwise mismatched; existing Kindred lead is known/older.",
+      "checked_on": "2027-01-02",
+      "finding": "Public portfolio board accessible; newest entries reviewed, largely non-engineering or senior/staff; no suitable new unique role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Built In Chicago engineering",
       "url": "https://www.builtinchicago.org/jobs/remote/dev-engineering",
-      "checked_on": "2027-01-01",
-      "finding": "Public remote board/search results reviewed; Brigit listing surfaced and was verified directly on employer Ashby; no additional suitable unique role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public Chicago remote board accessible; Brigit remains the known conditional close-stack role. New roles reviewed did not add another suitable verified posting.",
       "access_problem": null,
-      "verified_matches": 1
+      "verified_matches": 0
     },
     {
       "name": "Hyde Park Venture Partners",
       "url": "https://hydeparkvp.com/",
-      "checked_on": "2027-01-01",
-      "finding": "Portfolio/jobs route unavailable through reader; indexed search surfaced no suitable new role.",
-      "access_problem": "Jobs route returned tool access error; no application or message.",
+      "checked_on": "2027-01-02",
+      "finding": "No new close-fit role surfaced from indexed portfolio/jobs discovery.",
+      "access_problem": "Portfolio jobs page returned a web-reader access error.",
       "verified_matches": 0
     },
     {
       "name": "Remote Rocketship",
       "url": "https://www.remoterocketship.com/",
-      "checked_on": "2027-01-01",
-      "finding": "Public landing page reachable; listings/saved-search workflows direct users to account. No unique verified role.",
+      "checked_on": "2027-01-02",
+      "finding": "Public homepage reachable; account-dependent saved search/job actions not used; no incremental unique verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "JustRemote",
       "url": "https://justremote.co/remote-jobs",
-      "checked_on": "2027-01-01",
-      "finding": "Public remote developer page reachable; some features point to paid offerings; no unique close-fit verified role.",
+      "checked_on": "2027-01-02",
+      "finding": "Public developer listings page reachable; paid discovery route not used; no new unique verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Real Work From Anywhere",
       "url": "https://www.realworkfromanywhere.com/remote-react-jobs",
-      "checked_on": "2027-01-01",
-      "finding": "Public React page accessible; current list skewed older or outside US eligibility; no unique verified role.",
+      "checked_on": "2027-01-02",
+      "finding": "Public React jobs page reachable; current list skewed older/international; no new US-eligible verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Remote.co developer jobs",
       "url": "https://remote.co/remote-jobs/developer",
-      "checked_on": "2027-01-01",
-      "finding": "Public developer board and filters accessible; no newly posted close-fit role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public developer board and filters reachable; no new close-fit posting verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "FlexJobs",
       "url": "https://www.flexjobs.com/",
-      "checked_on": "2027-01-01",
-      "finding": "Membership/subscription-gated details not accessed; no sign-up or purchase.",
-      "access_problem": "Public content does not provide full job detail without membership.",
+      "checked_on": "2027-01-02",
+      "finding": "Full listing details remain membership/subscription gated; no sign-up or payment.",
+      "access_problem": "Public preview only; detailed job content gated.",
       "verified_matches": 0
     },
     {
       "name": "4 Day Week",
       "url": "https://4dayweek.io/typescript-jobs",
-      "checked_on": "2027-01-01",
-      "finding": "Public TypeScript board accessible; many recent items were outside US or senior/staff; no unique close-fit role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public TypeScript listings accessible; recent roles skewed outside the US or senior/staff; no new close-fit verified role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "JavaScript Jobs",
       "url": "https://javascript.jobs/remote",
-      "checked_on": "2027-01-01",
-      "finding": "Public remote JavaScript jobs page accessible; no unique current US role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public remote JS board accessible; no new unique US/Illinois-eligible role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "TryRemote",
       "url": "https://tryremote.com/",
-      "checked_on": "2027-01-01",
-      "finding": "Public tech remote board accessible; reviewed US/mid-level categories; no unique employer-verified role.",
-      "access_problem": null,
+      "checked_on": "2027-01-02",
+      "finding": "Home page accessible; targeted US jobs route returned a web-reader error; no unique verified role.",
+      "access_problem": "Targeted route inaccessible to web reader.",
       "verified_matches": 0
     },
     {
       "name": "Python.org Jobs",
       "url": "https://www.python.org/jobs/",
-      "checked_on": "2027-01-01",
-      "finding": "Public official board accessible; current sample includes international listings; no close-fit US role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Official public board reachable; current surfaced roles were international or unrelated; no suitable new US role.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Dice",
       "url": "https://www.dice.com/jobs",
-      "checked_on": "2027-01-01",
-      "finding": "Public listings accessible but noisy and recruiter-heavy; no unique employer-verified suitable role added.",
+      "checked_on": "2027-01-02",
+      "finding": "Public board accessible with high listing volume; newest listings were noisy and no new direct-employer close-fit role verified.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Levels.fyi Jobs",
       "url": "https://www.levels.fyi/jobs",
-      "checked_on": "2027-01-01",
-      "finding": "Public job search/compensation pages reachable; no additional suitable employer-verified role.",
+      "checked_on": "2027-01-02",
+      "finding": "Public jobs and compensation pages accessible; no additional suitable employer-verified posting surfaced.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Simplify",
       "url": "https://simplify.jobs/",
-      "checked_on": "2027-01-01",
-      "finding": "Public landing page describes fresh listings and Copilot/account features; role details/account workflow not used, no unique role verified.",
+      "checked_on": "2027-01-02",
+      "finding": "Public landing accessible with job discovery claims; account/apply features unused; no new unique employer-verified role surfaced.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Hacker News January hiring",
       "url": "https://news.ycombinator.com/",
-      "checked_on": "2027-01-01",
-      "finding": "No January 2027 monthly hiring thread found as of Jan 1; December remained the current thread.",
+      "checked_on": "2027-01-02",
+      "finding": "No January 2027 monthly Who is hiring thread found as of Jan 2; December remains current.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Hacker News December hiring",
       "url": "https://news.ycombinator.com/item?id=50716606",
-      "checked_on": "2027-01-01",
-      "finding": "Current December thread reviewed for new top-level employer comments; latest indexed results did not reveal a suitable new role since last pass.",
+      "checked_on": "2027-01-02",
+      "finding": "Checked public Algolia HN comment search since prior pass; zero new comments on the December hiring thread.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "Hacker News November hiring",
       "url": "https://news.ycombinator.com/item?id=50338728",
-      "checked_on": "2027-01-01",
-      "finding": "Previous monthly thread checked; no newly added suitable employer comment surfaced.",
+      "checked_on": "2027-01-02",
+      "finding": "Checked public Algolia HN comment search since prior pass; zero new comments on the November hiring thread.",
       "access_problem": null,
       "verified_matches": 0
     },
     {
       "name": "r/typescript December hiring",
       "url": "https://www.reddit.com/r/typescript/comments/1y9o3g6/whos_hiring_typescript_developers_december/",
-      "checked_on": "2027-01-01",
-      "finding": "Public thread/index reviewed for new comments; no suitable new employer-verified role surfaced. No Reddit API used.",
-      "access_problem": "Public comment visibility/indexing incomplete; API not used.",
+      "checked_on": "2027-01-02",
+      "finding": "Public thread reviewed; visible employer post is SAF Group in Calgary with five-day onsite requirement; no suitable new Illinois/US remote opening. No Reddit API used.",
+      "access_problem": "Only public comments exposed by page; no Reddit API/bulk collection used.",
       "verified_matches": 0
     },
     {
       "name": "r/typescript November hiring",
       "url": "https://www.reddit.com/r/typescript/comments/1xkp2zp/whos-hiring-typescript-developers-november/",
-      "checked_on": "2027-01-01",
-      "finding": "Previous public monthly thread checked; no suitable new role surfaced. No Reddit API used.",
-      "access_problem": "Public comment visibility/indexing incomplete; API not used.",
+      "checked_on": "2027-01-02",
+      "finding": "Public thread reviewed; no new suitable employer post surfaced. No Reddit API used.",
+      "access_problem": "Public thread does not expose complete comment ordering/history; no Reddit API used.",
       "verified_matches": 0
     }
   ],
-  "last_source_review_date": "2027-01-01"
+  "last_source_review_date": "2027-01-02"
 }
 
